@@ -1,0 +1,959 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Megabeacon//African American Heritage Vol 1//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:African American Heritage - Freedom Culture and Legacy
+X-WR-CALDESC:Annual historical and cultural commemorations. Proposed entrie
+ s are not official holidays.
+BEGIN:VEVENT
+UID:heritage-v1-001@megabeacon.github.io
+DTSTAMP:20261224T153500Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+RRULE:FREQ=YEARLY
+SUMMARY:Emancipation Proclamation
+DESCRIPTION:On January 1\, 1863\, the proclamation took effect\, declaring 
+ enslaved people free in areas in rebellion against the United States. It d
+ id not immediately abolish slavery nationwide.\n\nRecognition: Historical 
+ anniversary.\nFurther reading: https://en.wikipedia.org/wiki/Emancipation_
+ Proclamation\nAdditional source: https://www.archives.gov/milestone-docume
+ nts/emancipation-proclamation
+URL:https://en.wikipedia.org/wiki/Emancipation_Proclamation
+CATEGORIES:Historical anniversary
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heritage-v1-002@megabeacon.github.io
+DTSTAMP:20261224T153500Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+RRULE:FREQ=YEARLY
+SUMMARY:George Washington Carver Recognition Day
+DESCRIPTION:Carver died on this date in 1943. His agricultural research and
+  teaching at Tuskegee advanced crop diversification and practical educatio
+ n.\n\nRecognition: National observance.\nFurther reading: https://en.wikip
+ edia.org/wiki/George_Washington_Carver
+URL:https://en.wikipedia.org/wiki/George_Washington_Carver
+CATEGORIES:National observance
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heritage-v1-003@megabeacon.github.io
+DTSTAMP:20261224T153500Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+RRULE:FREQ=YEARLY
+SUMMARY:Noble Drew Ali — Eid Ali
+DESCRIPTION:The Moorish Science Temple of America commemorates its founder 
+ on January 8. His reported birth date in 1886 is traditional\; early biogr
+ aphical details are uncertain.\n\nRecognition: Religious observance.\nFurt
+ her reading: https://en.wikipedia.org/wiki/Noble_Drew_Ali
+URL:https://en.wikipedia.org/wiki/Noble_Drew_Ali
+CATEGORIES:Religious observance
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heritage-v1-004@megabeacon.github.io
+DTSTAMP:20261224T153500Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+RRULE:FREQ=YEARLY
+SUMMARY:Martin Luther King Jr. — Birthday
+DESCRIPTION:Born in 1929\, King became a central leader of the US civil rig
+ hts movement and received the 1964 Nobel Peace Prize. His federal holiday 
+ is a separate floating observance.\n\nRecognition: Proposed birthday comme
+ moration.\nFurther reading: https://en.wikipedia.org/wiki/Martin_Luther_Ki
+ ng_Jr.
+URL:https://en.wikipedia.org/wiki/Martin_Luther_King_Jr.
+CATEGORIES:Proposed birthday commemoration
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heritage-v1-005@megabeacon.github.io
+DTSTAMP:20261224T153500Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+RRULE:FREQ=YEARLY
+SUMMARY:Muhammad Ali — Birthday
+DESCRIPTION:Born in 1942\, Ali was a world heavyweight boxing champion and 
+ outspoken advocate for civil rights and religious freedom.\n\nRecognition:
+  Proposed birthday commemoration.\nFurther reading: https://en.wikipedia.o
+ rg/wiki/Muhammad_Ali
+URL:https://en.wikipedia.org/wiki/Muhammad_Ali
+CATEGORIES:Proposed birthday commemoration
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heritage-v1-006@megabeacon.github.io
+DTSTAMP:20261224T153500Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+RRULE:FREQ=YEARLY
+SUMMARY:Bessie Coleman — Birthday
+DESCRIPTION:Born in 1892\, Coleman earned an international pilot license in
+  France in 1921\, pioneering aviation for Black and Native American women.
+ \n\nRecognition: Proposed birthday commemoration.\nFurther reading: https:
+ //en.wikipedia.org/wiki/Bessie_Coleman
+URL:https://en.wikipedia.org/wiki/Bessie_Coleman
+CATEGORIES:Proposed birthday commemoration
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heritage-v1-007@megabeacon.github.io
+DTSTAMP:20261224T153500Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+RRULE:FREQ=YEARLY
+SUMMARY:Jackie Robinson — Birthday
+DESCRIPTION:Born in 1919\, Robinson broke modern Major League Baseball’s 
+ color barrier in 1947.\n\nRecognition: Proposed birthday commemoration.\nF
+ urther reading: https://en.wikipedia.org/wiki/Jackie_Robinson
+URL:https://en.wikipedia.org/wiki/Jackie_Robinson
+CATEGORIES:Proposed birthday commemoration
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heritage-v1-008@megabeacon.github.io
+DTSTAMP:20261224T153500Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+RRULE:FREQ=YEARLY
+SUMMARY:National Freedom Day
+DESCRIPTION:Recognizes the signing of the congressional resolution proposin
+ g the Thirteenth Amendment by President Lincoln on February 1\, 1865.\n\nR
+ ecognition: National observance.\nFurther reading: https://en.wikipedia.or
+ g/wiki/National_Freedom_Day\nAdditional source: https://www.law.cornell.ed
+ u/uscode/text/36/124
+URL:https://en.wikipedia.org/wiki/National_Freedom_Day
+CATEGORIES:National observance
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heritage-v1-009@megabeacon.github.io
+DTSTAMP:20261224T153500Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+RRULE:FREQ=YEARLY
+SUMMARY:Greensboro Sit-In Anniversary
+DESCRIPTION:In 1960 four North Carolina A&T students began a lunch-counter 
+ sit-in that helped expand the student civil rights movement.\n\nRecognitio
+ n: Historical anniversary.\nFurther reading: https://en.wikipedia.org/wiki
+ /Greensboro_sit-ins
+URL:https://en.wikipedia.org/wiki/Greensboro_sit-ins
+CATEGORIES:Historical anniversary
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heritage-v1-010@megabeacon.github.io
+DTSTAMP:20261224T153500Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+RRULE:FREQ=YEARLY
+SUMMARY:Rosa Parks — Birthday
+DESCRIPTION:Born in 1913\, Parks was a longtime civil rights organizer whos
+ e 1955 arrest helped spark the Montgomery bus boycott.\n\nRecognition: Pro
+ posed birthday commemoration.\nFurther reading: https://en.wikipedia.org/w
+ iki/Rosa_Parks
+URL:https://en.wikipedia.org/wiki/Rosa_Parks
+CATEGORIES:Proposed birthday commemoration
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heritage-v1-011@megabeacon.github.io
+DTSTAMP:20261224T153500Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+RRULE:FREQ=YEARLY
+SUMMARY:NAACP Founding
+DESCRIPTION:Founded in 1909\, the NAACP pursued civil rights through litiga
+ tion\, advocacy and organizing.\n\nRecognition: Historical anniversary.\nF
+ urther reading: https://en.wikipedia.org/wiki/NAACP
+URL:https://en.wikipedia.org/wiki/NAACP
+CATEGORIES:Historical anniversary
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heritage-v1-012@megabeacon.github.io
+DTSTAMP:20261224T153500Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+RRULE:FREQ=YEARLY
+SUMMARY:Frederick Douglass Day
+DESCRIPTION:Douglass chose February 14 as his birthday because his actual b
+ irth date was unknown. He was an abolitionist\, author\, orator and diplom
+ at.\n\nRecognition: Established cultural observance.\nFurther reading: htt
+ ps://en.wikipedia.org/wiki/Frederick_Douglass\nAdditional source: https://
+ douglassday.org/
+URL:https://en.wikipedia.org/wiki/Frederick_Douglass
+CATEGORIES:Established cultural observance
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heritage-v1-013@megabeacon.github.io
+DTSTAMP:20261224T153500Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+RRULE:FREQ=YEARLY
+SUMMARY:Richard Allen — Birthday
+DESCRIPTION:Born in 1760\, Allen helped establish the African Methodist Epi
+ scopal Church\, an independent Black religious institution.\n\nRecognition
+ : Proposed birthday commemoration.\nFurther reading: https://en.wikipedia.
+ org/wiki/Richard_Allen_(bishop)
+URL:https://en.wikipedia.org/wiki/Richard_Allen_(bishop)
+CATEGORIES:Proposed birthday commemoration
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heritage-v1-014@megabeacon.github.io
+DTSTAMP:20261224T153500Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+RRULE:FREQ=YEARLY
+SUMMARY:Toni Morrison — Birthday
+DESCRIPTION:Born in 1931\, Morrison explored Black American life through li
+ terature and received the 1993 Nobel Prize in Literature.\n\nRecognition: 
+ Proposed birthday commemoration.\nFurther reading: https://en.wikipedia.or
+ g/wiki/Toni_Morrison
+URL:https://en.wikipedia.org/wiki/Toni_Morrison
+CATEGORIES:Proposed birthday commemoration
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heritage-v1-015@megabeacon.github.io
+DTSTAMP:20261224T153500Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+RRULE:FREQ=YEARLY
+SUMMARY:W. E. B. Du Bois — Birthday
+DESCRIPTION:Born in 1868\, Du Bois was a sociologist\, historian\, Pan-Afri
+ can intellectual and co-founder of the NAACP.\n\nRecognition: Proposed bir
+ thday commemoration.\nFurther reading: https://en.wikipedia.org/wiki/W._E.
+ _B._Du_Bois
+URL:https://en.wikipedia.org/wiki/W._E._B._Du_Bois
+CATEGORIES:Proposed birthday commemoration
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heritage-v1-016@megabeacon.github.io
+DTSTAMP:20261224T153500Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+RRULE:FREQ=YEARLY
+SUMMARY:Hiram Revels — Senate Anniversary
+DESCRIPTION:On this date in 1870 Revels took his seat as the first African 
+ American US senator.\n\nRecognition: Historical anniversary.\nFurther read
+ ing: https://en.wikipedia.org/wiki/Hiram_Rhodes_Revels
+URL:https://en.wikipedia.org/wiki/Hiram_Rhodes_Revels
+CATEGORIES:Historical anniversary
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heritage-v1-017@megabeacon.github.io
+DTSTAMP:20261224T153500Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+RRULE:FREQ=YEARLY
+SUMMARY:Freedmen’s Bureau Established
+DESCRIPTION:Congress established the bureau in 1865 to assist formerly ensl
+ aved people and refugees with education\, labor and other needs.\n\nRecogn
+ ition: Historical anniversary.\nFurther reading: https://en.wikipedia.org/
+ wiki/Freedmen%27s_Bureau
+URL:https://en.wikipedia.org/wiki/Freedmen%27s_Bureau
+CATEGORIES:Historical anniversary
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heritage-v1-018@megabeacon.github.io
+DTSTAMP:20261224T153500Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+RRULE:FREQ=YEARLY
+SUMMARY:Harriet Tubman Day
+DESCRIPTION:Tubman died on this date in 1913. She helped enslaved people es
+ cape and served the Union during the Civil War. Her exact birthday is unkn
+ own.\n\nRecognition: Established remembrance.\nFurther reading: https://en
+ .wikipedia.org/wiki/Harriet_Tubman
+URL:https://en.wikipedia.org/wiki/Harriet_Tubman
+CATEGORIES:Established remembrance
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heritage-v1-019@megabeacon.github.io
+DTSTAMP:20261224T153500Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+RRULE:FREQ=YEARLY
+SUMMARY:Freedom’s Journal Founding
+DESCRIPTION:The first issue of the first Black-owned and operated newspaper
+  in the United States appeared in 1827.\n\nRecognition: Historical anniver
+ sary.\nFurther reading: https://en.wikipedia.org/wiki/Freedom%27s_Journal
+URL:https://en.wikipedia.org/wiki/Freedom%27s_Journal
+CATEGORIES:Historical anniversary
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heritage-v1-020@megabeacon.github.io
+DTSTAMP:20261224T153500Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+RRULE:FREQ=YEARLY
+SUMMARY:Selma to Montgomery March Anniversary
+DESCRIPTION:The 1965 voting rights march reached Montgomery on this date\, 
+ helping build momentum for federal voting rights legislation.\n\nRecogniti
+ on: Historical anniversary.\nFurther reading: https://en.wikipedia.org/wik
+ i/Selma_to_Montgomery_marches
+URL:https://en.wikipedia.org/wiki/Selma_to_Montgomery_marches
+CATEGORIES:Historical anniversary
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heritage-v1-021@megabeacon.github.io
+DTSTAMP:20261224T153500Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+RRULE:FREQ=YEARLY
+SUMMARY:Maya Angelou — Birthday
+DESCRIPTION:Born in 1928\, Angelou was a poet\, memoirist and civil rights 
+ activist whose work explored identity and resilience.\n\nRecognition: Prop
+ osed birthday commemoration.\nFurther reading: https://en.wikipedia.org/wi
+ ki/Maya_Angelou
+URL:https://en.wikipedia.org/wiki/Maya_Angelou
+CATEGORIES:Proposed birthday commemoration
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heritage-v1-022@megabeacon.github.io
+DTSTAMP:20261224T153500Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+RRULE:FREQ=YEARLY
+SUMMARY:Robert Smalls — Birthday
+DESCRIPTION:Born in 1839\, Smalls escaped slavery\, served the Union and be
+ came a Reconstruction-era congressman.\n\nRecognition: Proposed birthday c
+ ommemoration.\nFurther reading: https://en.wikipedia.org/wiki/Robert_Small
+ s
+URL:https://en.wikipedia.org/wiki/Robert_Smalls
+CATEGORIES:Proposed birthday commemoration
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heritage-v1-023@megabeacon.github.io
+DTSTAMP:20261224T153500Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+RRULE:FREQ=YEARLY
+SUMMARY:Jackie Robinson Day
+DESCRIPTION:Major League Baseball commemorates Robinson’s April 15\, 1947
+  debut\, when he broke the modern major league color barrier.\n\nRecogniti
+ on: Established sports observance.\nFurther reading: https://en.wikipedia.
+ org/wiki/Jackie_Robinson_Day
+URL:https://en.wikipedia.org/wiki/Jackie_Robinson_Day
+CATEGORIES:Established sports observance
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heritage-v1-024@megabeacon.github.io
+DTSTAMP:20261224T153500Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+RRULE:FREQ=YEARLY
+SUMMARY:DC Emancipation Day
+DESCRIPTION:The District of Columbia Compensated Emancipation Act became la
+ w in 1862\, freeing enslaved people in the district.\n\nRecognition: Distr
+ ict of Columbia public holiday.\nFurther reading: https://en.wikipedia.org
+ /wiki/District_of_Columbia_Compensated_Emancipation_Act
+URL:https://en.wikipedia.org/wiki/District_of_Columbia_Compensated_Emancipa
+ tion_Act
+CATEGORIES:District of Columbia public holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heritage-v1-025@megabeacon.github.io
+DTSTAMP:20261224T153500Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+RRULE:FREQ=YEARLY
+SUMMARY:Granville T. Woods — Birthday
+DESCRIPTION:Born in 1856\, Woods patented electrical and railway technologi
+ es\, including innovations in train communication.\n\nRecognition: Propose
+ d birthday commemoration.\nFurther reading: https://en.wikipedia.org/wiki/
+ Granville_Woods
+URL:https://en.wikipedia.org/wiki/Granville_Woods
+CATEGORIES:Proposed birthday commemoration
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heritage-v1-026@megabeacon.github.io
+DTSTAMP:20261224T153500Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+RRULE:FREQ=YEARLY
+SUMMARY:Elijah McCoy — Birthday
+DESCRIPTION:Born in 1844 in Canada to parents who had escaped slavery\, McC
+ oy developed automatic lubrication devices for machinery.\n\nRecognition: 
+ Proposed birthday commemoration.\nFurther reading: https://en.wikipedia.or
+ g/wiki/Elijah_McCoy
+URL:https://en.wikipedia.org/wiki/Elijah_McCoy
+CATEGORIES:Proposed birthday commemoration
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heritage-v1-027@megabeacon.github.io
+DTSTAMP:20261224T153500Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+RRULE:FREQ=YEARLY
+SUMMARY:Brown v. Board of Education
+DESCRIPTION:In 1954 the US Supreme Court ruled that racial segregation in p
+ ublic schools violated the Equal Protection Clause.\n\nRecognition: Histor
+ ical anniversary.\nFurther reading: https://en.wikipedia.org/wiki/Brown_v.
+ _Board_of_Education\nAdditional source: https://www.archives.gov/milestone
+ -documents/brown-v-board-of-education
+URL:https://en.wikipedia.org/wiki/Brown_v._Board_of_Education
+CATEGORIES:Historical anniversary
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heritage-v1-028@megabeacon.github.io
+DTSTAMP:20261224T153500Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+RRULE:FREQ=YEARLY
+SUMMARY:Malcolm X Day
+DESCRIPTION:Born in 1925\, Malcolm X (El-Hajj Malik El-Shabazz) advocated B
+ lack self-determination and human rights. Recognition varies by jurisdicti
+ on.\n\nRecognition: State/local and community observance.\nFurther reading
+ : https://en.wikipedia.org/wiki/Malcolm_X_Day
+URL:https://en.wikipedia.org/wiki/Malcolm_X_Day
+CATEGORIES:State/local and community observance
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heritage-v1-029@megabeacon.github.io
+DTSTAMP:20261224T153500Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+RRULE:FREQ=YEARLY
+SUMMARY:African Liberation Day
+DESCRIPTION:Marks the founding of the Organization of African Unity in 1963
+  and is observed by Pan-African communities including in the United States
+ .\n\nRecognition: Established international observance.\nFurther reading: 
+ https://en.wikipedia.org/wiki/Africa_Day
+URL:https://en.wikipedia.org/wiki/Africa_Day
+CATEGORIES:Established international observance
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heritage-v1-030@megabeacon.github.io
+DTSTAMP:20261224T153500Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+RRULE:FREQ=YEARLY
+SUMMARY:Loving Day
+DESCRIPTION:The 1967 Supreme Court decision in Loving v. Virginia invalidat
+ ed state laws prohibiting interracial marriage.\n\nRecognition: Establishe
+ d unofficial observance.\nFurther reading: https://en.wikipedia.org/wiki/L
+ oving_Day
+URL:https://en.wikipedia.org/wiki/Loving_Day
+CATEGORIES:Established unofficial observance
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heritage-v1-031@megabeacon.github.io
+DTSTAMP:20261224T153500Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+RRULE:FREQ=YEARLY
+SUMMARY:Bessie Coleman Pilot License Anniversary
+DESCRIPTION:Coleman earned her international pilot license in France on Jun
+ e 15\, 1921.\n\nRecognition: Historical anniversary.\nFurther reading: htt
+ ps://en.wikipedia.org/wiki/Bessie_Coleman
+URL:https://en.wikipedia.org/wiki/Bessie_Coleman
+CATEGORIES:Historical anniversary
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heritage-v1-032@megabeacon.github.io
+DTSTAMP:20261224T153500Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+RRULE:FREQ=YEARLY
+SUMMARY:Juneteenth National Independence Day
+DESCRIPTION:Commemorates the announcement of General Order No. 3 in Galvest
+ on\, Texas\, on June 19\, 1865. Federal holiday since 2021. This entry mar
+ ks the actual date\, not an alternate employee observance date.\n\nRecogni
+ tion: US federal holiday.\nFurther reading: https://en.wikipedia.org/wiki/
+ Juneteenth\nAdditional source: https://nmaahc.si.edu/explore/stories/histo
+ rical-legacy-juneteenth
+URL:https://en.wikipedia.org/wiki/Juneteenth
+CATEGORIES:US federal holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heritage-v1-033@megabeacon.github.io
+DTSTAMP:20261224T153500Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270623
+RRULE:FREQ=YEARLY
+SUMMARY:Octavia E. Butler — Birthday
+DESCRIPTION:Born in 1947\, Butler pioneered speculative fiction exploring r
+ ace\, power\, community and possible futures.\n\nRecognition: Proposed bir
+ thday commemoration.\nFurther reading: https://en.wikipedia.org/wiki/Octav
+ ia_E._Butler
+URL:https://en.wikipedia.org/wiki/Octavia_E._Butler
+CATEGORIES:Proposed birthday commemoration
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heritage-v1-034@megabeacon.github.io
+DTSTAMP:20261224T153500Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270703
+RRULE:FREQ=YEARLY
+SUMMARY:Civil Rights Act of 1964
+DESCRIPTION:Signed on this date\, the act prohibited discrimination in publ
+ ic accommodations and employment\, among other protections.\n\nRecognition
+ : Historical anniversary.\nFurther reading: https://en.wikipedia.org/wiki/
+ Civil_Rights_Act_of_1964\nAdditional source: https://www.archives.gov/mile
+ stone-documents/civil-rights-act
+URL:https://en.wikipedia.org/wiki/Civil_Rights_Act_of_1964
+CATEGORIES:Historical anniversary
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heritage-v1-035@megabeacon.github.io
+DTSTAMP:20261224T153500Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+RRULE:FREQ=YEARLY
+SUMMARY:Frederick Douglass Fourth of July Address
+DESCRIPTION:Douglass delivered his 1852 speech in Rochester\, New York\, ch
+ allenging the contradiction between American liberty and slavery.\n\nRecog
+ nition: Historical anniversary.\nFurther reading: https://en.wikipedia.org
+ /wiki/What_to_the_Slave_Is_the_Fourth_of_July%3F
+URL:https://en.wikipedia.org/wiki/What_to_the_Slave_Is_the_Fourth_of_July%3
+ F
+CATEGORIES:Historical anniversary
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heritage-v1-036@megabeacon.github.io
+DTSTAMP:20261224T153500Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+RRULE:FREQ=YEARLY
+SUMMARY:Maggie Lena Walker — Birthday
+DESCRIPTION:Born in 1864\, Walker became the first Black woman to charter a
+  bank in the United States\, advancing community economic development.\n\n
+ Recognition: Proposed birthday commemoration.\nFurther reading: https://en
+ .wikipedia.org/wiki/Maggie_L._Walker
+URL:https://en.wikipedia.org/wiki/Maggie_L._Walker
+CATEGORIES:Proposed birthday commemoration
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heritage-v1-037@megabeacon.github.io
+DTSTAMP:20261224T153500Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270717
+RRULE:FREQ=YEARLY
+SUMMARY:Ida B. Wells — Birthday
+DESCRIPTION:Born in 1862\, Wells was an investigative journalist\, anti-lyn
+ ching advocate and suffragist.\n\nRecognition: Proposed birthday commemora
+ tion.\nFurther reading: https://en.wikipedia.org/wiki/Ida_B._Wells
+URL:https://en.wikipedia.org/wiki/Ida_B._Wells
+CATEGORIES:Proposed birthday commemoration
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heritage-v1-038@megabeacon.github.io
+DTSTAMP:20261224T153500Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270727
+RRULE:FREQ=YEARLY
+SUMMARY:US Armed Forces Desegregation
+DESCRIPTION:President Truman issued Executive Order 9981 in 1948\, establis
+ hing equality of treatment and opportunity in the armed services.\n\nRecog
+ nition: Historical anniversary.\nFurther reading: https://en.wikipedia.org
+ /wiki/Executive_Order_9981
+URL:https://en.wikipedia.org/wiki/Executive_Order_9981
+CATEGORIES:Historical anniversary
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heritage-v1-039@megabeacon.github.io
+DTSTAMP:20261224T153500Z
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270807
+RRULE:FREQ=YEARLY
+SUMMARY:Voting Rights Act of 1965
+DESCRIPTION:Signed on this date\, the act established federal protections a
+ gainst racial discrimination in voting.\n\nRecognition: Historical anniver
+ sary.\nFurther reading: https://en.wikipedia.org/wiki/Voting_Rights_Act_of
+ _1965\nAdditional source: https://www.archives.gov/milestone-documents/vot
+ ing-rights-act
+URL:https://en.wikipedia.org/wiki/Voting_Rights_Act_of_1965
+CATEGORIES:Historical anniversary
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heritage-v1-040@megabeacon.github.io
+DTSTAMP:20261224T153500Z
+DTSTART;VALUE=DATE:20270811
+DTEND;VALUE=DATE:20270812
+RRULE:FREQ=YEARLY
+SUMMARY:Hip-Hop Anniversary
+DESCRIPTION:A 1973 party organized by Cindy Campbell and featuring DJ Kool 
+ Herc in the Bronx is widely commemorated as a foundational moment in hip-h
+ op.\n\nRecognition: Established cultural observance.\nFurther reading: htt
+ ps://en.wikipedia.org/wiki/Hip_hop_music
+URL:https://en.wikipedia.org/wiki/Hip_hop_music
+CATEGORIES:Established cultural observance
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heritage-v1-041@megabeacon.github.io
+DTSTAMP:20261224T153500Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+RRULE:FREQ=YEARLY
+SUMMARY:Marcus Mosiah Garvey Day
+DESCRIPTION:Born in Jamaica in 1887\, Garvey founded the UNIA in 1914 and p
+ romoted Pan-African unity and economic self-reliance. His movement had a m
+ ajor US presence.\n\nRecognition: Jamaican official commemorative day\; di
+ aspora observance.\nFurther reading: https://en.wikipedia.org/wiki/Marcus_
+ Garvey
+URL:https://en.wikipedia.org/wiki/Marcus_Garvey
+CATEGORIES:Jamaican official commemorative day\; diaspora observance
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heritage-v1-042@megabeacon.github.io
+DTSTAMP:20261224T153500Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270827
+RRULE:FREQ=YEARLY
+SUMMARY:Katherine Johnson — Birthday
+DESCRIPTION:Born in 1918\, Johnson calculated trajectories for NASA space m
+ issions\, including early crewed spaceflight.\n\nRecognition: Proposed bir
+ thday commemoration.\nFurther reading: https://en.wikipedia.org/wiki/Kathe
+ rine_Johnson
+URL:https://en.wikipedia.org/wiki/Katherine_Johnson
+CATEGORIES:Proposed birthday commemoration
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heritage-v1-043@megabeacon.github.io
+DTSTAMP:20261224T153500Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+RRULE:FREQ=YEARLY
+SUMMARY:March on Washington Anniversary
+DESCRIPTION:The 1963 March on Washington for Jobs and Freedom called for ci
+ vil and economic rights.\n\nRecognition: Historical anniversary.\nFurther 
+ reading: https://en.wikipedia.org/wiki/March_on_Washington_for_Jobs_and_Fr
+ eedom
+URL:https://en.wikipedia.org/wiki/March_on_Washington_for_Jobs_and_Freedom
+CATEGORIES:Historical anniversary
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heritage-v1-044@megabeacon.github.io
+DTSTAMP:20261224T153500Z
+DTSTART;VALUE=DATE:20270830
+DTEND;VALUE=DATE:20270831
+RRULE:FREQ=YEARLY
+SUMMARY:Guion Bluford Spaceflight Anniversary
+DESCRIPTION:In 1983 Bluford became the first African American to travel int
+ o space\, aboard the Space Shuttle Challenger.\n\nRecognition: Historical 
+ anniversary.\nFurther reading: https://en.wikipedia.org/wiki/Guion_Bluford
+URL:https://en.wikipedia.org/wiki/Guion_Bluford
+CATEGORIES:Historical anniversary
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heritage-v1-045@megabeacon.github.io
+DTSTAMP:20261224T153500Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+RRULE:FREQ=YEARLY
+SUMMARY:Lewis Howard Latimer — Birthday
+DESCRIPTION:Born in 1848\, Latimer was an inventor and draftsman who contri
+ buted to electrical lighting technology.\n\nRecognition: Proposed birthday
+  commemoration.\nFurther reading: https://en.wikipedia.org/wiki/Lewis_Howa
+ rd_Latimer
+URL:https://en.wikipedia.org/wiki/Lewis_Howard_Latimer
+CATEGORIES:Proposed birthday commemoration
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heritage-v1-046@megabeacon.github.io
+DTSTAMP:20261224T153500Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+RRULE:FREQ=YEARLY
+SUMMARY:Mae Jemison Spaceflight Anniversary
+DESCRIPTION:In 1992 Jemison launched aboard Endeavour\, becoming the first 
+ Black woman in space.\n\nRecognition: Historical anniversary.\nFurther rea
+ ding: https://en.wikipedia.org/wiki/Mae_Jemison
+URL:https://en.wikipedia.org/wiki/Mae_Jemison
+CATEGORIES:Historical anniversary
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heritage-v1-047@megabeacon.github.io
+DTSTAMP:20261224T153500Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270925
+RRULE:FREQ=YEARLY
+SUMMARY:National Museum of African American History and Culture Opening
+DESCRIPTION:The Smithsonian museum opened in Washington\, DC\, in 2016.\n\n
+ Recognition: Historical anniversary.\nFurther reading: https://en.wikipedi
+ a.org/wiki/National_Museum_of_African_American_History_and_Culture
+URL:https://en.wikipedia.org/wiki/National_Museum_of_African_American_Histo
+ ry_and_Culture
+CATEGORIES:Historical anniversary
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heritage-v1-048@megabeacon.github.io
+DTSTAMP:20261224T153500Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20270926
+RRULE:FREQ=YEARLY
+SUMMARY:Little Rock Nine Integration Anniversary
+DESCRIPTION:In 1957 nine Black students entered Central High School under f
+ ederal protection\, a milestone in school desegregation.\n\nRecognition: H
+ istorical anniversary.\nFurther reading: https://en.wikipedia.org/wiki/Lit
+ tle_Rock_Nine
+URL:https://en.wikipedia.org/wiki/Little_Rock_Nine
+CATEGORIES:Historical anniversary
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heritage-v1-049@megabeacon.github.io
+DTSTAMP:20261224T153500Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271003
+RRULE:FREQ=YEARLY
+SUMMARY:Thurgood Marshall Supreme Court Anniversary
+DESCRIPTION:Marshall took his judicial oath in 1967\, becoming the first Af
+ rican American US Supreme Court justice.\n\nRecognition: Historical annive
+ rsary.\nFurther reading: https://en.wikipedia.org/wiki/Thurgood_Marshall
+URL:https://en.wikipedia.org/wiki/Thurgood_Marshall
+CATEGORIES:Historical anniversary
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heritage-v1-050@megabeacon.github.io
+DTSTAMP:20261224T153500Z
+DTSTART;VALUE=DATE:20271017
+DTEND;VALUE=DATE:20271018
+RRULE:FREQ=YEARLY
+SUMMARY:Black Poetry Day
+DESCRIPTION:Honors Black poets on the birthday of Jupiter Hammon\, born in 
+ 1711\, an early published African American poet.\n\nRecognition: Establish
+ ed unofficial observance.\nFurther reading: https://en.wikipedia.org/wiki/
+ Black_Poetry_Day
+URL:https://en.wikipedia.org/wiki/Black_Poetry_Day
+CATEGORIES:Established unofficial observance
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heritage-v1-051@megabeacon.github.io
+DTSTAMP:20261224T153500Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271110
+RRULE:FREQ=YEARLY
+SUMMARY:Benjamin Banneker — Birthday
+DESCRIPTION:Born in 1731\, Banneker was a mathematician\, astronomer and al
+ manac author who assisted the survey of the federal district.\n\nRecogniti
+ on: Proposed birthday commemoration.\nFurther reading: https://en.wikipedi
+ a.org/wiki/Benjamin_Banneker
+URL:https://en.wikipedia.org/wiki/Benjamin_Banneker
+CATEGORIES:Proposed birthday commemoration
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heritage-v1-052@megabeacon.github.io
+DTSTAMP:20261224T153500Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+RRULE:FREQ=YEARLY
+SUMMARY:Ruby Bridges School Integration Anniversary
+DESCRIPTION:In 1960 six-year-old Bridges entered William Frantz Elementary 
+ School in New Orleans\, a landmark in school integration.\n\nRecognition: 
+ Historical anniversary.\nFurther reading: https://en.wikipedia.org/wiki/Ru
+ by_Bridges
+URL:https://en.wikipedia.org/wiki/Ruby_Bridges
+CATEGORIES:Historical anniversary
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heritage-v1-053@megabeacon.github.io
+DTSTAMP:20261224T153500Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+RRULE:FREQ=YEARLY
+SUMMARY:Shirley Chisholm — Birthday
+DESCRIPTION:Born in 1924\, Chisholm became the first Black woman elected to
+  the US Congress and sought the presidency in 1972.\n\nRecognition: Propos
+ ed birthday commemoration.\nFurther reading: https://en.wikipedia.org/wiki
+ /Shirley_Chisholm
+URL:https://en.wikipedia.org/wiki/Shirley_Chisholm
+CATEGORIES:Proposed birthday commemoration
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heritage-v1-054@megabeacon.github.io
+DTSTAMP:20261224T153500Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+RRULE:FREQ=YEARLY
+SUMMARY:Rosa Parks Day — Bus Resistance
+DESCRIPTION:On December 1\, 1955\, Parks refused to surrender her bus seat 
+ in Montgomery. Some jurisdictions observe Rosa Parks Day on her birthday i
+ nstead.\n\nRecognition: State/local and community observance.\nFurther rea
+ ding: https://en.wikipedia.org/wiki/Rosa_Parks_Day
+URL:https://en.wikipedia.org/wiki/Rosa_Parks_Day
+CATEGORIES:State/local and community observance
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heritage-v1-055@megabeacon.github.io
+DTSTAMP:20261224T153500Z
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271207
+RRULE:FREQ=YEARLY
+SUMMARY:Thirteenth Amendment Ratification
+DESCRIPTION:Ratified in 1865\, the amendment abolished slavery and involunt
+ ary servitude except as punishment for crime after conviction.\n\nRecognit
+ ion: Historical anniversary.\nFurther reading: https://en.wikipedia.org/wi
+ ki/Thirteenth_Amendment_to_the_United_States_Constitution\nAdditional sour
+ ce: https://www.archives.gov/milestone-documents/13th-amendment
+URL:https://en.wikipedia.org/wiki/Thirteenth_Amendment_to_the_United_States
+ _Constitution
+CATEGORIES:Historical anniversary
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heritage-v1-056@megabeacon.github.io
+DTSTAMP:20261224T153500Z
+DTSTART;VALUE=DATE:20271213
+DTEND;VALUE=DATE:20271214
+RRULE:FREQ=YEARLY
+SUMMARY:Ella Baker — Birthday
+DESCRIPTION:Born in 1903\, Baker organized for grassroots civil rights lead
+ ership and helped establish SNCC.\n\nRecognition: Proposed birthday commem
+ oration.\nFurther reading: https://en.wikipedia.org/wiki/Ella_Baker
+URL:https://en.wikipedia.org/wiki/Ella_Baker
+CATEGORIES:Proposed birthday commemoration
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heritage-v1-057@megabeacon.github.io
+DTSTAMP:20261224T153500Z
+DTSTART;VALUE=DATE:20271219
+DTEND;VALUE=DATE:20271220
+RRULE:FREQ=YEARLY
+SUMMARY:Carter G. Woodson — Birthday
+DESCRIPTION:Born in 1875\, Woodson established Negro History Week in 1926\,
+  the precursor to Black History Month.\n\nRecognition: Proposed birthday c
+ ommemoration.\nFurther reading: https://en.wikipedia.org/wiki/Carter_G._Wo
+ odson
+URL:https://en.wikipedia.org/wiki/Carter_G._Woodson
+CATEGORIES:Proposed birthday commemoration
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heritage-v1-058@megabeacon.github.io
+DTSTAMP:20261224T153500Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+RRULE:FREQ=YEARLY
+SUMMARY:Madam C. J. Walker — Birthday
+DESCRIPTION:Born in 1867\, Walker built a hair-care business\, trained sale
+ s agents and supported philanthropy and civil rights.\n\nRecognition: Prop
+ osed birthday commemoration.\nFurther reading: https://en.wikipedia.org/wi
+ ki/Madam_C._J._Walker
+URL:https://en.wikipedia.org/wiki/Madam_C._J._Walker
+CATEGORIES:Proposed birthday commemoration
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heritage-v1-059@megabeacon.github.io
+DTSTAMP:20261224T153500Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+RRULE:FREQ=YEARLY
+SUMMARY:Freedom’s Eve — Watch Night
+DESCRIPTION:Many African American congregations commemorate the gatherings 
+ of December 31\, 1862\, in anticipation of the Emancipation Proclamation.\
+ n\nRecognition: Established cultural and religious observance.\nFurther re
+ ading: https://en.wikipedia.org/wiki/Watchnight_service
+URL:https://en.wikipedia.org/wiki/Watchnight_service
+CATEGORIES:Established cultural and religious observance
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heritage-v1-060@megabeacon.github.io
+DTSTAMP:20261224T153500Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+RRULE:FREQ=YEARLY
+SUMMARY:Black History Month Begins
+DESCRIPTION:Celebrates African American history and achievements. Originate
+ d with Negro History Week in 1926. Observed throughout the month. This eve
+ nt marks its opening day.\n\nRecognition: National observance.\nFurther re
+ ading: https://en.wikipedia.org/wiki/Black_History_Month
+URL:https://en.wikipedia.org/wiki/Black_History_Month
+CATEGORIES:National observance
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heritage-v1-061@megabeacon.github.io
+DTSTAMP:20261224T153500Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+RRULE:FREQ=YEARLY
+SUMMARY:Black Music Month Begins
+DESCRIPTION:Recognizes the contributions of African American musicians and 
+ musical traditions. Observed throughout the month. This event marks its op
+ ening day.\n\nRecognition: National observance.\nFurther reading: https://
+ en.wikipedia.org/wiki/Black_Music_Month
+URL:https://en.wikipedia.org/wiki/Black_Music_Month
+CATEGORIES:National observance
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heritage-v1-062@megabeacon.github.io
+DTSTAMP:20261224T153500Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+RRULE:FREQ=YEARLY
+SUMMARY:Black August Begins
+DESCRIPTION:A remembrance tradition originating among incarcerated Black ac
+ tivists in California\, emphasizing study and reflection. Observed through
+ out the month. This event marks its opening day.\n\nRecognition: Establish
+ ed cultural observance.\nFurther reading: https://en.wikipedia.org/wiki/Bl
+ ack_August
+URL:https://en.wikipedia.org/wiki/Black_August
+CATEGORIES:Established cultural observance
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heritage-v1-063@megabeacon.github.io
+DTSTAMP:20261224T153500Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+RRULE:FREQ=YEARLY;BYMONTH=1;BYDAY=3MO
+SUMMARY:Martin Luther King Jr. Day
+DESCRIPTION:Federal holiday honoring King\, observed on the third Monday in
+  January.\n\nRecognition: US federal holiday.\nFurther reading: https://en
+ .wikipedia.org/wiki/Martin_Luther_King_Jr._Day
+URL:https://en.wikipedia.org/wiki/Martin_Luther_King_Jr._Day
+CATEGORIES:US federal holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
