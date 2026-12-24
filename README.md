@@ -1,46 +1,63 @@
-![Global African Heritage Calendars](heritage-social-preview.jpg)
 
-# Global African Heritage Calendars
+## 🌍 A Living Global Heritage Collection
 
-**One People. Many Nations. A Shared Legacy.**
+Our history spans continents, civilizations, generations
+and cultures.
 
-A free, open-source collection of annually recurring calendars celebrating African and diaspora history, culture, spirituality, freedom, innovation and economic achievements.
+This open-ended project recognizes African peoples,
+ethnic communities, languages, traditions and their global
+descendants, transcending modern national borders.
 
-**7 calendars · 331 recurring entries**
+### Across Africa and the Global Diaspora
 
-## Official website
+- Continental Africa
+- Caribbean & Atlantic
+- North America
+- Latin America
+- Europe
+- Asia, Middle East & Indian Ocean
 
-https://megabeacon.github.io/kwanzaa-calendar/
+### Explore Our Shared Heritage
 
-## Available calendars
+- Peoples, Languages & Oral Histories
+- Kingdoms & Civilizations
+- Traditions & Spiritual Heritage
+- Freedom & Self-Determination
+- Science, Medicine & Innovation
+- Economics & Entrepreneurship
+- Arts, Music & Literature
+- Education & Intellectual History
+- Community Leadership & Unsung Heroes
 
-Copy the subscription URL into your calendar app. A download is an import snapshot; a subscription stays connected to the feed.
+### Our Commitment
 
-| Calendar | Entries | Subscription URL |
-|---|---:|---|
-| Kwanzaa — Nguzo Saba | 7 | [Kwanzaa.ics](https://megabeacon.github.io/kwanzaa-calendar/Kwanzaa.ics) |
-| African American Heritage — Vol. 1 | 63 | [African-American-Heritage.ics](https://megabeacon.github.io/kwanzaa-calendar/African-American-Heritage.ics) |
-| African Kingdoms & Civilizations | 36 | [African-Kingdoms.ics](https://megabeacon.github.io/kwanzaa-calendar/African-Kingdoms.ics) |
-| African Independence & Liberation | 94 | [African-Liberation.ics](https://megabeacon.github.io/kwanzaa-calendar/African-Liberation.ics) |
-| Black Science & Innovation | 40 | [Black-Innovation.ics](https://megabeacon.github.io/kwanzaa-calendar/Black-Innovation.ics) |
-| Black Economics & Entrepreneurship | 33 | [Black-Economics.ics](https://megabeacon.github.io/kwanzaa-calendar/Black-Economics.ics) |
-| Black Arts, Music & Literature | 58 | [Black-Arts-Culture.ics](https://megabeacon.github.io/kwanzaa-calendar/Black-Arts-Culture.ics) |
-## How to subscribe
-- **Apple Calendar:** Calendar → Calendars → Add Calendar → Add Subscription Calendar → paste the URL.
-- **Google Calendar:** On a computer, Other calendars → + → From URL → paste the URL.
-- **Outlook on the web:** Calendar → Add calendar → Subscribe from web → paste the URL.
-## Historical integrity
-Each new event contains historical context, recognition status and further reading. Editorial educational spotlights are assigned dates, not historical anniversaries or legal holidays. Reported or traditional birthdays may require further review. The collection is not exhaustive; some themes overlap.
-The [event research catalog](heritage-events.csv) records dates, source links, reference-review status and stable event identifiers for the five new feeds.
-## Planned collections
-- Caribbean & Maroon Heritage
-- Ethiopian & Rastafari Heritage
-- Afro-Brazilian Heritage
-- Haitian Revolutionary Heritage
-- Afro-Latin American Heritage
-## Contribute
-Suggest corrections, new events or sources through [GitHub issues](https://github.com/megabeacon/kwanzaa-calendar/issues).
-## License
-Original project material is released under CC0 1.0 Universal. External references retain their respective rights.
-**Our history is not confined to February. Our heritage is not confined to America.**
-Free · Worldwide · Open source · Annually recurring
+Countries, ethnic communities and historical figures
+mentioned throughout this project are illustrative,
+not exhaustive.
+
+No community is intentionally excluded. There is no fixed
+number of countries, peoples, calendars or historical
+entries.
+
+We continuously expand existing calendars and develop
+new collections as historical research progresses.
+
+## 🤝 Community Contributions
+
+Help us document our shared heritage.
+
+Historical corrections, credible references, cultural
+traditions and suggestions for additional commemorations
+are always welcome.
+
+[Suggest a historical addition](https://github.com/megabeacon/kwanzaa-calendar/issues/new)
+
+---
+
+**Our history is not confined to February.**
+
+**Our heritage is not confined to America.**
+
+**Our identity is not confined to modern borders.**
+
+🖤❤️💚
