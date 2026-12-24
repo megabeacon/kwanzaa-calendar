@@ -1,0 +1,646 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Megabeacon//Global African Heritage Calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Black Economics & Entrepreneurship
+X-WR-CALDESC:Business ownership\, economic thought\, financial institutions
+ \, cooperative economics and enterprise across the diaspora and Africa. Ed
+ ucational dates are identified\; proposed commemorations are not legal hol
+ idays.
+BEGIN:VEVENT
+UID:economics-579e97db0c8cf2a7@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+RRULE:FREQ=YEARLY
+SUMMARY:Paul Cuffe birthday
+DESCRIPTION:Born in 1759\, Cuffe was a shipowner\, merchant and advocate of
+  Black self-determination who organized a voyage to Sierra Leone.\n\nRegio
+ n: United States / West Africa\nRecognition: Proposed educational birthday
+  commemoration (not an official holiday)\nBirthday-based educational comme
+ moration\; not a declaration of a legal holiday.\nFurther reading: https:/
+ /en.wikipedia.org/wiki/Paul_Cuffe\nProject: https://megabeacon.github.io/k
+ wanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Paul_Cuffe
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:economics-915b4f682b18a33b@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+RRULE:FREQ=YEARLY
+SUMMARY:John H. Johnson birthday
+DESCRIPTION:Born in 1918\, Johnson founded Johnson Publishing Company\, pub
+ lisher of Ebony and Jet\, expanding Black-owned media and advertising mark
+ ets.\n\nRegion: United States\nRecognition: Proposed educational birthday 
+ commemoration (not an official holiday)\nBirthday-based educational commem
+ oration\; not a declaration of a legal holiday.\nFurther reading: https://
+ en.wikipedia.org/wiki/John_H._Johnson\nProject: https://megabeacon.github.
+ io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/John_H._Johnson
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:economics-6c1fe64dfd0985fd@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+RRULE:FREQ=YEARLY
+SUMMARY:W. Arthur Lewis birthday
+DESCRIPTION:Born in 1915\, Lewis developed influential models of economic d
+ evelopment and shared the 1979 Nobel economics prize.\n\nRegion: Saint Luc
+ ia / Global\nRecognition: Proposed educational birthday commemoration (not
+  an official holiday)\nBirthday-based educational commemoration\; not a de
+ claration of a legal holiday.\nFurther reading: https://en.wikipedia.org/w
+ iki/W._Arthur_Lewis\nAdditional reference: https://www.nobelprize.org/priz
+ es/economic-sciences/1979/lewis/facts/\nProject: https://megabeacon.github
+ .io/kwanzaa-calendar/
+URL:https://www.nobelprize.org/prizes/economic-sciences/1979/lewis/facts/
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:economics-f57f2b6d2c7a2c29@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+RRULE:FREQ=YEARLY
+SUMMARY:Patrice Motsepe birthday
+DESCRIPTION:Born in 1962\, Motsepe founded African Rainbow Minerals and bec
+ ame a prominent mining entrepreneur and philanthropist.\n\nRegion: South A
+ frica\nRecognition: Proposed educational birthday commemoration (not an of
+ ficial holiday)\nBirthday-based educational commemoration\; not a declarat
+ ion of a legal holiday.\nFurther reading: https://en.wikipedia.org/wiki/Pa
+ trice_Motsepe\nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Patrice_Motsepe
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:economics-9c5ec6f8315bd643@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+RRULE:FREQ=YEARLY
+SUMMARY:Strive Masiyiwa birthday
+DESCRIPTION:Born in 1961\, Masiyiwa founded Econet and helped expand mobile
+  communications across African markets.\n\nRegion: Zimbabwe / Africa\nReco
+ gnition: Proposed educational birthday commemoration (not an official holi
+ day)\nBirthday-based educational commemoration\; not a declaration of a le
+ gal holiday.\nFurther reading: https://en.wikipedia.org/wiki/Strive_Masiyi
+ wa\nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Strive_Masiyiwa
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:economics-909b516d7be37473@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+RRULE:FREQ=YEARLY
+SUMMARY:Earl G. Graves Sr. birthday
+DESCRIPTION:Born in 1935\, Graves founded Black Enterprise magazine to docu
+ ment and support Black business ownership and investment.\n\nRegion: Unite
+ d States\nRecognition: Proposed educational birthday commemoration (not an
+  official holiday)\nBirthday-based educational commemoration\; not a decla
+ ration of a legal holiday.\nFurther reading: https://en.wikipedia.org/wiki
+ /Earl_G._Graves_Sr.\nProject: https://megabeacon.github.io/kwanzaa-calenda
+ r/
+URL:https://en.wikipedia.org/wiki/Earl_G._Graves_Sr.
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:economics-68df7509271b9ffd@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+RRULE:FREQ=YEARLY
+SUMMARY:African women's enterprise spotlight: market associations
+DESCRIPTION:Explore the role of women traders and market associations in re
+ gional commerce\, including the historic networks of Nana Benz textile mer
+ chants in Togo. This is an assigned educational date.\n\nRegion: West Afri
+ ca\nRecognition: Editorial educational spotlight (not a historical anniver
+ sary or official holiday)\nCalendar date assigned for education\; no claim
+  that the person was born or the event occurred on this date.\nFurther rea
+ ding: https://en.wikipedia.org/wiki/Nana_Benz\nProject: https://megabeacon
+ .github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Nana_Benz
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:economics-dce62127af5f5049@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+RRULE:FREQ=YEARLY
+SUMMARY:African women's cooperative enterprise spotlight
+DESCRIPTION:Explore women's collective savings\, cooperatives and informal 
+ financial networks\, including rotating savings associations. This is an a
+ ssigned educational spotlight coinciding with International Women's Day.\n
+ \nRegion: Africa / Global\nRecognition: Editorial educational spotlight (n
+ ot a historical anniversary or official holiday)\nCalendar date assigned f
+ or education\; no claim that the person was born or the event occurred on 
+ this date.\nFurther reading: https://en.wikipedia.org/wiki/Rotating_saving
+ s_and_credit_association\nProject: https://megabeacon.github.io/kwanzaa-ca
+ lendar/
+URL:https://en.wikipedia.org/wiki/Rotating_savings_and_credit_association
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:economics-125c6d85faab3811@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+RRULE:FREQ=YEARLY
+SUMMARY:Tony Elumelu birthday
+DESCRIPTION:Born in 1963\, Elumelu built a career in banking and establishe
+ d a foundation supporting entrepreneurship across Africa.\n\nRegion: Niger
+ ia / Africa\nRecognition: Proposed educational birthday commemoration (not
+  an official holiday)\nBirthday-based educational commemoration\; not a de
+ claration of a legal holiday.\nFurther reading: https://en.wikipedia.org/w
+ iki/Tony_Elumelu\nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Tony_Elumelu
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:economics-b4220c2e5b93da69@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+RRULE:FREQ=YEARLY
+SUMMARY:Ngozi Okonjo-Iweala economic leadership spotlight
+DESCRIPTION:Okonjo-Iweala served as Nigeria's finance minister and became t
+ he first woman and first African to lead the World Trade Organization in 2
+ 021. This is an assigned educational date.\n\nRegion: Nigeria / Global\nRe
+ cognition: Editorial educational spotlight (not a historical anniversary o
+ r official holiday)\nCalendar date assigned for education\; no claim that 
+ the person was born or the event occurred on this date.\nFurther reading: 
+ https://en.wikipedia.org/wiki/Ngozi_Okonjo-Iweala\nProject: https://megabe
+ acon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Ngozi_Okonjo-Iweala
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:economics-e0c10f51c6646528@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+RRULE:FREQ=YEARLY
+SUMMARY:Robert L. Johnson birthday
+DESCRIPTION:Born in 1946\, Johnson co-founded Black Entertainment Televisio
+ n\, building a major media business serving Black audiences.\n\nRegion: Un
+ ited States\nRecognition: Proposed educational birthday commemoration (not
+  an official holiday)\nBirthday-based educational commemoration\; not a de
+ claration of a legal holiday.\nFurther reading: https://en.wikipedia.org/w
+ iki/Robert_L._Johnson\nProject: https://megabeacon.github.io/kwanzaa-calen
+ dar/
+URL:https://en.wikipedia.org/wiki/Robert_L._Johnson
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:economics-d800bf4fb92dddf4@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+RRULE:FREQ=YEARLY
+SUMMARY:Aliko Dangote birthday
+DESCRIPTION:Born in 1957\, Dangote built a diversified industrial group wit
+ h major operations in cement\, food production and other sectors.\n\nRegio
+ n: Nigeria / Africa\nRecognition: Proposed educational birthday commemorat
+ ion (not an official holiday)\nBirthday-based educational commemoration\; 
+ not a declaration of a legal holiday.\nFurther reading: https://en.wikiped
+ ia.org/wiki/Aliko_Dangote\nProject: https://megabeacon.github.io/kwanzaa-c
+ alendar/
+URL:https://en.wikipedia.org/wiki/Aliko_Dangote
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:economics-1855324cd6446a1b@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+RRULE:FREQ=YEARLY
+SUMMARY:Caribbean economic development spotlight
+DESCRIPTION:Explore the work of Jamaican economist and development thinker 
+ Norman Girvan\, whose research examined Caribbean political economy and re
+ gional integration. This is an assigned educational date.\n\nRegion: Carib
+ bean\nRecognition: Editorial educational spotlight (not a historical anniv
+ ersary or official holiday)\nCalendar date assigned for education\; no cla
+ im that the person was born or the event occurred on this date.\nFurther r
+ eading: https://en.wikipedia.org/wiki/Norman_Girvan\nProject: https://mega
+ beacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Norman_Girvan
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:economics-50b73c2a1ecbc668@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+RRULE:FREQ=YEARLY
+SUMMARY:Mo Ibrahim telecommunications spotlight
+DESCRIPTION:Ibrahim founded Celtel and later a foundation focused on Africa
+ n governance and leadership. His exact birthday is not asserted here\; thi
+ s is an assigned educational date.\n\nRegion: Sudan / Africa\nRecognition:
+  Editorial educational spotlight (not a historical anniversary or official
+  holiday)\nCalendar date assigned for education\; no claim that the person
+  was born or the event occurred on this date.\nFurther reading: https://en
+ .wikipedia.org/wiki/Mo_Ibrahim\nProject: https://megabeacon.github.io/kwan
+ zaa-calendar/
+URL:https://en.wikipedia.org/wiki/Mo_Ibrahim
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:economics-2359fe182e97e7ab@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+RRULE:FREQ=YEARLY
+SUMMARY:Bethlehem Tilahun Alemu entrepreneurship spotlight
+DESCRIPTION:Alemu founded soleRebels\, a footwear enterprise combining loca
+ l craft\, manufacturing and international retail. This is an assigned educ
+ ational date.\n\nRegion: Ethiopia\nRecognition: Editorial educational spot
+ light (not a historical anniversary or official holiday)\nCalendar date as
+ signed for education\; no claim that the person was born or the event occu
+ rred on this date.\nFurther reading: https://en.wikipedia.org/wiki/Bethleh
+ em_Tilahun_Alemu\nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Bethlehem_Tilahun_Alemu
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:economics-ba6ba5de3cac5135@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+RRULE:FREQ=YEARLY
+SUMMARY:African trade and AfCFTA spotlight
+DESCRIPTION:The African Continental Free Trade Area aims to expand intra-Af
+ rican trade and economic integration. The agreement entered into force in 
+ 2019. This is an assigned educational date.\n\nRegion: Africa\nRecognition
+ : Editorial educational spotlight (not a historical anniversary or officia
+ l holiday)\nCalendar date assigned for education\; no claim that the perso
+ n was born or the event occurred on this date.\nFurther reading: https://e
+ n.wikipedia.org/wiki/African_Continental_Free_Trade_Area\nProject: https:/
+ /megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/African_Continental_Free_Trade_Area
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:economics-e027476bfc50eb0e@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+RRULE:FREQ=YEARLY
+SUMMARY:Robert Reed Church Sr. birthday
+DESCRIPTION:Born in 1839\, Church built wealth in Memphis real estate and h
+ elped establish institutions serving Black residents.\n\nRegion: United St
+ ates\nRecognition: Proposed educational birthday commemoration (not an off
+ icial holiday)\nBirthday-based educational commemoration\; not a declarati
+ on of a legal holiday.\nFurther reading: https://en.wikipedia.org/wiki/Rob
+ ert_Reed_Church\nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Robert_Reed_Church
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:economics-211869faf00c7e2f@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+RRULE:FREQ=YEARLY
+SUMMARY:Alonzo Herndon birthday
+DESCRIPTION:Born in 1858\, Herndon built a barbering and real-estate busine
+ ss and founded the insurance enterprise that became Atlanta Life.\n\nRegio
+ n: United States\nRecognition: Proposed educational birthday commemoration
+  (not an official holiday)\nBirthday-based educational commemoration\; not
+  a declaration of a legal holiday.\nFurther reading: https://en.wikipedia.
+ org/wiki/Alonzo_Herndon\nAdditional reference: https://guides.loc.gov/this
+ -month-in-business-history/june/alonzo-herndon\nProject: https://megabeaco
+ n.github.io/kwanzaa-calendar/
+URL:https://guides.loc.gov/this-month-in-business-history/june/alonzo-hernd
+ on
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:economics-91f475a7415d2f8e@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+RRULE:FREQ=YEARLY
+SUMMARY:A. G. Gaston birthday
+DESCRIPTION:Born in 1892\, Gaston developed insurance\, banking and other b
+ usinesses in Birmingham and supported civil rights efforts.\n\nRegion: Uni
+ ted States\nRecognition: Proposed educational birthday commemoration (not 
+ an official holiday)\nBirthday-based educational commemoration\; not a dec
+ laration of a legal holiday.\nFurther reading: https://en.wikipedia.org/wi
+ ki/A._G._Gaston\nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/A._G._Gaston
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:economics-b8713e21d528d5d0@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+RRULE:FREQ=YEARLY
+SUMMARY:Folorunso Alakija birthday
+DESCRIPTION:Born in 1951\, Alakija built businesses in fashion and petroleu
+ m and established philanthropic initiatives.\n\nRegion: Nigeria\nRecogniti
+ on: Proposed educational birthday commemoration (not an official holiday)\
+ nBirthday-based educational commemoration\; not a declaration of a legal h
+ oliday.\nFurther reading: https://en.wikipedia.org/wiki/Folorunso_Alakija\
+ nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Folorunso_Alakija
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:economics-fed209ae2d492e1d@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+RRULE:FREQ=YEARLY
+SUMMARY:National Negro Business League spotlight
+DESCRIPTION:Founded in 1900 by Booker T. Washington and associates\, the le
+ ague promoted Black business ownership and networking. This is an assigned
+  educational date\, not its founding anniversary.\n\nRegion: United States
+ \nRecognition: Editorial educational spotlight (not a historical anniversa
+ ry or official holiday)\nCalendar date assigned for education\; no claim t
+ hat the person was born or the event occurred on this date.\nFurther readi
+ ng: https://en.wikipedia.org/wiki/National_Negro_Business_League\nProject:
+  https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/National_Negro_Business_League
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:economics-a3c101fb8331024b@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+RRULE:FREQ=YEARLY
+SUMMARY:National Black Business Month begins
+DESCRIPTION:An established community observance encouraging recognition and
+  support of Black-owned businesses throughout August.\n\nRegion: United St
+ ates\nRecognition: Established cultural\, religious or international obser
+ vance\nFurther reading: https://en.wikipedia.org/wiki/National_Black_Busin
+ ess_Month\nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/National_Black_Business_Month
+CATEGORIES:Established cultural\, religious or international observance
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:economics-e39f881c63bae18a@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270809
+DTEND;VALUE=DATE:20270810
+RRULE:FREQ=YEARLY
+SUMMARY:Annie Turnbo Malone birthday
+DESCRIPTION:Born in 1869\, Malone developed a major beauty business and the
+  Poro training system\, creating employment and educational opportunities.
+ \n\nRegion: United States\nRecognition: Proposed educational birthday comm
+ emoration (not an official holiday)\nBirthday-based educational commemorat
+ ion\; not a declaration of a legal holiday.\nFurther reading: https://en.w
+ ikipedia.org/wiki/Annie_Turnbo_Malone\nAdditional reference: https://guide
+ s.loc.gov/african-americans-in-business/businesses-industries/entrepreneur
+ s-brands\nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://guides.loc.gov/african-americans-in-business/businesses-industr
+ ies/entrepreneurs-brands
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:economics-778ea487dd677057@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+RRULE:FREQ=YEARLY
+SUMMARY:African diaspora business spotlight: O. W. Gurley
+DESCRIPTION:Gurley acquired land in Tulsa and helped develop the Greenwood 
+ district as a center of Black enterprise. This is an assigned educational 
+ date.\n\nRegion: United States\nRecognition: Editorial educational spotlig
+ ht (not a historical anniversary or official holiday)\nCalendar date assig
+ ned for education\; no claim that the person was born or the event occurre
+ d on this date.\nFurther reading: https://en.wikipedia.org/wiki/O._W._Gurl
+ ey\nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/O._W._Gurley
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:economics-daa15cc64cf7eb7a@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+RRULE:FREQ=YEARLY
+SUMMARY:Biddy Mason birthday
+DESCRIPTION:Born in 1818\, Mason secured freedom from enslavement and becam
+ e a Los Angeles property owner\, philanthropist and community founder.\n\n
+ Region: United States\nRecognition: Proposed educational birthday commemor
+ ation (not an official holiday)\nBirthday-based educational commemoration\
+ ; not a declaration of a legal holiday.\nFurther reading: https://en.wikip
+ edia.org/wiki/Biddy_Mason\nProject: https://megabeacon.github.io/kwanzaa-c
+ alendar/
+URL:https://en.wikipedia.org/wiki/Biddy_Mason
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:economics-f393e8312e804ba4@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270819
+DTEND;VALUE=DATE:20270820
+RRULE:FREQ=YEARLY
+SUMMARY:Mary Ellen Pleasant business and abolition spotlight
+DESCRIPTION:Pleasant accumulated wealth through business and property and s
+ upported abolition and civil rights. Her birth details are uncertain\; thi
+ s is an assigned educational date.\n\nRegion: United States\nRecognition: 
+ Editorial educational spotlight (not a historical anniversary or official 
+ holiday)\nCalendar date assigned for education\; no claim that the person 
+ was born or the event occurred on this date.\nFurther reading: https://en.
+ wikipedia.org/wiki/Mary_Ellen_Pleasant\nProject: https://megabeacon.github
+ .io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Mary_Ellen_Pleasant
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:economics-26e468a5592850ce@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+RRULE:FREQ=YEARLY
+SUMMARY:Heritage spotlight: Black Wall Street and Greenwood economic legacy
+DESCRIPTION:Tulsa's Greenwood district was a thriving Black commercial comm
+ unity before the 1921 massacre. This assigned educational date focuses on 
+ enterprise\, rebuilding and the continuing economic legacy.\n\nRegion: Uni
+ ted States\nRecognition: Editorial educational spotlight (not a historical
+  anniversary or official holiday)\nCalendar date assigned for education\; 
+ no claim that the person was born or the event occurred on this date.\nFur
+ ther reading: https://en.wikipedia.org/wiki/Greenwood_District\,_Tulsa\nPr
+ oject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Greenwood_District,_Tulsa
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:economics-284907af882d4b96@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20270926
+RRULE:FREQ=YEARLY
+SUMMARY:Afro-Brazilian entrepreneurship spotlight
+DESCRIPTION:Explore the legacy of Afro-Brazilian business ownership\, inclu
+ ding the work of entrepreneur and activist Zica Assis in the beauty indust
+ ry. This is an assigned educational date.\n\nRegion: Brazil\nRecognition: 
+ Editorial educational spotlight (not a historical anniversary or official 
+ holiday)\nCalendar date assigned for education\; no claim that the person 
+ was born or the event occurred on this date.\nFurther reading: https://en.
+ wikipedia.org/wiki/Zica_Assis\nProject: https://megabeacon.github.io/kwanz
+ aa-calendar/
+URL:https://en.wikipedia.org/wiki/Zica_Assis
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:economics-64bea5db3a80ffaf@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+RRULE:FREQ=YEARLY
+SUMMARY:Black cooperative economics spotlight
+DESCRIPTION:Explore mutual aid societies\, credit unions and cooperative ow
+ nership\, including the work of scholar Jessica Gordon Nembhard on Black c
+ ooperative history. This is an assigned educational date.\n\nRegion: Globa
+ l\nRecognition: Editorial educational spotlight (not a historical annivers
+ ary or official holiday)\nCalendar date assigned for education\; no claim 
+ that the person was born or the event occurred on this date.\nFurther read
+ ing: https://en.wikipedia.org/wiki/Jessica_Gordon_Nembhard\nProject: https
+ ://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Jessica_Gordon_Nembhard
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:economics-18ff5b1e00177245@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271021
+RRULE:FREQ=YEARLY
+SUMMARY:African publishing and enterprise spotlight
+DESCRIPTION:Explore the development of African-owned publishing\, including
+  Kenyan publisher Henry Chakava and his work expanding African literature 
+ in print. This is an assigned educational date.\n\nRegion: Kenya / Africa\
+ nRecognition: Editorial educational spotlight (not a historical anniversar
+ y or official holiday)\nCalendar date assigned for education\; no claim th
+ at the person was born or the event occurred on this date.\nFurther readin
+ g: https://en.wikipedia.org/wiki/Henry_Chakava\nProject: https://megabeaco
+ n.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Henry_Chakava
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:economics-5402eb2f0057e772@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271116
+RRULE:FREQ=YEARLY
+SUMMARY:African financial inclusion spotlight
+DESCRIPTION:Mobile money services such as M-Pesa expanded access to payment
+ s and financial services in Kenya and beyond. This is an assigned educatio
+ nal date.\n\nRegion: Kenya / Africa\nRecognition: Editorial educational sp
+ otlight (not a historical anniversary or official holiday)\nCalendar date 
+ assigned for education\; no claim that the person was born or the event oc
+ curred on this date.\nFurther reading: https://en.wikipedia.org/wiki/M-Pes
+ a\nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/M-Pesa
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:economics-f1370a96c14604d2@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271121
+RRULE:FREQ=YEARLY
+SUMMARY:Africa Industrialization Day
+DESCRIPTION:The United Nations recognizes this date to raise awareness of i
+ ndustrial development in Africa and its role in sustainable economic trans
+ formation.\n\nRegion: Africa / Global\nRecognition: Established cultural\,
+  religious or international observance\nFurther reading: https://en.wikipe
+ dia.org/wiki/Africa_Industrialization_Day\nAdditional reference: https://w
+ ww.un.org/en/observances/africa-industrialization-day\nProject: https://me
+ gabeacon.github.io/kwanzaa-calendar/
+URL:https://www.un.org/en/observances/africa-industrialization-day
+CATEGORIES:Established cultural\, religious or international observance
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:economics-ed248a2c50328af1@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
+RRULE:FREQ=YEARLY
+SUMMARY:Reginald F. Lewis birthday
+DESCRIPTION:Born in 1942\, Lewis built a career in corporate acquisitions a
+ nd led the international food company TLC Beatrice.\n\nRegion: United Stat
+ es\nRecognition: Proposed educational birthday commemoration (not an offic
+ ial holiday)\nBirthday-based educational commemoration\; not a declaration
+  of a legal holiday.\nFurther reading: https://en.wikipedia.org/wiki/Regin
+ ald_Lewis\nAdditional reference: https://reginaldflewis.com/bio/\nProject:
+  https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://reginaldflewis.com/bio/
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

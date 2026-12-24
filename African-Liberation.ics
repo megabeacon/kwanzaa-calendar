@@ -1,0 +1,1691 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Megabeacon//Global African Heritage Calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:African Independence & Liberation
+X-WR-CALDESC:Independence\, emancipation\, resistance\, national heroes and
+  Pan-African solidarity across Africa\, the Caribbean and the wider diaspo
+ ra. Educational dates are identified\; proposed commemorations are not leg
+ al holidays.
+BEGIN:VEVENT
+UID:liberation-9e0926361a43597f@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+RRULE:FREQ=YEARLY
+SUMMARY:Haiti Independence Day
+DESCRIPTION:In 1804 Haiti declared independence from France following the H
+ aitian Revolution\, becoming the first independent Black republic.\n\nRegi
+ on: Haiti\nRecognition: National holiday or national observance in the nam
+ ed jurisdiction\nRecognition applies to the named jurisdiction\; substitut
+ e days and public holiday rules may vary.\nFurther reading: https://en.wik
+ ipedia.org/wiki/Haitian_Declaration_of_Independence\nProject: https://mega
+ beacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Haitian_Declaration_of_Independence
+CATEGORIES:National holiday or national observance in the named jurisdictio
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-a6b5b6bb10cbbb54@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+RRULE:FREQ=YEARLY
+SUMMARY:Sudan Independence Day
+DESCRIPTION:Sudan became independent from Anglo-Egyptian rule in 1956.\n\nR
+ egion: Sudan\nRecognition: National holiday or national observance in the 
+ named jurisdiction\nRecognition applies to the named jurisdiction\; substi
+ tute days and public holiday rules may vary.\nFurther reading: https://en.
+ wikipedia.org/wiki/History_of_Sudan_(1956%E2%80%93present)\nProject: https
+ ://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/History_of_Sudan_(1956%E2%80%93present)
+CATEGORIES:National holiday or national observance in the named jurisdictio
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-80c1b3e1ed240a64@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+RRULE:FREQ=YEARLY
+SUMMARY:Accompong Maroon Festival
+DESCRIPTION:The annual Accompong celebration honors Maroon history and trad
+ itions of autonomy and resistance. Its date is traditionally associated wi
+ th Cudjoe.\n\nRegion: Jamaica\nRecognition: Established cultural\, religio
+ us or international observance\nFurther reading: https://en.wikipedia.org/
+ wiki/Accompong\nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Accompong
+CATEGORIES:Established cultural\, religious or international observance
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-45a0e42b19d351f9@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+RRULE:FREQ=YEARLY
+SUMMARY:Patrice Lumumba remembrance
+DESCRIPTION:Lumumba\, the first prime minister of independent Congo\, was k
+ illed on this date in 1961. His legacy is central to debates about decolon
+ ization and sovereignty.\n\nRegion: DR Congo\nRecognition: Historical anni
+ versary / remembrance\nFurther reading: https://en.wikipedia.org/wiki/Patr
+ ice_Lumumba\nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Patrice_Lumumba
+CATEGORIES:Historical anniversary / remembrance
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-890b7b15e1684dc5@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+RRULE:FREQ=YEARLY
+SUMMARY:Amílcar Cabral remembrance
+DESCRIPTION:Cabral\, a leader and theorist of the independence movement aga
+ inst Portuguese colonial rule\, was assassinated on this date in 1973.\n\n
+ Region: Guinea-Bissau / Cabo Verde\nRecognition: Historical anniversary / 
+ remembrance\nFurther reading: https://en.wikipedia.org/wiki/Am%C3%ADlcar_C
+ abral\nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Am%C3%ADlcar_Cabral
+CATEGORIES:Historical anniversary / remembrance
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-4ab2298e61f28029@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+RRULE:FREQ=YEARLY
+SUMMARY:World Day for African and Afrodescendant Culture
+DESCRIPTION:UNESCO recognizes this day to celebrate African and African-des
+ cendant cultures and their contribution to humanity.\n\nRegion: Global\nRe
+ cognition: Established cultural\, religious or international observance\nF
+ urther reading: https://en.wikipedia.org/wiki/World_Day_for_African_and_Af
+ rodescendant_Culture\nAdditional reference: https://www.unesco.org/en/days
+ /african-afrodescendant-culture\nProject: https://megabeacon.github.io/kwa
+ nzaa-calendar/
+URL:https://www.unesco.org/en/days/african-afrodescendant-culture
+CATEGORIES:Established cultural\, religious or international observance
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-be600bb46b27cec2@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+RRULE:FREQ=YEARLY
+SUMMARY:Angola Liberation Struggle Day
+DESCRIPTION:Angola commemorates the beginning of the armed independence str
+ uggle in 1961.\n\nRegion: Angola\nRecognition: National holiday or nationa
+ l observance in the named jurisdiction\nRecognition applies to the named j
+ urisdiction\; substitute days and public holiday rules may vary.\nFurther 
+ reading: https://en.wikipedia.org/wiki/Angolan_War_of_Independence\nProjec
+ t: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Angolan_War_of_Independence
+CATEGORIES:National holiday or national observance in the named jurisdictio
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-5304a4934a5957ba@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+RRULE:FREQ=YEARLY
+SUMMARY:Gambia Independence Day
+DESCRIPTION:The Gambia gained independence from Britain in 1965.\n\nRegion:
+  The Gambia\nRecognition: National holiday or national observance in the n
+ amed jurisdiction\nRecognition applies to the named jurisdiction\; substit
+ ute days and public holiday rules may vary.\nFurther reading: https://en.w
+ ikipedia.org/wiki/History_of_the_Gambia\nProject: https://megabeacon.githu
+ b.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/History_of_the_Gambia
+CATEGORIES:National holiday or national observance in the named jurisdictio
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-1c555d5d8324938c@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+RRULE:FREQ=YEARLY
+SUMMARY:Berbice uprising anniversary
+DESCRIPTION:The 1763 uprising against slavery in the Dutch colony of Berbic
+ e is associated with Cuffy\, a national hero of Guyana.\n\nRegion: Guyana\
+ nRecognition: Historical anniversary / remembrance\nFurther reading: https
+ ://en.wikipedia.org/wiki/Berbice_slave_uprising\nProject: https://megabeac
+ on.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Berbice_slave_uprising
+CATEGORIES:Historical anniversary / remembrance
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-140fc660b3735530@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+RRULE:FREQ=YEARLY
+SUMMARY:Victory of Adwa
+DESCRIPTION:Ethiopian forces defeated an Italian invasion in 1896\, preserv
+ ing sovereignty at a time of European colonial expansion. Menelik II and E
+ mpress Taytu Betul played important roles.\n\nRegion: Ethiopia\nRecognitio
+ n: National holiday or national observance in the named jurisdiction\nReco
+ gnition applies to the named jurisdiction\; substitute days and public hol
+ iday rules may vary.\nFurther reading: https://en.wikipedia.org/wiki/Battl
+ e_of_Adwa\nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Battle_of_Adwa
+CATEGORIES:National holiday or national observance in the named jurisdictio
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-79891b6f01d1041d@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+RRULE:FREQ=YEARLY
+SUMMARY:Ghana Independence Day
+DESCRIPTION:In 1957 the Gold Coast became independent Ghana. Kwame Nkrumah 
+ linked national independence with wider African unity.\n\nRegion: Ghana\nR
+ ecognition: National holiday or national observance in the named jurisdict
+ ion\nRecognition applies to the named jurisdiction\; substitute days and p
+ ublic holiday rules may vary.\nFurther reading: https://en.wikipedia.org/w
+ iki/Independence_Day_(Ghana)\nProject: https://megabeacon.github.io/kwanza
+ a-calendar/
+URL:https://en.wikipedia.org/wiki/Independence_Day_(Ghana)
+CATEGORIES:National holiday or national observance in the named jurisdictio
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-9922cc1d922c49c9@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+RRULE:FREQ=YEARLY
+SUMMARY:Mauritius Independence and Republic Day
+DESCRIPTION:Mauritius became independent in 1968 and a republic on the same
+  date in 1992.\n\nRegion: Mauritius\nRecognition: National holiday or nati
+ onal observance in the named jurisdiction\nRecognition applies to the name
+ d jurisdiction\; substitute days and public holiday rules may vary.\nFurth
+ er reading: https://en.wikipedia.org/wiki/History_of_Mauritius\nProject: h
+ ttps://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/History_of_Mauritius
+CATEGORIES:National holiday or national observance in the named jurisdictio
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-c2d7732917031dde@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+RRULE:FREQ=YEARLY
+SUMMARY:Tunisia Independence Day
+DESCRIPTION:Tunisia gained independence from France in 1956.\n\nRegion: Tun
+ isia\nRecognition: National holiday or national observance in the named ju
+ risdiction\nRecognition applies to the named jurisdiction\; substitute day
+ s and public holiday rules may vary.\nFurther reading: https://en.wikipedi
+ a.org/wiki/History_of_Tunisia\nProject: https://megabeacon.github.io/kwanz
+ aa-calendar/
+URL:https://en.wikipedia.org/wiki/History_of_Tunisia
+CATEGORIES:National holiday or national observance in the named jurisdictio
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-6b78160d781116cf@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+RRULE:FREQ=YEARLY
+SUMMARY:Namibia Independence Day
+DESCRIPTION:Namibia became independent in 1990 after a long liberation stru
+ ggle and international negotiations.\n\nRegion: Namibia\nRecognition: Nati
+ onal holiday or national observance in the named jurisdiction\nRecognition
+  applies to the named jurisdiction\; substitute days and public holiday ru
+ les may vary.\nFurther reading: https://en.wikipedia.org/wiki/Independence
+ _Day_(Namibia)\nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Independence_Day_(Namibia)
+CATEGORIES:National holiday or national observance in the named jurisdictio
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-dff0e2f6a5dea92d@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+RRULE:FREQ=YEARLY
+SUMMARY:Senegal Independence Day
+DESCRIPTION:Senegal commemorates the 1960 transfer-of-power agreements with
+  France. The Mali Federation became independent in June and Senegal later 
+ separated.\n\nRegion: Senegal\nRecognition: National holiday or national o
+ bservance in the named jurisdiction\nRecognition applies to the named juri
+ sdiction\; substitute days and public holiday rules may vary.\nFurther rea
+ ding: https://en.wikipedia.org/wiki/History_of_Senegal\nProject: https://m
+ egabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/History_of_Senegal
+CATEGORIES:National holiday or national observance in the named jurisdictio
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-469360e4a10a1522@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+RRULE:FREQ=YEARLY
+SUMMARY:Toussaint Louverture remembrance
+DESCRIPTION:The Haitian revolutionary leader died in French captivity in 18
+ 03. His leadership helped transform the struggle against slavery in Saint-
+ Domingue.\n\nRegion: Haiti\nRecognition: Historical anniversary / remembra
+ nce\nFurther reading: https://en.wikipedia.org/wiki/Toussaint_Louverture\n
+ Project: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Toussaint_Louverture
+CATEGORIES:Historical anniversary / remembrance
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-e7274f881ca506e0@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+RRULE:FREQ=YEARLY
+SUMMARY:Bussa rebellion anniversary
+DESCRIPTION:The 1816 rebellion against slavery is associated with Bussa\, a
+  national hero of Barbados. The uprising began on April 14.\n\nRegion: Bar
+ bados\nRecognition: Historical anniversary / remembrance\nFurther reading:
+  https://en.wikipedia.org/wiki/Bussa's_rebellion\nProject: https://megabea
+ con.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Bussa's_rebellion
+CATEGORIES:Historical anniversary / remembrance
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-54805269c73f80b4@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+RRULE:FREQ=YEARLY
+SUMMARY:Zimbabwe Independence Day
+DESCRIPTION:Zimbabwe became independent in 1980 after a liberation war and 
+ negotiated settlement.\n\nRegion: Zimbabwe\nRecognition: National holiday 
+ or national observance in the named jurisdiction\nRecognition applies to t
+ he named jurisdiction\; substitute days and public holiday rules may vary.
+ \nFurther reading: https://en.wikipedia.org/wiki/Independence_Day_(Zimbabw
+ e)\nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Independence_Day_(Zimbabwe)
+CATEGORIES:National holiday or national observance in the named jurisdictio
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-80cef583c219cbca@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+RRULE:FREQ=YEARLY
+SUMMARY:Grounation Day
+DESCRIPTION:Rastafari communities commemorate Emperor Haile Selassie I's 19
+ 66 visit to Jamaica\, a major moment in the movement's history.\n\nRegion:
+  Jamaica / Rastafari\nRecognition: Established cultural\, religious or int
+ ernational observance\nFurther reading: https://en.wikipedia.org/wiki/Grou
+ nation_Day\nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Grounation_Day
+CATEGORIES:Established cultural\, religious or international observance
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-088172602deea7e2@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270427
+RRULE:FREQ=YEARLY
+SUMMARY:Tanzania Union Day
+DESCRIPTION:Tanganyika and Zanzibar united in 1964\, forming the state late
+ r named Tanzania.\n\nRegion: Tanzania\nRecognition: National holiday or na
+ tional observance in the named jurisdiction\nRecognition applies to the na
+ med jurisdiction\; substitute days and public holiday rules may vary.\nFur
+ ther reading: https://en.wikipedia.org/wiki/Union_Day_(Tanzania)\nProject:
+  https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Union_Day_(Tanzania)
+CATEGORIES:National holiday or national observance in the named jurisdictio
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-5d208aa02e244ad4@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+RRULE:FREQ=YEARLY
+SUMMARY:Sierra Leone Independence Day
+DESCRIPTION:Sierra Leone became independent from Britain in 1961.\n\nRegion
+ : Sierra Leone\nRecognition: National holiday or national observance in th
+ e named jurisdiction\nRecognition applies to the named jurisdiction\; subs
+ titute days and public holiday rules may vary.\nFurther reading: https://e
+ n.wikipedia.org/wiki/History_of_Sierra_Leone\nProject: https://megabeacon.
+ github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/History_of_Sierra_Leone
+CATEGORIES:National holiday or national observance in the named jurisdictio
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-a7f9243d759a3c9e@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+RRULE:FREQ=YEARLY
+SUMMARY:South Africa Freedom Day
+DESCRIPTION:South Africa commemorates its first democratic election with un
+ iversal adult suffrage in 1994\, marking the end of apartheid rule.\n\nReg
+ ion: South Africa\nRecognition: National holiday or national observance in
+  the named jurisdiction\nRecognition applies to the named jurisdiction\; s
+ ubstitute days and public holiday rules may vary.\nFurther reading: https:
+ //en.wikipedia.org/wiki/Freedom_Day_(South_Africa)\nProject: https://megab
+ eacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Freedom_Day_(South_Africa)
+CATEGORIES:National holiday or national observance in the named jurisdictio
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-d1cea2e31634c1bf@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+RRULE:FREQ=YEARLY
+SUMMARY:Togo Independence Day
+DESCRIPTION:Togo became independent from French administration in 1960.\n\n
+ Region: Togo\nRecognition: National holiday or national observance in the 
+ named jurisdiction\nRecognition applies to the named jurisdiction\; substi
+ tute days and public holiday rules may vary.\nFurther reading: https://en.
+ wikipedia.org/wiki/History_of_Togo\nProject: https://megabeacon.github.io/
+ kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/History_of_Togo
+CATEGORIES:National holiday or national observance in the named jurisdictio
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-316af16964a498d7@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+RRULE:FREQ=YEARLY
+SUMMARY:Ethiopian Patriots' Victory Day
+DESCRIPTION:Commemorates the liberation of Ethiopia from Italian occupation
+  and Haile Selassie's return to Addis Ababa in 1941.\n\nRegion: Ethiopia\n
+ Recognition: National holiday or national observance in the named jurisdic
+ tion\nRecognition applies to the named jurisdiction\; substitute days and 
+ public holiday rules may vary.\nFurther reading: https://en.wikipedia.org/
+ wiki/Patriots'_Victory_Day\nProject: https://megabeacon.github.io/kwanzaa-
+ calendar/
+URL:https://en.wikipedia.org/wiki/Patriots'_Victory_Day
+CATEGORIES:National holiday or national observance in the named jurisdictio
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-80f5ab828b20de3c@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+RRULE:FREQ=YEARLY
+SUMMARY:Brazil abolition of slavery
+DESCRIPTION:The Lei Áurea abolished slavery in 1888. The anniversary is al
+ so an occasion to examine the lack of reparations and continued racial ine
+ quality.\n\nRegion: Brazil\nRecognition: Historical anniversary / remembra
+ nce\nFurther reading: https://en.wikipedia.org/wiki/Lei_%C3%81urea\nProjec
+ t: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Lei_%C3%81urea
+CATEGORIES:Historical anniversary / remembrance
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-b2b2b1d9a5f1c33b@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+RRULE:FREQ=YEARLY
+SUMMARY:Haitian Flag Day
+DESCRIPTION:Commemorates the creation of the Haitian flag in 1803 during th
+ e struggle for independence.\n\nRegion: Haiti\nRecognition: National holid
+ ay or national observance in the named jurisdiction\nRecognition applies t
+ o the named jurisdiction\; substitute days and public holiday rules may va
+ ry.\nFurther reading: https://en.wikipedia.org/wiki/Haitian_Flag_Day\nProj
+ ect: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Haitian_Flag_Day
+CATEGORIES:National holiday or national observance in the named jurisdictio
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-6631c92e99340919@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+RRULE:FREQ=YEARLY
+SUMMARY:Cameroon National Day
+DESCRIPTION:Cameroon commemorates the 1972 referendum that established a un
+ itary state. This is distinct from the country's independence and reunific
+ ation anniversaries.\n\nRegion: Cameroon\nRecognition: National holiday or
+  national observance in the named jurisdiction\nRecognition applies to the
+  named jurisdiction\; substitute days and public holiday rules may vary.\n
+ Further reading: https://en.wikipedia.org/wiki/National_Day_(Cameroon)\nPr
+ oject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/National_Day_(Cameroon)
+CATEGORIES:National holiday or national observance in the named jurisdictio
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-138e6cdc2253aa66@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+RRULE:FREQ=YEARLY
+SUMMARY:Afro-Colombian Day
+DESCRIPTION:Colombia recognizes Afro-Colombian history and culture on the a
+ nniversary of the 1851 law abolishing slavery.\n\nRegion: Colombia\nRecogn
+ ition: Established cultural\, religious or international observance\nFurth
+ er reading: https://en.wikipedia.org/wiki/Afro-Colombian_Day\nProject: htt
+ ps://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Afro-Colombian_Day
+CATEGORIES:Established cultural\, religious or international observance
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-3bb90219597bc4ee@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270525
+RRULE:FREQ=YEARLY
+SUMMARY:Eritrea Independence Day
+DESCRIPTION:Eritrean independence is celebrated on May 24\, marking liberat
+ ion in 1991 and formal independence in 1993.\n\nRegion: Eritrea\nRecogniti
+ on: National holiday or national observance in the named jurisdiction\nRec
+ ognition applies to the named jurisdiction\; substitute days and public ho
+ liday rules may vary.\nFurther reading: https://en.wikipedia.org/wiki/Inde
+ pendence_Day_(Eritrea)\nProject: https://megabeacon.github.io/kwanzaa-cale
+ ndar/
+URL:https://en.wikipedia.org/wiki/Independence_Day_(Eritrea)
+CATEGORIES:National holiday or national observance in the named jurisdictio
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-deaf234e28924d45@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+RRULE:FREQ=YEARLY
+SUMMARY:Africa Day / African Liberation Day
+DESCRIPTION:The Organization of African Unity was founded on this date in 1
+ 963 in Addis Ababa. Africa Day recognizes continental unity and the histor
+ y of liberation.\n\nRegion: Africa / Global\nRecognition: Established cult
+ ural\, religious or international observance\nFurther reading: https://en.
+ wikipedia.org/wiki/Africa_Day\nAdditional reference: https://au.int/en/au-
+ holidays\nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://au.int/en/au-holidays
+CATEGORIES:Established cultural\, religious or international observance
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-7f6454a07127df6e@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+RRULE:FREQ=YEARLY
+SUMMARY:South Africa Youth Day
+DESCRIPTION:Remembers the 1976 Soweto student uprising against apartheid ed
+ ucation policies and honors youth participation in liberation.\n\nRegion: 
+ South Africa\nRecognition: National holiday or national observance in the 
+ named jurisdiction\nRecognition applies to the named jurisdiction\; substi
+ tute days and public holiday rules may vary.\nFurther reading: https://en.
+ wikipedia.org/wiki/Youth_Day_(South_Africa)\nProject: https://megabeacon.g
+ ithub.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Youth_Day_(South_Africa)
+CATEGORIES:National holiday or national observance in the named jurisdictio
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-0980a2eca74d40c1@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270626
+RRULE:FREQ=YEARLY
+SUMMARY:Mozambique Independence Day
+DESCRIPTION:Mozambique became independent from Portugal in 1975 after a lib
+ eration struggle led by FRELIMO.\n\nRegion: Mozambique\nRecognition: Natio
+ nal holiday or national observance in the named jurisdiction\nRecognition 
+ applies to the named jurisdiction\; substitute days and public holiday rul
+ es may vary.\nFurther reading: https://en.wikipedia.org/wiki/History_of_Mo
+ zambique\nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/History_of_Mozambique
+CATEGORIES:National holiday or national observance in the named jurisdictio
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-27a7e9752c5fafc2@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+RRULE:FREQ=YEARLY
+SUMMARY:Madagascar Independence Day
+DESCRIPTION:Madagascar became independent from France in 1960.\n\nRegion: M
+ adagascar\nRecognition: National holiday or national observance in the nam
+ ed jurisdiction\nRecognition applies to the named jurisdiction\; substitut
+ e days and public holiday rules may vary.\nFurther reading: https://en.wik
+ ipedia.org/wiki/History_of_Madagascar\nProject: https://megabeacon.github.
+ io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/History_of_Madagascar
+CATEGORIES:National holiday or national observance in the named jurisdictio
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-2666954c703c28e4@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+RRULE:FREQ=YEARLY
+SUMMARY:Djibouti Independence Day
+DESCRIPTION:Djibouti gained independence from France in 1977.\n\nRegion: Dj
+ ibouti\nRecognition: National holiday or national observance in the named 
+ jurisdiction\nRecognition applies to the named jurisdiction\; substitute d
+ ays and public holiday rules may vary.\nFurther reading: https://en.wikipe
+ dia.org/wiki/History_of_Djibouti\nProject: https://megabeacon.github.io/kw
+ anzaa-calendar/
+URL:https://en.wikipedia.org/wiki/History_of_Djibouti
+CATEGORIES:National holiday or national observance in the named jurisdictio
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-a55c986071015fd9@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270630
+RRULE:FREQ=YEARLY
+SUMMARY:Seychelles Independence Day
+DESCRIPTION:Seychelles became independent from Britain in 1976.\n\nRegion: 
+ Seychelles\nRecognition: National holiday or national observance in the na
+ med jurisdiction\nRecognition applies to the named jurisdiction\; substitu
+ te days and public holiday rules may vary.\nFurther reading: https://en.wi
+ kipedia.org/wiki/History_of_Seychelles\nProject: https://megabeacon.github
+ .io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/History_of_Seychelles
+CATEGORIES:National holiday or national observance in the named jurisdictio
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-3d7347e5e658bd3f@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+RRULE:FREQ=YEARLY
+SUMMARY:DR Congo Independence Day
+DESCRIPTION:The Congo became independent from Belgium in 1960. The subseque
+ nt Congo Crisis exposed the challenges of postcolonial sovereignty.\n\nReg
+ ion: DR Congo\nRecognition: National holiday or national observance in the
+  named jurisdiction\nRecognition applies to the named jurisdiction\; subst
+ itute days and public holiday rules may vary.\nFurther reading: https://en
+ .wikipedia.org/wiki/Independence_Day_(Democratic_Republic_of_the_Congo)\nP
+ roject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Independence_Day_(Democratic_Republic_of_
+ the_Congo)
+CATEGORIES:National holiday or national observance in the named jurisdictio
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-33ab25ae7072ce49@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+RRULE:FREQ=YEARLY
+SUMMARY:Burundi Independence Day
+DESCRIPTION:Burundi gained independence from Belgian administration in 1962
+ .\n\nRegion: Burundi\nRecognition: National holiday or national observance
+  in the named jurisdiction\nRecognition applies to the named jurisdiction\
+ ; substitute days and public holiday rules may vary.\nFurther reading: htt
+ ps://en.wikipedia.org/wiki/History_of_Burundi\nProject: https://megabeacon
+ .github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/History_of_Burundi
+CATEGORIES:National holiday or national observance in the named jurisdictio
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-16a889668f522eb0@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+RRULE:FREQ=YEARLY
+SUMMARY:Rwanda Independence Day
+DESCRIPTION:Rwanda gained independence from Belgian administration in 1962.
+ \n\nRegion: Rwanda\nRecognition: National holiday or national observance i
+ n the named jurisdiction\nRecognition applies to the named jurisdiction\; 
+ substitute days and public holiday rules may vary.\nFurther reading: https
+ ://en.wikipedia.org/wiki/History_of_Rwanda\nProject: https://megabeacon.gi
+ thub.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/History_of_Rwanda
+CATEGORIES:National holiday or national observance in the named jurisdictio
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-29f4ee37457c8b06@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+RRULE:FREQ=YEARLY
+SUMMARY:Somalia Independence and Union Day
+DESCRIPTION:In 1960 the former British Somaliland and Italian-administered 
+ Trust Territory united to form the Somali Republic.\n\nRegion: Somalia\nRe
+ cognition: National holiday or national observance in the named jurisdicti
+ on\nRecognition applies to the named jurisdiction\; substitute days and pu
+ blic holiday rules may vary.\nFurther reading: https://en.wikipedia.org/wi
+ ki/History_of_Somalia\nProject: https://megabeacon.github.io/kwanzaa-calen
+ dar/
+URL:https://en.wikipedia.org/wiki/History_of_Somalia
+CATEGORIES:National holiday or national observance in the named jurisdictio
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-b203e2f8c98027a4@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+RRULE:FREQ=YEARLY
+SUMMARY:Rwanda Liberation Day
+DESCRIPTION:Rwanda marks the 1994 capture of Kigali by the Rwandan Patrioti
+ c Front\, a decisive milestone in ending the genocide against the Tutsi.\n
+ \nRegion: Rwanda\nRecognition: National holiday or national observance in 
+ the named jurisdiction\nRecognition applies to the named jurisdiction\; su
+ bstitute days and public holiday rules may vary.\nFurther reading: https:/
+ /en.wikipedia.org/wiki/Liberation_Day_(Rwanda)\nProject: https://megabeaco
+ n.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Liberation_Day_(Rwanda)
+CATEGORIES:National holiday or national observance in the named jurisdictio
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-6495c09b301868f1@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+RRULE:FREQ=YEARLY
+SUMMARY:Algeria Independence Day
+DESCRIPTION:Algeria celebrates independence from France in 1962 following a
+  prolonged war of independence.\n\nRegion: Algeria\nRecognition: National 
+ holiday or national observance in the named jurisdiction\nRecognition appl
+ ies to the named jurisdiction\; substitute days and public holiday rules m
+ ay vary.\nFurther reading: https://en.wikipedia.org/wiki/Algerian_War\nPro
+ ject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Algerian_War
+CATEGORIES:National holiday or national observance in the named jurisdictio
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-2650ca918f51027f@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+RRULE:FREQ=YEARLY
+SUMMARY:Cabo Verde Independence Day
+DESCRIPTION:Cabo Verde became independent from Portugal in 1975.\n\nRegion:
+  Cabo Verde\nRecognition: National holiday or national observance in the n
+ amed jurisdiction\nRecognition applies to the named jurisdiction\; substit
+ ute days and public holiday rules may vary.\nFurther reading: https://en.w
+ ikipedia.org/wiki/History_of_Cape_Verde\nProject: https://megabeacon.githu
+ b.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/History_of_Cape_Verde
+CATEGORIES:National holiday or national observance in the named jurisdictio
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-669b3ada6c567066@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270707
+RRULE:FREQ=YEARLY
+SUMMARY:Comoros Independence Day
+DESCRIPTION:Comoros declared independence from France in 1975\; Mayotte rem
+ ained under French administration.\n\nRegion: Comoros\nRecognition: Nation
+ al holiday or national observance in the named jurisdiction\nRecognition a
+ pplies to the named jurisdiction\; substitute days and public holiday rule
+ s may vary.\nFurther reading: https://en.wikipedia.org/wiki/History_of_the
+ _Comoros\nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/History_of_the_Comoros
+CATEGORIES:National holiday or national observance in the named jurisdictio
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-369c473e02980fd4@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270707
+RRULE:FREQ=YEARLY
+SUMMARY:Malawi Independence Day
+DESCRIPTION:Malawi became independent from Britain in 1964.\n\nRegion: Mala
+ wi\nRecognition: National holiday or national observance in the named juri
+ sdiction\nRecognition applies to the named jurisdiction\; substitute days 
+ and public holiday rules may vary.\nFurther reading: https://en.wikipedia.
+ org/wiki/History_of_Malawi\nProject: https://megabeacon.github.io/kwanzaa-
+ calendar/
+URL:https://en.wikipedia.org/wiki/History_of_Malawi
+CATEGORIES:National holiday or national observance in the named jurisdictio
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-dfa97e18e0202810@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270710
+RRULE:FREQ=YEARLY
+SUMMARY:South Sudan Independence Day
+DESCRIPTION:South Sudan became an independent state in 2011 following a ref
+ erendum.\n\nRegion: South Sudan\nRecognition: National holiday or national
+  observance in the named jurisdiction\nRecognition applies to the named ju
+ risdiction\; substitute days and public holiday rules may vary.\nFurther r
+ eading: https://en.wikipedia.org/wiki/Independence_of_South_Sudan\nProject
+ : https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Independence_of_South_Sudan
+CATEGORIES:National holiday or national observance in the named jurisdictio
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-2d53dfcb0938c4e5@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270713
+RRULE:FREQ=YEARLY
+SUMMARY:São Tomé and Príncipe Independence Day
+DESCRIPTION:The islands gained independence from Portugal in 1975.\n\nRegio
+ n: São Tomé and Príncipe\nRecognition: National holiday or national obs
+ ervance in the named jurisdiction\nRecognition applies to the named jurisd
+ iction\; substitute days and public holiday rules may vary.\nFurther readi
+ ng: https://en.wikipedia.org/wiki/History_of_S%C3%A3o_Tom%C3%A9_and_Pr%C3%
+ ADncipe\nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/History_of_S%C3%A3o_Tom%C3%A9_and_Pr%C3%A
+ Dncipe
+CATEGORIES:National holiday or national observance in the named jurisdictio
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-b81227d194197d97@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+RRULE:FREQ=YEARLY
+SUMMARY:Nelson Mandela International Day
+DESCRIPTION:The United Nations recognizes Mandela's birthday as a day of se
+ rvice and reflection on his role in the anti-apartheid struggle and democr
+ atic transition.\n\nRegion: South Africa / Global\nRecognition: Establishe
+ d cultural\, religious or international observance\nFurther reading: https
+ ://en.wikipedia.org/wiki/Mandela_Day\nAdditional reference: https://www.un
+ .org/en/events/mandeladay/\nProject: https://megabeacon.github.io/kwanzaa-
+ calendar/
+URL:https://www.un.org/en/events/mandeladay/
+CATEGORIES:Established cultural\, religious or international observance
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-c9060a854c1f088a@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270724
+RRULE:FREQ=YEARLY
+SUMMARY:Haile Selassie I birthday
+DESCRIPTION:Born in 1892\, Haile Selassie was Ethiopia's emperor and an imp
+ ortant figure in Pan-African diplomacy and Rastafari. His reign also faced
+  criticism over governance and inequality.\n\nRegion: Ethiopia / Global\nR
+ ecognition: Proposed educational birthday commemoration (not an official h
+ oliday)\nBirthday-based educational commemoration\; not a declaration of a
+  legal holiday.\nFurther reading: https://en.wikipedia.org/wiki/Haile_Sela
+ ssie\nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Haile_Selassie
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-ef2d650981a920fb@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270727
+RRULE:FREQ=YEARLY
+SUMMARY:Liberia Independence Day
+DESCRIPTION:Liberia declared independence in 1847. Its founding history inc
+ ludes African American settlement and complex relations with Indigenous co
+ mmunities.\n\nRegion: Liberia\nRecognition: National holiday or national o
+ bservance in the named jurisdiction\nRecognition applies to the named juri
+ sdiction\; substitute days and public holiday rules may vary.\nFurther rea
+ ding: https://en.wikipedia.org/wiki/History_of_Liberia\nProject: https://m
+ egabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/History_of_Liberia
+CATEGORIES:National holiday or national observance in the named jurisdictio
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-a173e37ac2848246@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+RRULE:FREQ=YEARLY
+SUMMARY:Pan-African Women's Day
+DESCRIPTION:The African Union recognizes July 31 to honor African women's c
+ ontributions to liberation\, development and continental unity.\n\nRegion:
+  Africa / Global\nRecognition: Established cultural\, religious or interna
+ tional observance\nFurther reading: https://en.wikipedia.org/wiki/Pan-Afri
+ can_Women's_Organization\nAdditional reference: https://au.int/en/au-holid
+ ays\nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://au.int/en/au-holidays
+CATEGORIES:Established cultural\, religious or international observance
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-60ae0c6712165be4@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+RRULE:FREQ=YEARLY
+SUMMARY:Benin Independence Day
+DESCRIPTION:The Republic of Dahomey\, later Benin\, became independent from
+  France in 1960.\n\nRegion: Benin\nRecognition: National holiday or nation
+ al observance in the named jurisdiction\nRecognition applies to the named 
+ jurisdiction\; substitute days and public holiday rules may vary.\nFurther
+  reading: https://en.wikipedia.org/wiki/History_of_Benin\nProject: https:/
+ /megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/History_of_Benin
+CATEGORIES:National holiday or national observance in the named jurisdictio
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-5b4c65947f347ca9@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+RRULE:FREQ=YEARLY
+SUMMARY:Caribbean Emancipation Day
+DESCRIPTION:Marks the 1834 abolition of slavery in much of the British Empi
+ re. Apprenticeship continued in many colonies until 1838\; local observanc
+ e dates differ.\n\nRegion: Caribbean\nRecognition: Established cultural\, 
+ religious or international observance\nFurther reading: https://en.wikiped
+ ia.org/wiki/Emancipation_Day\nProject: https://megabeacon.github.io/kwanza
+ a-calendar/
+URL:https://en.wikipedia.org/wiki/Emancipation_Day
+CATEGORIES:Established cultural\, religious or international observance
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-076c2e7548bec52a@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270804
+RRULE:FREQ=YEARLY
+SUMMARY:Niger Independence Day
+DESCRIPTION:Niger became independent from France in 1960.\n\nRegion: Niger\
+ nRecognition: National holiday or national observance in the named jurisdi
+ ction\nRecognition applies to the named jurisdiction\; substitute days and
+  public holiday rules may vary.\nFurther reading: https://en.wikipedia.org
+ /wiki/History_of_Niger\nProject: https://megabeacon.github.io/kwanzaa-cale
+ ndar/
+URL:https://en.wikipedia.org/wiki/History_of_Niger
+CATEGORIES:National holiday or national observance in the named jurisdictio
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-b1d23b02bf853f97@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
+RRULE:FREQ=YEARLY
+SUMMARY:Burkina Faso Independence Anniversary
+DESCRIPTION:Upper Volta\, later Burkina Faso\, became independent from Fran
+ ce in 1960. Its separate national day is observed in December.\n\nRegion: 
+ Burkina Faso\nRecognition: Historical anniversary / remembrance\nFurther r
+ eading: https://en.wikipedia.org/wiki/History_of_Burkina_Faso\nProject: ht
+ tps://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/History_of_Burkina_Faso
+CATEGORIES:Historical anniversary / remembrance
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-dea26e0035e25fa3@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270807
+RRULE:FREQ=YEARLY
+SUMMARY:Jamaica Independence Day
+DESCRIPTION:Jamaica became independent from Britain in 1962.\n\nRegion: Jam
+ aica\nRecognition: National holiday or national observance in the named ju
+ risdiction\nRecognition applies to the named jurisdiction\; substitute day
+ s and public holiday rules may vary.\nFurther reading: https://en.wikipedi
+ a.org/wiki/Independence_Day_(Jamaica)\nProject: https://megabeacon.github.
+ io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Independence_Day_(Jamaica)
+CATEGORIES:National holiday or national observance in the named jurisdictio
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-38f4ca4ecf1e4b3f@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+RRULE:FREQ=YEARLY
+SUMMARY:Côte d'Ivoire Independence Day
+DESCRIPTION:Côte d'Ivoire became independent from France in 1960.\n\nRegio
+ n: Côte d'Ivoire\nRecognition: National holiday or national observance in
+  the named jurisdiction\nRecognition applies to the named jurisdiction\; s
+ ubstitute days and public holiday rules may vary.\nFurther reading: https:
+ //en.wikipedia.org/wiki/History_of_Ivory_Coast\nProject: https://megabeaco
+ n.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/History_of_Ivory_Coast
+CATEGORIES:National holiday or national observance in the named jurisdictio
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-b17566a66f8a4ea7@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270811
+DTEND;VALUE=DATE:20270812
+RRULE:FREQ=YEARLY
+SUMMARY:Chad Independence Day
+DESCRIPTION:Chad became independent from France in 1960.\n\nRegion: Chad\nR
+ ecognition: National holiday or national observance in the named jurisdict
+ ion\nRecognition applies to the named jurisdiction\; substitute days and p
+ ublic holiday rules may vary.\nFurther reading: https://en.wikipedia.org/w
+ iki/History_of_Chad\nProject: https://megabeacon.github.io/kwanzaa-calenda
+ r/
+URL:https://en.wikipedia.org/wiki/History_of_Chad
+CATEGORIES:National holiday or national observance in the named jurisdictio
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-cd871e9e30920cb7@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270813
+DTEND;VALUE=DATE:20270814
+RRULE:FREQ=YEARLY
+SUMMARY:Central African Republic Independence Day
+DESCRIPTION:The Central African Republic gained independence from France in
+  1960.\n\nRegion: Central African Republic\nRecognition: National holiday 
+ or national observance in the named jurisdiction\nRecognition applies to t
+ he named jurisdiction\; substitute days and public holiday rules may vary.
+ \nFurther reading: https://en.wikipedia.org/wiki/History_of_the_Central_Af
+ rican_Republic\nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/History_of_the_Central_African_Republic
+CATEGORIES:National holiday or national observance in the named jurisdictio
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-179f2c17367e5cd9@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+RRULE:FREQ=YEARLY
+SUMMARY:Republic of Congo Independence Day
+DESCRIPTION:The Republic of Congo became independent from France in 1960.\n
+ \nRegion: Republic of Congo\nRecognition: National holiday or national obs
+ ervance in the named jurisdiction\nRecognition applies to the named jurisd
+ iction\; substitute days and public holiday rules may vary.\nFurther readi
+ ng: https://en.wikipedia.org/wiki/History_of_the_Republic_of_the_Congo\nPr
+ oject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/History_of_the_Republic_of_the_Congo
+CATEGORIES:National holiday or national observance in the named jurisdictio
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-9004ab7c964fa884@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+RRULE:FREQ=YEARLY
+SUMMARY:Gabon Independence Day
+DESCRIPTION:Gabon became independent from France in 1960.\n\nRegion: Gabon\
+ nRecognition: National holiday or national observance in the named jurisdi
+ ction\nRecognition applies to the named jurisdiction\; substitute days and
+  public holiday rules may vary.\nFurther reading: https://en.wikipedia.org
+ /wiki/History_of_Gabon\nProject: https://megabeacon.github.io/kwanzaa-cale
+ ndar/
+URL:https://en.wikipedia.org/wiki/History_of_Gabon
+CATEGORIES:National holiday or national observance in the named jurisdictio
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-41a0f335e1ddc84c@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270823
+DTEND;VALUE=DATE:20270824
+RRULE:FREQ=YEARLY
+SUMMARY:International Slave Trade Remembrance Day
+DESCRIPTION:UNESCO commemorates the night of August 22–23\, 1791\, when t
+ he uprising in Saint-Domingue began\, and reflects on the history and abol
+ ition of the slave trade.\n\nRegion: Global / Haiti\nRecognition: Establis
+ hed cultural\, religious or international observance\nFurther reading: htt
+ ps://en.wikipedia.org/wiki/International_Day_for_the_Remembrance_of_the_Sl
+ ave_Trade_and_its_Abolition\nAdditional reference: https://www.unesco.org/
+ en/days/slave-trade-remembrance\nProject: https://megabeacon.github.io/kwa
+ nzaa-calendar/
+URL:https://www.unesco.org/en/days/slave-trade-remembrance
+CATEGORIES:Established cultural\, religious or international observance
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-a912dc8d71a6754f@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+RRULE:FREQ=YEARLY
+SUMMARY:International Day for People of African Descent
+DESCRIPTION:The UN observance promotes recognition of the contributions\, r
+ ights and dignity of people of African descent worldwide.\n\nRegion: Globa
+ l\nRecognition: Established cultural\, religious or international observan
+ ce\nFurther reading: https://en.wikipedia.org/wiki/International_Day_for_P
+ eople_of_African_Descent\nAdditional reference: https://www.un.org/en/obse
+ rvances/african-descent-day\nProject: https://megabeacon.github.io/kwanzaa
+ -calendar/
+URL:https://www.un.org/en/observances/african-descent-day
+CATEGORIES:Established cultural\, religious or international observance
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-ea2e370ffd2eaacf@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+RRULE:FREQ=YEARLY
+SUMMARY:Trinidad and Tobago Independence Day
+DESCRIPTION:Trinidad and Tobago gained independence from Britain in 1962.\n
+ \nRegion: Trinidad and Tobago\nRecognition: National holiday or national o
+ bservance in the named jurisdiction\nRecognition applies to the named juri
+ sdiction\; substitute days and public holiday rules may vary.\nFurther rea
+ ding: https://en.wikipedia.org/wiki/Independence_Day_(Trinidad_and_Tobago)
+ \nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Independence_Day_(Trinidad_and_Tobago)
+CATEGORIES:National holiday or national observance in the named jurisdictio
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-a41dcf4ce7714354@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270907
+RRULE:FREQ=YEARLY
+SUMMARY:Eswatini Independence Day
+DESCRIPTION:Swaziland\, now Eswatini\, gained independence from Britain in 
+ 1968.\n\nRegion: Eswatini\nRecognition: National holiday or national obser
+ vance in the named jurisdiction\nRecognition applies to the named jurisdic
+ tion\; substitute days and public holiday rules may vary.\nFurther reading
+ : https://en.wikipedia.org/wiki/History_of_Eswatini\nProject: https://mega
+ beacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/History_of_Eswatini
+CATEGORIES:National holiday or national observance in the named jurisdictio
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-c5e291874d16fac3@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270908
+RRULE:FREQ=YEARLY
+SUMMARY:Brazil Independence Day
+DESCRIPTION:Brazil commemorates its 1822 declaration of independence from P
+ ortugal. Slavery remained legal until 1888\, a crucial distinction in the 
+ history of Afro-Brazilians.\n\nRegion: Brazil\nRecognition: National holid
+ ay or national observance in the named jurisdiction\nRecognition applies t
+ o the named jurisdiction\; substitute days and public holiday rules may va
+ ry.\nFurther reading: https://en.wikipedia.org/wiki/Independence_Day_(Braz
+ il)\nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Independence_Day_(Brazil)
+CATEGORIES:National holiday or national observance in the named jurisdictio
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-99ffb97ca3f443df@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270910
+RRULE:FREQ=YEARLY
+SUMMARY:African Union Day
+DESCRIPTION:The African Union observes September 9\, recalling the 1999 Sir
+ te Declaration calling for the establishment of the African Union.\n\nRegi
+ on: Africa\nRecognition: Established cultural\, religious or international
+  observance\nFurther reading: https://en.wikipedia.org/wiki/Sirte_Declarat
+ ion\nAdditional reference: https://au.int/en/au-holidays\nProject: https:/
+ /megabeacon.github.io/kwanzaa-calendar/
+URL:https://au.int/en/au-holidays
+CATEGORIES:Established cultural\, religious or international observance
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-0e20f52fc70701be@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+RRULE:FREQ=YEARLY
+SUMMARY:Steve Biko remembrance
+DESCRIPTION:Biko\, a leader of the Black Consciousness Movement\, died in p
+ olice custody in 1977. His writings and organizing shaped anti-apartheid r
+ esistance.\n\nRegion: South Africa\nRecognition: Historical anniversary / 
+ remembrance\nFurther reading: https://en.wikipedia.org/wiki/Steve_Biko\nPr
+ oject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Steve_Biko
+CATEGORIES:Historical anniversary / remembrance
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-93372773c56cd1ed@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270922
+RRULE:FREQ=YEARLY
+SUMMARY:Kwame Nkrumah birthday
+DESCRIPTION:Born in 1909\, Nkrumah led Ghana to independence and advocated 
+ continental unity. His presidency also drew criticism for restrictions on 
+ political opposition.\n\nRegion: Ghana\nRecognition: Proposed educational 
+ birthday commemoration (not an official holiday)\nBirthday-based education
+ al commemoration\; not a declaration of a legal holiday.\nFurther reading:
+  https://en.wikipedia.org/wiki/Kwame_Nkrumah\nProject: https://megabeacon.
+ github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Kwame_Nkrumah
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-cec1e1cd4951b2c7@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270923
+RRULE:FREQ=YEARLY
+SUMMARY:Mali Independence Day
+DESCRIPTION:Mali declared independence as a separate republic in 1960 after
+  the dissolution of the Mali Federation.\n\nRegion: Mali\nRecognition: Nat
+ ional holiday or national observance in the named jurisdiction\nRecognitio
+ n applies to the named jurisdiction\; substitute days and public holiday r
+ ules may vary.\nFurther reading: https://en.wikipedia.org/wiki/History_of_
+ Mali\nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/History_of_Mali
+CATEGORIES:National holiday or national observance in the named jurisdictio
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-42518c9b6d7891bc@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270925
+RRULE:FREQ=YEARLY
+SUMMARY:Guinea-Bissau Independence Day
+DESCRIPTION:Guinea-Bissau declared independence from Portugal in 1973\; Por
+ tugal recognized it in 1974.\n\nRegion: Guinea-Bissau\nRecognition: Nation
+ al holiday or national observance in the named jurisdiction\nRecognition a
+ pplies to the named jurisdiction\; substitute days and public holiday rule
+ s may vary.\nFurther reading: https://en.wikipedia.org/wiki/History_of_Gui
+ nea-Bissau\nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/History_of_Guinea-Bissau
+CATEGORIES:National holiday or national observance in the named jurisdictio
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-cd914dacf8002d10@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+RRULE:FREQ=YEARLY
+SUMMARY:Botswana Independence Day
+DESCRIPTION:Botswana gained independence from Britain in 1966.\n\nRegion: B
+ otswana\nRecognition: National holiday or national observance in the named
+  jurisdiction\nRecognition applies to the named jurisdiction\; substitute 
+ days and public holiday rules may vary.\nFurther reading: https://en.wikip
+ edia.org/wiki/History_of_Botswana\nProject: https://megabeacon.github.io/k
+ wanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/History_of_Botswana
+CATEGORIES:National holiday or national observance in the named jurisdictio
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-6391a6cc15f9a738@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+RRULE:FREQ=YEARLY
+SUMMARY:Nigeria Independence Day
+DESCRIPTION:Nigeria became independent from Britain in 1960.\n\nRegion: Nig
+ eria\nRecognition: National holiday or national observance in the named ju
+ risdiction\nRecognition applies to the named jurisdiction\; substitute day
+ s and public holiday rules may vary.\nFurther reading: https://en.wikipedi
+ a.org/wiki/Independence_Day_(Nigeria)\nProject: https://megabeacon.github.
+ io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Independence_Day_(Nigeria)
+CATEGORIES:National holiday or national observance in the named jurisdictio
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-85b316a2b49adc1d@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271003
+RRULE:FREQ=YEARLY
+SUMMARY:Guinea Independence Day
+DESCRIPTION:Guinea became independent from France in 1958.\n\nRegion: Guine
+ a\nRecognition: National holiday or national observance in the named juris
+ diction\nRecognition applies to the named jurisdiction\; substitute days a
+ nd public holiday rules may vary.\nFurther reading: https://en.wikipedia.o
+ rg/wiki/History_of_Guinea\nProject: https://megabeacon.github.io/kwanzaa-c
+ alendar/
+URL:https://en.wikipedia.org/wiki/History_of_Guinea
+CATEGORIES:National holiday or national observance in the named jurisdictio
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-23d9561672d54677@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+RRULE:FREQ=YEARLY
+SUMMARY:Uganda Independence Day
+DESCRIPTION:Uganda gained independence from Britain in 1962.\n\nRegion: Uga
+ nda\nRecognition: National holiday or national observance in the named jur
+ isdiction\nRecognition applies to the named jurisdiction\; substitute days
+  and public holiday rules may vary.\nFurther reading: https://en.wikipedia
+ .org/wiki/History_of_Uganda\nProject: https://megabeacon.github.io/kwanzaa
+ -calendar/
+URL:https://en.wikipedia.org/wiki/History_of_Uganda
+CATEGORIES:National holiday or national observance in the named jurisdictio
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-af26d073acd65762@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271013
+RRULE:FREQ=YEARLY
+SUMMARY:Equatorial Guinea Independence Day
+DESCRIPTION:Equatorial Guinea became independent from Spain in 1968.\n\nReg
+ ion: Equatorial Guinea\nRecognition: National holiday or national observan
+ ce in the named jurisdiction\nRecognition applies to the named jurisdictio
+ n\; substitute days and public holiday rules may vary.\nFurther reading: h
+ ttps://en.wikipedia.org/wiki/History_of_Equatorial_Guinea\nProject: https:
+ //megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/History_of_Equatorial_Guinea
+CATEGORIES:National holiday or national observance in the named jurisdictio
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-40e187188d1e568e@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271015
+RRULE:FREQ=YEARLY
+SUMMARY:Julius Nyerere remembrance
+DESCRIPTION:Nyerere died on this date in 1999. Tanzania commemorates its fo
+ unding president\, known for African unity\, education and the contested l
+ egacy of Ujamaa policies.\n\nRegion: Tanzania\nRecognition: Historical ann
+ iversary / remembrance\nFurther reading: https://en.wikipedia.org/wiki/Jul
+ ius_Nyerere\nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Julius_Nyerere
+CATEGORIES:Historical anniversary / remembrance
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-ec30ca25e2645289@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+RRULE:FREQ=YEARLY
+SUMMARY:Thomas Sankara remembrance
+DESCRIPTION:Sankara was killed in 1987. His government pursued public healt
+ h\, education\, women's participation and economic self-reliance\; its pol
+ itical record is also debated.\n\nRegion: Burkina Faso\nRecognition: Histo
+ rical anniversary / remembrance\nFurther reading: https://en.wikipedia.org
+ /wiki/Thomas_Sankara\nProject: https://megabeacon.github.io/kwanzaa-calend
+ ar/
+URL:https://en.wikipedia.org/wiki/Thomas_Sankara
+CATEGORIES:Historical anniversary / remembrance
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-465361d7557f8b92@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20271017
+DTEND;VALUE=DATE:20271018
+RRULE:FREQ=YEARLY
+SUMMARY:Jean-Jacques Dessalines remembrance
+DESCRIPTION:Dessalines proclaimed Haitian independence in 1804 and was kill
+ ed on this date in 1806. His role in independence and the violence of the 
+ revolutionary period remain subjects of historical study.\n\nRegion: Haiti
+ \nRecognition: Historical anniversary / remembrance\nFurther reading: http
+ s://en.wikipedia.org/wiki/Jean-Jacques_Dessalines\nProject: https://megabe
+ acon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Jean-Jacques_Dessalines
+CATEGORIES:Historical anniversary / remembrance
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-da3448d64bbf80f3@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271021
+RRULE:FREQ=YEARLY
+SUMMARY:Kenya Mashujaa Day
+DESCRIPTION:Kenya honors national heroes\, including people who contributed
+  to independence and national development.\n\nRegion: Kenya\nRecognition: 
+ National holiday or national observance in the named jurisdiction\nRecogni
+ tion applies to the named jurisdiction\; substitute days and public holida
+ y rules may vary.\nFurther reading: https://en.wikipedia.org/wiki/Mashujaa
+ _Day\nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Mashujaa_Day
+CATEGORIES:National holiday or national observance in the named jurisdictio
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-85ef2b1e22d35bf2@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20271024
+DTEND;VALUE=DATE:20271025
+RRULE:FREQ=YEARLY
+SUMMARY:Zambia Independence Day
+DESCRIPTION:Northern Rhodesia became independent Zambia in 1964.\n\nRegion:
+  Zambia\nRecognition: National holiday or national observance in the named
+  jurisdiction\nRecognition applies to the named jurisdiction\; substitute 
+ days and public holiday rules may vary.\nFurther reading: https://en.wikip
+ edia.org/wiki/History_of_Zambia\nProject: https://megabeacon.github.io/kwa
+ nzaa-calendar/
+URL:https://en.wikipedia.org/wiki/History_of_Zambia
+CATEGORIES:National holiday or national observance in the named jurisdictio
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-89ca715ecc7d1a92@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+RRULE:FREQ=YEARLY
+SUMMARY:Antigua and Barbuda Independence Day
+DESCRIPTION:Antigua and Barbuda became independent from Britain in 1981.\n\
+ nRegion: Antigua and Barbuda\nRecognition: National holiday or national ob
+ servance in the named jurisdiction\nRecognition applies to the named juris
+ diction\; substitute days and public holiday rules may vary.\nFurther read
+ ing: https://en.wikipedia.org/wiki/History_of_Antigua_and_Barbuda\nProject
+ : https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/History_of_Antigua_and_Barbuda
+CATEGORIES:National holiday or national observance in the named jurisdictio
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-037d8eb61e2c4bcb@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271103
+RRULE:FREQ=YEARLY
+SUMMARY:Haile Selassie coronation anniversary
+DESCRIPTION:Haile Selassie was crowned emperor in 1930. The anniversary is 
+ especially significant in Rastafari religious traditions.\n\nRegion: Ethio
+ pia / Rastafari\nRecognition: Established cultural\, religious or internat
+ ional observance\nFurther reading: https://en.wikipedia.org/wiki/Haile_Sel
+ assie\nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Haile_Selassie
+CATEGORIES:Established cultural\, religious or international observance
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-b899de8cec621fbd@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271104
+RRULE:FREQ=YEARLY
+SUMMARY:Dominica Independence Day
+DESCRIPTION:Dominica gained independence from Britain in 1978.\n\nRegion: D
+ ominica\nRecognition: National holiday or national observance in the named
+  jurisdiction\nRecognition applies to the named jurisdiction\; substitute 
+ days and public holiday rules may vary.\nFurther reading: https://en.wikip
+ edia.org/wiki/History_of_Dominica\nProject: https://megabeacon.github.io/k
+ wanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/History_of_Dominica
+CATEGORIES:National holiday or national observance in the named jurisdictio
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-5f8d9c9f6775f9b9@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+RRULE:FREQ=YEARLY
+SUMMARY:Angola Independence Day
+DESCRIPTION:Angola became independent from Portugal in 1975 amid a conflict
+  that developed into a prolonged civil war.\n\nRegion: Angola\nRecognition
+ : National holiday or national observance in the named jurisdiction\nRecog
+ nition applies to the named jurisdiction\; substitute days and public holi
+ day rules may vary.\nFurther reading: https://en.wikipedia.org/wiki/Histor
+ y_of_Angola\nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/History_of_Angola
+CATEGORIES:National holiday or national observance in the named jurisdictio
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-3b41829e30ad5259@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271119
+RRULE:FREQ=YEARLY
+SUMMARY:Battle of Vertières anniversary
+DESCRIPTION:The 1803 victory was a decisive milestone in the Haitian Revolu
+ tion and preceded independence in 1804.\n\nRegion: Haiti\nRecognition: Nat
+ ional holiday or national observance in the named jurisdiction\nRecognitio
+ n applies to the named jurisdiction\; substitute days and public holiday r
+ ules may vary.\nFurther reading: https://en.wikipedia.org/wiki/Battle_of_V
+ erti%C3%A8res\nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Battle_of_Verti%C3%A8res
+CATEGORIES:National holiday or national observance in the named jurisdictio
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-d7adc9da1b26092f@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271119
+RRULE:FREQ=YEARLY
+SUMMARY:Morocco Independence Day
+DESCRIPTION:Morocco commemorates the 1955 return of Sultan Mohammed V and t
+ he restoration of sovereignty that culminated in independence in 1956.\n\n
+ Region: Morocco\nRecognition: National holiday or national observance in t
+ he named jurisdiction\nRecognition applies to the named jurisdiction\; sub
+ stitute days and public holiday rules may vary.\nFurther reading: https://
+ en.wikipedia.org/wiki/Independence_Day_(Morocco)\nProject: https://megabea
+ con.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Independence_Day_(Morocco)
+CATEGORIES:National holiday or national observance in the named jurisdictio
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-52b6f4dde6e1b526@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271121
+RRULE:FREQ=YEARLY
+SUMMARY:Black Consciousness Day
+DESCRIPTION:Brazil's national holiday honors Zumbi dos Palmares and Afro-Br
+ azilian resistance\, identity and rights. It became a nationwide public ho
+ liday under Law 14.759 of 2023.\n\nRegion: Brazil\nRecognition: National h
+ oliday or national observance in the named jurisdiction\nRecognition appli
+ es to the named jurisdiction\; substitute days and public holiday rules ma
+ y vary.\nFurther reading: https://en.wikipedia.org/wiki/Black_Awareness_Da
+ y\nAdditional reference: https://www.planalto.gov.br/ccivil_03/_ato2023-20
+ 26/2023/lei/l14759.htm\nProject: https://megabeacon.github.io/kwanzaa-cale
+ ndar/
+URL:https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm
+CATEGORIES:National holiday or national observance in the named jurisdictio
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-7a3c24b49d9b94d3@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20271128
+DTEND;VALUE=DATE:20271129
+RRULE:FREQ=YEARLY
+SUMMARY:Mauritania Independence Day
+DESCRIPTION:Mauritania gained independence from France in 1960.\n\nRegion: 
+ Mauritania\nRecognition: National holiday or national observance in the na
+ med jurisdiction\nRecognition applies to the named jurisdiction\; substitu
+ te days and public holiday rules may vary.\nFurther reading: https://en.wi
+ kipedia.org/wiki/History_of_Mauritania\nProject: https://megabeacon.github
+ .io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/History_of_Mauritania
+CATEGORIES:National holiday or national observance in the named jurisdictio
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-bdaa7a0ce0c26a9a@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+RRULE:FREQ=YEARLY
+SUMMARY:Barbados Independence and Republic Day
+DESCRIPTION:Barbados became independent in 1966 and transitioned to a repub
+ lic on the same date in 2021.\n\nRegion: Barbados\nRecognition: National h
+ oliday or national observance in the named jurisdiction\nRecognition appli
+ es to the named jurisdiction\; substitute days and public holiday rules ma
+ y vary.\nFurther reading: https://en.wikipedia.org/wiki/History_of_Barbado
+ s\nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/History_of_Barbados
+CATEGORIES:National holiday or national observance in the named jurisdictio
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-bf371a990080b9a7@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
+RRULE:FREQ=YEARLY
+SUMMARY:Tanganyika Independence Day
+DESCRIPTION:Tanganyika became independent from Britain in 1961\, before its
+  1964 union with Zanzibar.\n\nRegion: Tanzania\nRecognition: National holi
+ day or national observance in the named jurisdiction\nRecognition applies 
+ to the named jurisdiction\; substitute days and public holiday rules may v
+ ary.\nFurther reading: https://en.wikipedia.org/wiki/Tanganyika_(1961%E2%8
+ 0%931964)\nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Tanganyika_(1961%E2%80%931964)
+CATEGORIES:National holiday or national observance in the named jurisdictio
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-e8553c6f095d72b1@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20271212
+DTEND;VALUE=DATE:20271213
+RRULE:FREQ=YEARLY
+SUMMARY:Kenya Jamhuri Day
+DESCRIPTION:Kenya became independent in 1963 and a republic on the same dat
+ e in 1964.\n\nRegion: Kenya\nRecognition: National holiday or national obs
+ ervance in the named jurisdiction\nRecognition applies to the named jurisd
+ iction\; substitute days and public holiday rules may vary.\nFurther readi
+ ng: https://en.wikipedia.org/wiki/Jamhuri_Day\nProject: https://megabeacon
+ .github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Jamhuri_Day
+CATEGORIES:National holiday or national observance in the named jurisdictio
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-4349ce7669a1714c@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
+RRULE:FREQ=YEARLY
+SUMMARY:South Africa Day of Reconciliation
+DESCRIPTION:The public holiday was established after apartheid to encourage
+  reconciliation and recognition of different historical experiences.\n\nRe
+ gion: South Africa\nRecognition: National holiday or national observance i
+ n the named jurisdiction\nRecognition applies to the named jurisdiction\; 
+ substitute days and public holiday rules may vary.\nFurther reading: https
+ ://en.wikipedia.org/wiki/Day_of_Reconciliation\nProject: https://megabeaco
+ n.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Day_of_Reconciliation
+CATEGORIES:National holiday or national observance in the named jurisdictio
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-5d28b161ba170a3a@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+RRULE:FREQ=YEARLY
+SUMMARY:Libya Independence Anniversary
+DESCRIPTION:Libya became independent in 1951 following Italian colonial rul
+ e and postwar international administration.\n\nRegion: Libya\nRecognition:
+  Historical anniversary / remembrance\nFurther reading: https://en.wikiped
+ ia.org/wiki/Independence_Day_(Libya)\nProject: https://megabeacon.github.i
+ o/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Independence_Day_(Libya)
+CATEGORIES:Historical anniversary / remembrance
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liberation-b5b30981fae14d7e@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+RRULE:FREQ=YEARLY
+SUMMARY:Sam Sharpe and Baptist War anniversary
+DESCRIPTION:The 1831–1832 uprising against slavery\, associated with Jama
+ ican national hero Sam Sharpe\, helped intensify pressure for abolition in
+  the British Caribbean.\n\nRegion: Jamaica\nRecognition: Historical annive
+ rsary / remembrance\nFurther reading: https://en.wikipedia.org/wiki/Baptis
+ t_War\nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Baptist_War
+CATEGORIES:Historical anniversary / remembrance
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

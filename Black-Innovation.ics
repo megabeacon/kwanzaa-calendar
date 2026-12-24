@@ -1,0 +1,766 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Megabeacon//Global African Heritage Calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Black Science & Innovation
+X-WR-CALDESC:Scientists\, physicians\, engineers\, inventors and research m
+ ilestones across Africa and the diaspora. Educational dates are identified
+ \; proposed commemorations are not legal holidays.
+BEGIN:VEVENT
+UID:science-595abfeecd4c3b8e@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+RRULE:FREQ=YEARLY
+SUMMARY:Otis Boykin invention legacy spotlight
+DESCRIPTION:Boykin developed improved electrical resistors and other electr
+ onic components. His work is associated with applications in electronics a
+ nd medical devices\; this is an educational date\, not a birthday.\n\nRegi
+ on: United States\nRecognition: Editorial educational spotlight (not a his
+ torical anniversary or official holiday)\nCalendar date assigned for educa
+ tion\; no claim that the person was born or the event occurred on this dat
+ e.\nFurther reading: https://en.wikipedia.org/wiki/Otis_Boykin\nProject: h
+ ttps://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Otis_Boykin
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:science-53c9ff2622b1f7b0@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+RRULE:FREQ=YEARLY
+SUMMARY:Enedina Alves Marques birthday
+DESCRIPTION:Born in 1913\, Marques became a pioneering Black woman engineer
+  in Brazil\, working in civil engineering and public infrastructure.\n\nRe
+ gion: Brazil\nRecognition: Proposed educational birthday commemoration (no
+ t an official holiday)\nBirthday-based educational commemoration\; not a d
+ eclaration of a legal holiday.\nFurther reading: https://en.wikipedia.org/
+ wiki/Enedina_Alves_Marques\nProject: https://megabeacon.github.io/kwanzaa-
+ calendar/
+URL:https://en.wikipedia.org/wiki/Enedina_Alves_Marques
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:science-ba4b72fd5464ee07@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+RRULE:FREQ=YEARLY
+SUMMARY:Daniel Hale Williams birthday
+DESCRIPTION:Born in 1856\, Williams founded Provident Hospital and performe
+ d pioneering surgery to repair a wound to the pericardium in 1893.\n\nRegi
+ on: United States\nRecognition: Proposed educational birthday commemoratio
+ n (not an official holiday)\nBirthday-based educational commemoration\; no
+ t a declaration of a legal holiday.\nFurther reading: https://en.wikipedia
+ .org/wiki/Daniel_Hale_Williams\nProject: https://megabeacon.github.io/kwan
+ zaa-calendar/
+URL:https://en.wikipedia.org/wiki/Daniel_Hale_Williams
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:science-74418106575830e7@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+RRULE:FREQ=YEARLY
+SUMMARY:Charles Henry Turner birthday
+DESCRIPTION:Born in 1867\, Turner investigated animal behavior and learning
+ \, especially in insects\, challenging assumptions about their cognitive a
+ bilities.\n\nRegion: United States\nRecognition: Proposed educational birt
+ hday commemoration (not an official holiday)\nBirthday-based educational c
+ ommemoration\; not a declaration of a legal holiday.\nFurther reading: htt
+ ps://en.wikipedia.org/wiki/Charles_Henry_Turner\nProject: https://megabeac
+ on.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Charles_Henry_Turner
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:science-18af080d8a9f49f5@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+RRULE:FREQ=YEARLY
+SUMMARY:African medical science spotlight: Kizzmekia Corbett
+DESCRIPTION:Corbett contributed to research on coronavirus vaccines\, inclu
+ ding work on the mRNA-1273 COVID-19 vaccine. This is an assigned education
+ al date.\n\nRegion: United States / Global\nRecognition: Editorial educati
+ onal spotlight (not a historical anniversary or official holiday)\nCalenda
+ r date assigned for education\; no claim that the person was born or the e
+ vent occurred on this date.\nFurther reading: https://en.wikipedia.org/wik
+ i/Kizzmekia_Corbett\nProject: https://megabeacon.github.io/kwanzaa-calenda
+ r/
+URL:https://en.wikipedia.org/wiki/Kizzmekia_Corbett
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:science-f22168461a79999a@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+RRULE:FREQ=YEARLY
+SUMMARY:James E. West birthday
+DESCRIPTION:Born in 1931\, West co-invented the foil electret microphone wi
+ th Gerhard Sessler\, a technology widely used in audio devices.\n\nRegion:
+  United States\nRecognition: Proposed educational birthday commemoration (
+ not an official holiday)\nBirthday-based educational commemoration\; not a
+  declaration of a legal holiday.\nFurther reading: https://en.wikipedia.or
+ g/wiki/James_Edward_Maceo_West\nProject: https://megabeacon.github.io/kwan
+ zaa-calendar/
+URL:https://en.wikipedia.org/wiki/James_Edward_Maceo_West
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:science-77fa44e8b93a3afd@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+RRULE:FREQ=YEARLY
+SUMMARY:Women and Girls in Science: African diaspora spotlight
+DESCRIPTION:The UN observance promotes equal participation in science. This
+  calendar highlights African and diaspora women in research\, engineering 
+ and medicine.\n\nRegion: Global\nRecognition: Established cultural\, relig
+ ious or international observance\nFurther reading: https://en.wikipedia.or
+ g/wiki/International_Day_of_Women_and_Girls_in_Science\nAdditional referen
+ ce: https://www.un.org/en/observances/women-and-girls-in-science-day\nProj
+ ect: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://www.un.org/en/observances/women-and-girls-in-science-day
+CATEGORIES:Established cultural\, religious or international observance
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:science-fc8cc6b945dc8324@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+RRULE:FREQ=YEARLY
+SUMMARY:Mark Dean birthday
+DESCRIPTION:Born in 1957\, Dean contributed to IBM personal computer archit
+ ecture and holds patents connected with PC development.\n\nRegion: United 
+ States\nRecognition: Proposed educational birthday commemoration (not an o
+ fficial holiday)\nBirthday-based educational commemoration\; not a declara
+ tion of a legal holiday.\nFurther reading: https://en.wikipedia.org/wiki/M
+ ark_Dean_(computer_scientist)\nProject: https://megabeacon.github.io/kwanz
+ aa-calendar/
+URL:https://en.wikipedia.org/wiki/Mark_Dean_(computer_scientist)
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:science-5a52a63eb818785f@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+RRULE:FREQ=YEARLY
+SUMMARY:Garrett Morgan birthday
+DESCRIPTION:Born in 1877\, Morgan patented a safety hood and a traffic sign
+ al with an intermediate warning position.\n\nRegion: United States\nRecogn
+ ition: Proposed educational birthday commemoration (not an official holida
+ y)\nBirthday-based educational commemoration\; not a declaration of a lega
+ l holiday.\nFurther reading: https://en.wikipedia.org/wiki/Garrett_Morgan\
+ nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Garrett_Morgan
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:science-1dc042e8e1a2ab36@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+RRULE:FREQ=YEARLY
+SUMMARY:African biomedical research spotlight
+DESCRIPTION:Jean-Jacques Muyembe-Tamfum contributed to the identification a
+ nd study of Ebola and to research on treatments. This is an assigned educa
+ tional date.\n\nRegion: DR Congo / Africa\nRecognition: Editorial educatio
+ nal spotlight (not a historical anniversary or official holiday)\nCalendar
+  date assigned for education\; no claim that the person was born or the ev
+ ent occurred on this date.\nFurther reading: https://en.wikipedia.org/wiki
+ /Jean-Jacques_Muyembe-Tamfum\nProject: https://megabeacon.github.io/kwanza
+ a-calendar/
+URL:https://en.wikipedia.org/wiki/Jean-Jacques_Muyembe-Tamfum
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:science-e32306daa92c420b@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+RRULE:FREQ=YEARLY
+SUMMARY:Rebecca Lee Crumpler birthday
+DESCRIPTION:Born in 1831\, Crumpler became the first Black woman known to e
+ arn a medical degree in the United States and published a medical guide.\n
+ \nRegion: United States\nRecognition: Proposed educational birthday commem
+ oration (not an official holiday)\nBirthday-based educational commemoratio
+ n\; not a declaration of a legal holiday.\nFurther reading: https://en.wik
+ ipedia.org/wiki/Rebecca_Lee_Crumpler\nProject: https://megabeacon.github.i
+ o/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Rebecca_Lee_Crumpler
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:science-a71fd917e9b8fb94@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+RRULE:FREQ=YEARLY
+SUMMARY:African engineering spotlight: Nii Quaynor
+DESCRIPTION:Quaynor helped develop internet infrastructure and networking i
+ nstitutions in Africa. This is an assigned educational date.\n\nRegion: Gh
+ ana / Africa\nRecognition: Editorial educational spotlight (not a historic
+ al anniversary or official holiday)\nCalendar date assigned for education\
+ ; no claim that the person was born or the event occurred on this date.\nF
+ urther reading: https://en.wikipedia.org/wiki/Nii_Quaynor\nProject: https:
+ //megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Nii_Quaynor
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:science-5a9cc66a24e2d2e8@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+RRULE:FREQ=YEARLY
+SUMMARY:Wangari Maathai birthday
+DESCRIPTION:Born in 1940\, the biologist founded the Green Belt Movement an
+ d received the 2004 Nobel Peace Prize for work linking environmental susta
+ inability and civic participation.\n\nRegion: Kenya\nRecognition: Proposed
+  educational birthday commemoration (not an official holiday)\nBirthday-ba
+ sed educational commemoration\; not a declaration of a legal holiday.\nFur
+ ther reading: https://en.wikipedia.org/wiki/Wangari_Maathai\nAdditional re
+ ference: https://www.nobelprize.org/prizes/peace/2004/maathai/facts/\nProj
+ ect: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://www.nobelprize.org/prizes/peace/2004/maathai/facts/
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:science-3010567dec726d95@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+RRULE:FREQ=YEARLY
+SUMMARY:Mary Jackson birthday
+DESCRIPTION:Born in 1921\, Jackson became NASA's first Black woman engineer
+  in 1958 and later worked to improve employment opportunities for women.\n
+ \nRegion: United States\nRecognition: Proposed educational birthday commem
+ oration (not an official holiday)\nBirthday-based educational commemoratio
+ n\; not a declaration of a legal holiday.\nFurther reading: https://en.wik
+ ipedia.org/wiki/Mary_Jackson_(engineer)\nAdditional reference: https://www
+ .nasa.gov/people/mary-w-jackson-biography/\nProject: https://megabeacon.gi
+ thub.io/kwanzaa-calendar/
+URL:https://www.nasa.gov/people/mary-w-jackson-biography/
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:science-1073a9848666b158@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+RRULE:FREQ=YEARLY
+SUMMARY:Percy Julian birthday
+DESCRIPTION:Born in 1899\, Julian pioneered chemical synthesis of medicinal
+  compounds from plant materials\, helping make steroid-based medicines mor
+ e accessible.\n\nRegion: United States\nRecognition: Proposed educational 
+ birthday commemoration (not an official holiday)\nBirthday-based education
+ al commemoration\; not a declaration of a legal holiday.\nFurther reading:
+  https://en.wikipedia.org/wiki/Percy_Lavon_Julian\nProject: https://megabe
+ acon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Percy_Lavon_Julian
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:science-fb658a113797b7fb@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+RRULE:FREQ=YEARLY
+SUMMARY:David Blackwell birthday
+DESCRIPTION:Born in 1919\, Blackwell made major contributions to probabilit
+ y\, statistics\, game theory and information theory.\n\nRegion: United Sta
+ tes\nRecognition: Proposed educational birthday commemoration (not an offi
+ cial holiday)\nBirthday-based educational commemoration\; not a declaratio
+ n of a legal holiday.\nFurther reading: https://en.wikipedia.org/wiki/Davi
+ d_Blackwell\nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/David_Blackwell
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:science-a89caddf2e3fab2b@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+RRULE:FREQ=YEARLY
+SUMMARY:Mary Seacole remembrance
+DESCRIPTION:Seacole died on this date in 1881. She was a Jamaican-born heal
+ er and businesswoman who provided care and supplies during the Crimean War
+ .\n\nRegion: Jamaica / United Kingdom\nRecognition: Historical anniversary
+  / remembrance\nFurther reading: https://en.wikipedia.org/wiki/Mary_Seacol
+ e\nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Mary_Seacole
+CATEGORIES:Historical anniversary / remembrance
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:science-9fb68d031842d8bf@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+RRULE:FREQ=YEARLY
+SUMMARY:African telecommunications research spotlight
+DESCRIPTION:Explore the work of African engineers and researchers in teleco
+ mmunications\, including Nigerian computer scientist and engineer Ndubuisi
+  Ekekwe. This is an assigned educational date.\n\nRegion: Africa / Global\
+ nRecognition: Editorial educational spotlight (not a historical anniversar
+ y or official holiday)\nCalendar date assigned for education\; no claim th
+ at the person was born or the event occurred on this date.\nFurther readin
+ g: https://en.wikipedia.org/wiki/Ndubuisi_Ekekwe\nProject: https://megabea
+ con.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Ndubuisi_Ekekwe
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:science-9d8f5fe1b9d8531d@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+RRULE:FREQ=YEARLY
+SUMMARY:Patricia Bath remembrance
+DESCRIPTION:Bath died on this date in 2019. She developed the Laserphaco te
+ chnique and advocated access to eye care.\n\nRegion: United States\nRecogn
+ ition: Historical anniversary / remembrance\nFurther reading: https://en.w
+ ikipedia.org/wiki/Patricia_Bath\nProject: https://megabeacon.github.io/kwa
+ nzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Patricia_Bath
+CATEGORIES:Historical anniversary / remembrance
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:science-a1f682edd1b95de2@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270604
+RRULE:FREQ=YEARLY
+SUMMARY:Charles Drew birthday
+DESCRIPTION:Born in 1904\, Drew advanced blood plasma preservation and larg
+ e-scale blood banking.\n\nRegion: United States\nRecognition: Proposed edu
+ cational birthday commemoration (not an official holiday)\nBirthday-based 
+ educational commemoration\; not a declaration of a legal holiday.\nFurther
+  reading: https://en.wikipedia.org/wiki/Charles_R._Drew\nProject: https://
+ megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Charles_R._Drew
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:science-de35f421696aebf4@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270609
+RRULE:FREQ=YEARLY
+SUMMARY:African ocean science spotlight
+DESCRIPTION:Explore the work of African marine researchers\, including Keny
+ an marine scientist and conservationist David Obura. This is an assigned e
+ ducational date.\n\nRegion: Africa / Global\nRecognition: Editorial educat
+ ional spotlight (not a historical anniversary or official holiday)\nCalend
+ ar date assigned for education\; no claim that the person was born or the 
+ event occurred on this date.\nFurther reading: https://en.wikipedia.org/wi
+ ki/David_Obura\nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/David_Obura
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:science-3963931086d4a778@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+RRULE:FREQ=YEARLY
+SUMMARY:Day of Africa's Scientific Renaissance
+DESCRIPTION:The African Union recognizes June 30 as a day to promote scienc
+ e and technology and their role in African development.\n\nRegion: Africa\
+ nRecognition: Established cultural\, religious or international observance
+ \nFurther reading: https://en.wikipedia.org/wiki/African_Union\nAdditional
+  reference: https://au.int/en/au-holidays\nProject: https://megabeacon.git
+ hub.io/kwanzaa-calendar/
+URL:https://au.int/en/au-holidays
+CATEGORIES:Established cultural\, religious or international observance
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:science-f28811f6869633ac@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+RRULE:FREQ=YEARLY
+SUMMARY:Segenet Kelemu agricultural science spotlight
+DESCRIPTION:Kelemu researches plant pathology and agricultural systems and 
+ has led scientific institutions supporting African agricultural research. 
+ This is an assigned educational date.\n\nRegion: Ethiopia / Africa\nRecogn
+ ition: Editorial educational spotlight (not a historical anniversary or of
+ ficial holiday)\nCalendar date assigned for education\; no claim that the 
+ person was born or the event occurred on this date.\nFurther reading: http
+ s://en.wikipedia.org/wiki/Segenet_Kelemu\nProject: https://megabeacon.gith
+ ub.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Segenet_Kelemu
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:science-887d08de540a2dad@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270725
+RRULE:FREQ=YEARLY
+SUMMARY:Alice Ball birthday
+DESCRIPTION:Born in 1892\, Ball developed an injectable preparation derived
+  from chaulmoogra oil used to treat Hansen's disease before modern antibio
+ tics.\n\nRegion: United States / Hawaii\nRecognition: Proposed educational
+  birthday commemoration (not an official holiday)\nBirthday-based educatio
+ nal commemoration\; not a declaration of a legal holiday.\nFurther reading
+ : https://en.wikipedia.org/wiki/Alice_Ball\nProject: https://megabeacon.gi
+ thub.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Alice_Ball
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:science-1335810009e76eab@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270809
+DTEND;VALUE=DATE:20270810
+RRULE:FREQ=YEARLY
+SUMMARY:Francis Allotey birthday
+DESCRIPTION:Born in 1932\, Allotey was a mathematician and physicist who he
+ lped develop scientific education and research institutions across Africa.
+ \n\nRegion: Ghana\nRecognition: Proposed educational birthday commemoratio
+ n (not an official holiday)\nBirthday-based educational commemoration\; no
+ t a declaration of a legal holiday.\nFurther reading: https://en.wikipedia
+ .org/wiki/Francis_Allotey\nAdditional reference: https://mathshistory.st-a
+ ndrews.ac.uk/Biographies/Allotey/\nProject: https://megabeacon.github.io/k
+ wanzaa-calendar/
+URL:https://mathshistory.st-andrews.ac.uk/Biographies/Allotey/
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:science-7dd52ced3724a444@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+RRULE:FREQ=YEARLY
+SUMMARY:Ernest Everett Just birthday
+DESCRIPTION:Born in 1883\, Just investigated fertilization and cell develop
+ ment\, emphasizing the importance of the cell surface and its environment.
+ \n\nRegion: United States\nRecognition: Proposed educational birthday comm
+ emoration (not an official holiday)\nBirthday-based educational commemorat
+ ion\; not a declaration of a legal holiday.\nFurther reading: https://en.w
+ ikipedia.org/wiki/Ernest_Everett_Just\nProject: https://megabeacon.github.
+ io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Ernest_Everett_Just
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:science-51823a61a1b921e4@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270819
+DTEND;VALUE=DATE:20270820
+RRULE:FREQ=YEARLY
+SUMMARY:African mathematics spotlight: Chike Obi
+DESCRIPTION:Chike Obi made contributions to nonlinear differential equation
+ s and mathematical education in Nigeria. This is an assigned educational d
+ ate.\n\nRegion: Nigeria\nRecognition: Editorial educational spotlight (not
+  a historical anniversary or official holiday)\nCalendar date assigned for
+  education\; no claim that the person was born or the event occurred on th
+ is date.\nFurther reading: https://en.wikipedia.org/wiki/Chike_Obi\nProjec
+ t: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Chike_Obi
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:science-abc1c0914f14464e@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+RRULE:FREQ=YEARLY
+SUMMARY:African Traditional Medicine Day
+DESCRIPTION:The African Union observes this date to recognize traditional m
+ edicine and its role in health systems. Scientific evaluation and safety r
+ emain important.\n\nRegion: Africa\nRecognition: Established cultural\, re
+ ligious or international observance\nFurther reading: https://en.wikipedia
+ .org/wiki/African_traditional_medicine\nAdditional reference: https://au.i
+ nt/en/au-holidays\nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://au.int/en/au-holidays
+CATEGORIES:Established cultural\, religious or international observance
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:science-2b432623b4179311@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+RRULE:FREQ=YEARLY
+SUMMARY:African public health spotlight: Rose Leke
+DESCRIPTION:Explore African-led malaria research\, including Cameroonian pa
+ rasitologist Rose Leke's work on malaria and immunity. This is an assigned
+  educational date.\n\nRegion: Global\nRecognition: Editorial educational s
+ potlight (not a historical anniversary or official holiday)\nCalendar date
+  assigned for education\; no claim that the person was born or the event o
+ ccurred on this date.\nFurther reading: https://en.wikipedia.org/wiki/Rose
+ _Leke\nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Rose_Leke
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:science-ce3aad3234cdcfdb@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270919
+RRULE:FREQ=YEARLY
+SUMMARY:African climate research spotlight
+DESCRIPTION:Explore climate and atmospheric science in Africa\, including t
+ he work of Senegalese meteorologist and climate researcher Aïda Diongue-N
+ iang. This is an assigned educational date.\n\nRegion: Africa / Global\nRe
+ cognition: Editorial educational spotlight (not a historical anniversary o
+ r official holiday)\nCalendar date assigned for education\; no claim that 
+ the person was born or the event occurred on this date.\nFurther reading: 
+ https://en.wikipedia.org/wiki/A%C3%AFda_Diongue-Niang\nProject: https://me
+ gabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/A%C3%AFda_Diongue-Niang
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:science-06119ef2dd934042@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270921
+RRULE:FREQ=YEARLY
+SUMMARY:Dorothy Vaughan birthday
+DESCRIPTION:Born in 1910\, Vaughan led a group of mathematicians at NACA an
+ d became proficient in electronic computing and FORTRAN at NASA.\n\nRegion
+ : United States\nRecognition: Proposed educational birthday commemoration 
+ (not an official holiday)\nBirthday-based educational commemoration\; not 
+ a declaration of a legal holiday.\nFurther reading: https://en.wikipedia.o
+ rg/wiki/Dorothy_Vaughan\nProject: https://megabeacon.github.io/kwanzaa-cal
+ endar/
+URL:https://en.wikipedia.org/wiki/Dorothy_Vaughan
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:science-0106e0636d9001c6@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271007
+RRULE:FREQ=YEARLY
+SUMMARY:Lonnie Johnson birthday
+DESCRIPTION:Born in 1949\, Johnson worked in aerospace engineering and inve
+ nted the Super Soaker water toy\, among other technologies.\n\nRegion: Uni
+ ted States\nRecognition: Proposed educational birthday commemoration (not 
+ an official holiday)\nBirthday-based educational commemoration\; not a dec
+ laration of a legal holiday.\nFurther reading: https://en.wikipedia.org/wi
+ ki/Lonnie_Johnson_(inventor)\nProject: https://megabeacon.github.io/kwanza
+ a-calendar/
+URL:https://en.wikipedia.org/wiki/Lonnie_Johnson_(inventor)
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:science-292b09338861bc92@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+RRULE:FREQ=YEARLY
+SUMMARY:Thomas Mensah birthday
+DESCRIPTION:Born in 1950\, Mensah worked on fiber-optic manufacturing and a
+ dvanced materials\, holding patents related to optical fiber technology.\n
+ \nRegion: Ghana / United States\nRecognition: Proposed educational birthda
+ y commemoration (not an official holiday)\nBirthday-based educational comm
+ emoration\; not a declaration of a legal holiday.\nFurther reading: https:
+ //en.wikipedia.org/wiki/Thomas_Mensah_(engineer)\nProject: https://megabea
+ con.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Thomas_Mensah_(engineer)
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:science-5ff2c01480d4daf3@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20271017
+DTEND;VALUE=DATE:20271018
+RRULE:FREQ=YEARLY
+SUMMARY:Ameenah Gurib-Fakim birthday
+DESCRIPTION:Born in 1959\, Gurib-Fakim studied medicinal plants and biodive
+ rsity\, and later served as president of Mauritius.\n\nRegion: Mauritius\n
+ Recognition: Proposed educational birthday commemoration (not an official 
+ holiday)\nBirthday-based educational commemoration\; not a declaration of 
+ a legal holiday.\nFurther reading: https://en.wikipedia.org/wiki/Ameenah_G
+ urib-Fakim\nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Ameenah_Gurib-Fakim
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:science-52206ab49b944cc5@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271021
+RRULE:FREQ=YEARLY
+SUMMARY:Tebello Nyokong birthday
+DESCRIPTION:Born in 1951\, Nyokong researches photochemistry and nanomateri
+ als\, including applications in photodynamic therapy and environmental tre
+ atment.\n\nRegion: Lesotho / South Africa\nRecognition: Proposed education
+ al birthday commemoration (not an official holiday)\nBirthday-based educat
+ ional commemoration\; not a declaration of a legal holiday.\nFurther readi
+ ng: https://en.wikipedia.org/wiki/Tebello_Nyokong\nAdditional reference: h
+ ttps://www.pas.va/en/academicians/ordinary/nyokong.html\nProject: https://
+ megabeacon.github.io/kwanzaa-calendar/
+URL:https://www.pas.va/en/academicians/ordinary/nyokong.html
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:science-2bd1084dccfa1f61@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+RRULE:FREQ=YEARLY
+SUMMARY:Marie Van Brittan Brown home security patent spotlight
+DESCRIPTION:Brown and her husband Albert developed a home security system w
+ ith video monitoring and remote communication. Their patent was granted in
+  December 1969\; this assigned date is an educational spotlight.\n\nRegion
+ : United States\nRecognition: Editorial educational spotlight (not a histo
+ rical anniversary or official holiday)\nCalendar date assigned for educati
+ on\; no claim that the person was born or the event occurred on this date.
+ \nFurther reading: https://en.wikipedia.org/wiki/Marie_Van_Brittan_Brown\n
+ Project: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Marie_Van_Brittan_Brown
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:science-72abd01789aa48a3@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20271119
+DTEND;VALUE=DATE:20271120
+RRULE:FREQ=YEARLY
+SUMMARY:African space science spotlight
+DESCRIPTION:Explore the work of South African astronomer and science commun
+ icator Thebe Medupe and the study of African astronomical knowledge. This 
+ is an assigned educational date.\n\nRegion: South Africa / Global\nRecogni
+ tion: Editorial educational spotlight (not a historical anniversary or off
+ icial holiday)\nCalendar date assigned for education\; no claim that the p
+ erson was born or the event occurred on this date.\nFurther reading: https
+ ://en.wikipedia.org/wiki/Thebe_Medupe\nProject: https://megabeacon.github.
+ io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Thebe_Medupe
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:science-683d2287831b851a@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+RRULE:FREQ=YEARLY
+SUMMARY:African public health and HIV research spotlight
+DESCRIPTION:Explore South African epidemiologist Quarraisha Abdool Karim's 
+ research on HIV prevention and women's health. This is an educational spot
+ light coinciding with World AIDS Day.\n\nRegion: Africa / Global\nRecognit
+ ion: Editorial educational spotlight (not a historical anniversary or offi
+ cial holiday)\nCalendar date assigned for education\; no claim that the pe
+ rson was born or the event occurred on this date.\nFurther reading: https:
+ //en.wikipedia.org/wiki/Quarraisha_Abdool_Karim\nProject: https://megabeac
+ on.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Quarraisha_Abdool_Karim
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:science-33450684fbe466c1@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20271210
+DTEND;VALUE=DATE:20271211
+RRULE:FREQ=YEARLY
+SUMMARY:Ahmed Zewail Nobel chemistry anniversary
+DESCRIPTION:Zewail received the 1999 Nobel Prize in Chemistry for femtochem
+ istry\, the study of chemical reactions on extremely short timescales.\n\n
+ Region: Egypt / United States\nRecognition: Historical anniversary / remem
+ brance\nFurther reading: https://en.wikipedia.org/wiki/Ahmed_Zewail\nAddit
+ ional reference: https://www.nobelprize.org/prizes/chemistry/1999/zewail/f
+ acts/\nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://www.nobelprize.org/prizes/chemistry/1999/zewail/facts/
+CATEGORIES:Historical anniversary / remembrance
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:science-7b87f16d30417fbe@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20271229
+DTEND;VALUE=DATE:20271230
+RRULE:FREQ=YEARLY
+SUMMARY:Cheikh Anta Diop birthday
+DESCRIPTION:Born in 1923\, Diop studied physics and history and argued for 
+ greater attention to Africa's role in world history. Some of his historica
+ l interpretations remain debated.\n\nRegion: Senegal\nRecognition: Propose
+ d educational birthday commemoration (not an official holiday)\nBirthday-b
+ ased educational commemoration\; not a declaration of a legal holiday.\nFu
+ rther reading: https://en.wikipedia.org/wiki/Cheikh_Anta_Diop\nProject: ht
+ tps://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Cheikh_Anta_Diop
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

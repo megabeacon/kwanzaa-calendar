@@ -1,0 +1,719 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Megabeacon//Global African Heritage Calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:African Kingdoms & Civilizations
+X-WR-CALDESC:Ancient and precolonial states\, rulers\, scholarship\, trade\
+ , architecture and living cultural legacies across the continent. Educatio
+ nal dates are identified\; proposed commemorations are not legal holidays.
+BEGIN:VEVENT
+UID:kingdoms-6fb290429c6d2d16@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+RRULE:FREQ=YEARLY
+SUMMARY:Heritage spotlight: Ancient Egypt and the Nile Valley
+DESCRIPTION:Ancient Egyptian states developed writing\, monumental architec
+ ture\, administration and complex religious traditions along the Nile. The
+ ir history spans many dynasties and connections with neighboring African s
+ ocieties.\n\nRegion: Egypt / Northeast Africa\nRecognition: Editorial educ
+ ational spotlight (not a historical anniversary or official holiday)\nCale
+ ndar date assigned for education\; no claim that the person was born or th
+ e event occurred on this date.\nFurther reading: https://en.wikipedia.org/
+ wiki/Ancient_Egypt\nProject: https://megabeacon.github.io/kwanzaa-calendar
+ /
+URL:https://en.wikipedia.org/wiki/Ancient_Egypt
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kingdoms-986e2d3c0823663a@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+RRULE:FREQ=YEARLY
+SUMMARY:Heritage spotlight: Nok culture and early ironworking
+DESCRIPTION:Nok terracotta sculptures and archaeological evidence of ironwo
+ rking illuminate early societies in central Nigeria. The precise chronolog
+ y continues to be studied.\n\nRegion: Nigeria\nRecognition: Editorial educ
+ ational spotlight (not a historical anniversary or official holiday)\nCale
+ ndar date assigned for education\; no claim that the person was born or th
+ e event occurred on this date.\nFurther reading: https://en.wikipedia.org/
+ wiki/Nok_culture\nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Nok_culture
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kingdoms-91bae16ed96909c3@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+RRULE:FREQ=YEARLY
+SUMMARY:Heritage spotlight: Kingdom of Kush and Queen Amanirenas
+DESCRIPTION:Kush flourished along the Nile\; its rulers governed Egypt as t
+ he Twenty-fifth Dynasty for a period. Queen Amanirenas resisted Roman expa
+ nsion in the late first century BCE.\n\nRegion: Sudan / Nubia\nRecognition
+ : Editorial educational spotlight (not a historical anniversary or officia
+ l holiday)\nCalendar date assigned for education\; no claim that the perso
+ n was born or the event occurred on this date.\nFurther reading: https://e
+ n.wikipedia.org/wiki/Kingdom_of_Kush\nAdditional reference: https://whc.un
+ esco.org/en/list/1336/\nProject: https://megabeacon.github.io/kwanzaa-cale
+ ndar/
+URL:https://whc.unesco.org/en/list/1336/
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kingdoms-82718bea6c42352a@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+RRULE:FREQ=YEARLY
+SUMMARY:Heritage spotlight: Aksum and King Ezana
+DESCRIPTION:Aksum was a major Red Sea trading power with its own coinage an
+ d monumental stelae. King Ezana adopted Christianity in the fourth century
+ .\n\nRegion: Ethiopia / Eritrea\nRecognition: Editorial educational spotli
+ ght (not a historical anniversary or official holiday)\nCalendar date assi
+ gned for education\; no claim that the person was born or the event occurr
+ ed on this date.\nFurther reading: https://en.wikipedia.org/wiki/Kingdom_o
+ f_Aksum\nAdditional reference: https://whc.unesco.org/en/list/15/\nProject
+ : https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://whc.unesco.org/en/list/15/
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kingdoms-ae50e9554a526dcd@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+RRULE:FREQ=YEARLY
+SUMMARY:Heritage spotlight: Garamantes and Saharan urban life
+DESCRIPTION:The Garamantes developed settlements and irrigation systems in 
+ the central Sahara\, supporting agriculture and trade across desert routes
+ .\n\nRegion: Libya\nRecognition: Editorial educational spotlight (not a hi
+ storical anniversary or official holiday)\nCalendar date assigned for educ
+ ation\; no claim that the person was born or the event occurred on this da
+ te.\nFurther reading: https://en.wikipedia.org/wiki/Garamantes\nProject: h
+ ttps://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Garamantes
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kingdoms-0912fc81c1ed7b44@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+RRULE:FREQ=YEARLY
+SUMMARY:Heritage spotlight: Carthage and Hannibal
+DESCRIPTION:Founded by Phoenician settlers\, Carthage became a major North 
+ African Mediterranean commercial power. Hannibal led Carthaginian forces d
+ uring the Second Punic War.\n\nRegion: Tunisia / North Africa\nRecognition
+ : Editorial educational spotlight (not a historical anniversary or officia
+ l holiday)\nCalendar date assigned for education\; no claim that the perso
+ n was born or the event occurred on this date.\nFurther reading: https://e
+ n.wikipedia.org/wiki/Ancient_Carthage\nAdditional reference: https://whc.u
+ nesco.org/en/list/37/\nProject: https://megabeacon.github.io/kwanzaa-calen
+ dar/
+URL:https://whc.unesco.org/en/list/37/
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kingdoms-1853a3c8491657c9@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+RRULE:FREQ=YEARLY
+SUMMARY:Heritage spotlight: Ghana Empire (Wagadu)
+DESCRIPTION:The Soninke-led Ghana Empire prospered through trans-Saharan co
+ mmerce\, especially gold and salt. It was geographically distinct from the
+  modern Republic of Ghana.\n\nRegion: Mauritania / Mali\nRecognition: Edit
+ orial educational spotlight (not a historical anniversary or official holi
+ day)\nCalendar date assigned for education\; no claim that the person was 
+ born or the event occurred on this date.\nFurther reading: https://en.wiki
+ pedia.org/wiki/Ghana_Empire\nProject: https://megabeacon.github.io/kwanzaa
+ -calendar/
+URL:https://en.wikipedia.org/wiki/Ghana_Empire
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kingdoms-51308671f8ccaf04@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+RRULE:FREQ=YEARLY
+SUMMARY:Heritage spotlight: Ife and Yoruba art
+DESCRIPTION:Ife was a major Yoruba religious and political center. Its natu
+ ralistic terracotta and metal sculptures are celebrated examples of Africa
+ n art history.\n\nRegion: Nigeria\nRecognition: Editorial educational spot
+ light (not a historical anniversary or official holiday)\nCalendar date as
+ signed for education\; no claim that the person was born or the event occu
+ rred on this date.\nFurther reading: https://en.wikipedia.org/wiki/Ife\nPr
+ oject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Ife
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kingdoms-edc8709ce2357702@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+RRULE:FREQ=YEARLY
+SUMMARY:Heritage spotlight: Mali Empire and Sundiata Keita
+DESCRIPTION:Sundiata is associated with the founding of the Mali Empire in 
+ the thirteenth century. The Epic of Sundiata preserves oral traditions abo
+ ut his life and rule.\n\nRegion: West Africa\nRecognition: Editorial educa
+ tional spotlight (not a historical anniversary or official holiday)\nCalen
+ dar date assigned for education\; no claim that the person was born or the
+  event occurred on this date.\nFurther reading: https://en.wikipedia.org/w
+ iki/Mali_Empire\nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Mali_Empire
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kingdoms-18c82773baacfe7b@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+RRULE:FREQ=YEARLY
+SUMMARY:Heritage spotlight: Mansa Musa and trans-Saharan commerce
+DESCRIPTION:Mansa Musa's fourteenth-century pilgrimage to Mecca became reno
+ wned for its wealth. His reign supported scholarship\, architecture and tr
+ ade across the Mali Empire.\n\nRegion: Mali / West Africa\nRecognition: Ed
+ itorial educational spotlight (not a historical anniversary or official ho
+ liday)\nCalendar date assigned for education\; no claim that the person wa
+ s born or the event occurred on this date.\nFurther reading: https://en.wi
+ kipedia.org/wiki/Mansa_Musa\nProject: https://megabeacon.github.io/kwanzaa
+ -calendar/
+URL:https://en.wikipedia.org/wiki/Mansa_Musa
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kingdoms-86f4e7f97127ddef@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+RRULE:FREQ=YEARLY
+SUMMARY:Heritage spotlight: Kanem-Bornu Empire
+DESCRIPTION:Kanem-Bornu developed across the Lake Chad basin\, sustaining l
+ ong-distance commerce and political institutions over many centuries.\n\nR
+ egion: Chad / Nigeria / Niger\nRecognition: Editorial educational spotligh
+ t (not a historical anniversary or official holiday)\nCalendar date assign
+ ed for education\; no claim that the person was born or the event occurred
+  on this date.\nFurther reading: https://en.wikipedia.org/wiki/Kanem%E2%80
+ %93Bornu_Empire\nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Kanem%E2%80%93Bornu_Empire
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kingdoms-2888e234f24879a9@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+RRULE:FREQ=YEARLY
+SUMMARY:Heritage spotlight: Songhai Empire and Askia Muhammad
+DESCRIPTION:Songhai grew into a major West African empire centered on Gao. 
+ Askia Muhammad strengthened administration and supported Islamic learning 
+ and commerce.\n\nRegion: Mali / Niger\nRecognition: Editorial educational 
+ spotlight (not a historical anniversary or official holiday)\nCalendar dat
+ e assigned for education\; no claim that the person was born or the event 
+ occurred on this date.\nFurther reading: https://en.wikipedia.org/wiki/Son
+ ghai_Empire\nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Songhai_Empire
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kingdoms-2e791f9435f49d58@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+RRULE:FREQ=YEARLY
+SUMMARY:African World Heritage Day
+DESCRIPTION:UNESCO designated May 5 to raise awareness of Africa's cultural
+  and natural heritage and the importance of protecting it.\n\nRegion: Afri
+ ca / Global\nRecognition: Established cultural\, religious or internationa
+ l observance\nFurther reading: https://en.wikipedia.org/wiki/African_World
+ _Heritage_Day\nAdditional reference: https://www.unesco.org/en/days/africa
+ n-world-heritage\nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://www.unesco.org/en/days/african-world-heritage
+CATEGORIES:Established cultural\, religious or international observance
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kingdoms-3edda5fcc97ad624@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+RRULE:FREQ=YEARLY
+SUMMARY:Heritage spotlight: Sokoto Caliphate and Nana Asma'u
+DESCRIPTION:The nineteenth-century Sokoto Caliphate shaped Islamic governan
+ ce and scholarship. Nana Asma'u was a poet and educator who helped expand 
+ women's learning.\n\nRegion: Nigeria / West Africa\nRecognition: Editorial
+  educational spotlight (not a historical anniversary or official holiday)\
+ nCalendar date assigned for education\; no claim that the person was born 
+ or the event occurred on this date.\nFurther reading: https://en.wikipedia
+ .org/wiki/Sokoto_Caliphate\nProject: https://megabeacon.github.io/kwanzaa-
+ calendar/
+URL:https://en.wikipedia.org/wiki/Sokoto_Caliphate
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kingdoms-5d5239bf2dc0b713@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270525
+RRULE:FREQ=YEARLY
+SUMMARY:Heritage spotlight: Timbuktu and Sankore scholarship
+DESCRIPTION:Timbuktu was an important center of scholarship\, manuscript pr
+ oduction and trade. Its libraries and mosques preserve evidence of West Af
+ rican intellectual traditions.\n\nRegion: Mali\nRecognition: Editorial edu
+ cational spotlight (not a historical anniversary or official holiday)\nCal
+ endar date assigned for education\; no claim that the person was born or t
+ he event occurred on this date.\nFurther reading: https://en.wikipedia.org
+ /wiki/Timbuktu\nAdditional reference: https://whc.unesco.org/en/list/119/\
+ nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://whc.unesco.org/en/list/119/
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kingdoms-b66fcc6c2a74eb9e@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+RRULE:FREQ=YEARLY
+SUMMARY:Heritage spotlight: Great Zimbabwe
+DESCRIPTION:The medieval stone city was a major center of political power a
+ nd commerce linked to Indian Ocean trade. Its dry-stone architecture is a 
+ landmark of southern African history.\n\nRegion: Zimbabwe\nRecognition: Ed
+ itorial educational spotlight (not a historical anniversary or official ho
+ liday)\nCalendar date assigned for education\; no claim that the person wa
+ s born or the event occurred on this date.\nFurther reading: https://en.wi
+ kipedia.org/wiki/Great_Zimbabwe\nAdditional reference: https://whc.unesco.
+ org/en/list/364/\nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://whc.unesco.org/en/list/364/
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kingdoms-58f4f88695fcc5a2@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270618
+RRULE:FREQ=YEARLY
+SUMMARY:Heritage spotlight: Kingdom of Rwanda
+DESCRIPTION:The precolonial kingdom developed institutions of kingship and 
+ political organization. Its history should be distinguished from later col
+ onial racial classifications.\n\nRegion: Rwanda\nRecognition: Editorial ed
+ ucational spotlight (not a historical anniversary or official holiday)\nCa
+ lendar date assigned for education\; no claim that the person was born or 
+ the event occurred on this date.\nFurther reading: https://en.wikipedia.or
+ g/wiki/Kingdom_of_Rwanda\nProject: https://megabeacon.github.io/kwanzaa-ca
+ lendar/
+URL:https://en.wikipedia.org/wiki/Kingdom_of_Rwanda
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kingdoms-61c2d7b853922ad7@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+RRULE:FREQ=YEARLY
+SUMMARY:Heritage spotlight: Mapungubwe Kingdom
+DESCRIPTION:Mapungubwe developed complex social and political institutions 
+ and traded gold and other goods through regional networks connected to the
+  Indian Ocean.\n\nRegion: South Africa / Southern Africa\nRecognition: Edi
+ torial educational spotlight (not a historical anniversary or official hol
+ iday)\nCalendar date assigned for education\; no claim that the person was
+  born or the event occurred on this date.\nFurther reading: https://en.wik
+ ipedia.org/wiki/Kingdom_of_Mapungubwe\nAdditional reference: https://whc.u
+ nesco.org/en/list/1099/\nProject: https://megabeacon.github.io/kwanzaa-cal
+ endar/
+URL:https://whc.unesco.org/en/list/1099/
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kingdoms-6b180ea0e7af8938@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+RRULE:FREQ=YEARLY
+SUMMARY:Heritage spotlight: Swahili city-states and Kilwa Kisiwani
+DESCRIPTION:Swahili coastal towns linked African producers and merchants wi
+ th Indian Ocean networks. Kilwa's ruins reflect the region's distinctive a
+ rchitecture and trading history.\n\nRegion: Tanzania / East Africa\nRecogn
+ ition: Editorial educational spotlight (not a historical anniversary or of
+ ficial holiday)\nCalendar date assigned for education\; no claim that the 
+ person was born or the event occurred on this date.\nFurther reading: http
+ s://en.wikipedia.org/wiki/Kilwa_Kisiwani\nAdditional reference: https://wh
+ c.unesco.org/en/list/144/\nProject: https://megabeacon.github.io/kwanzaa-c
+ alendar/
+URL:https://whc.unesco.org/en/list/144/
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kingdoms-b87a82a9a9acc632@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270718
+RRULE:FREQ=YEARLY
+SUMMARY:Heritage spotlight: Merina Kingdom
+DESCRIPTION:The Merina monarchy expanded political authority across much of
+  Madagascar in the nineteenth century\, before French colonization.\n\nReg
+ ion: Madagascar\nRecognition: Editorial educational spotlight (not a histo
+ rical anniversary or official holiday)\nCalendar date assigned for educati
+ on\; no claim that the person was born or the event occurred on this date.
+ \nFurther reading: https://en.wikipedia.org/wiki/Merina_Kingdom\nProject: 
+ https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Merina_Kingdom
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kingdoms-4aa0636c63251f4e@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270725
+RRULE:FREQ=YEARLY
+SUMMARY:Heritage spotlight: Kingdom of Kongo
+DESCRIPTION:Kongo was a Central African kingdom with sophisticated politica
+ l institutions and diplomatic ties to Europe. Its history includes Christi
+ anity\, trade and resistance to enslavement.\n\nRegion: Angola / DR Congo 
+ / Republic of Congo\nRecognition: Editorial educational spotlight (not a h
+ istorical anniversary or official holiday)\nCalendar date assigned for edu
+ cation\; no claim that the person was born or the event occurred on this d
+ ate.\nFurther reading: https://en.wikipedia.org/wiki/Kingdom_of_Kongo\nPro
+ ject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Kingdom_of_Kongo
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kingdoms-27b7ed074090f979@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270811
+RRULE:FREQ=YEARLY
+SUMMARY:Heritage spotlight: Queen Nzinga and Ndongo-Matamba
+DESCRIPTION:Nzinga ruled Ndongo and Matamba in the seventeenth century\, us
+ ing diplomacy and military resistance in a period of Portuguese expansion 
+ and slave trading.\n\nRegion: Angola\nRecognition: Editorial educational s
+ potlight (not a historical anniversary or official holiday)\nCalendar date
+  assigned for education\; no claim that the person was born or the event o
+ ccurred on this date.\nFurther reading: https://en.wikipedia.org/wiki/Nzin
+ ga_of_Ndongo_and_Matamba\nProject: https://megabeacon.github.io/kwanzaa-ca
+ lendar/
+URL:https://en.wikipedia.org/wiki/Nzinga_of_Ndongo_and_Matamba
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kingdoms-a244cfcf11ee92b5@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+RRULE:FREQ=YEARLY
+SUMMARY:Heritage spotlight: Wolof and Jolof Empire
+DESCRIPTION:Jolof was a major political formation in Senegambia\, connected
+  to regional trade and Wolof cultural traditions.\n\nRegion: Senegal\nReco
+ gnition: Editorial educational spotlight (not a historical anniversary or 
+ official holiday)\nCalendar date assigned for education\; no claim that th
+ e person was born or the event occurred on this date.\nFurther reading: ht
+ tps://en.wikipedia.org/wiki/Jolof_Empire\nProject: https://megabeacon.gith
+ ub.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Jolof_Empire
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kingdoms-25c93fec5dac7050@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270825
+RRULE:FREQ=YEARLY
+SUMMARY:Heritage spotlight: Kingdom of Benin and the Benin Bronzes
+DESCRIPTION:The Edo kingdom developed elaborate court institutions and high
+ ly skilled metal casting. Many royal artworks were removed during the Brit
+ ish expedition of 1897.\n\nRegion: Nigeria\nRecognition: Editorial educati
+ onal spotlight (not a historical anniversary or official holiday)\nCalenda
+ r date assigned for education\; no claim that the person was born or the e
+ vent occurred on this date.\nFurther reading: https://en.wikipedia.org/wik
+ i/Kingdom_of_Benin\nProject: https://megabeacon.github.io/kwanzaa-calendar
+ /
+URL:https://en.wikipedia.org/wiki/Kingdom_of_Benin
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kingdoms-de041dbf5f5d752e@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270911
+RRULE:FREQ=YEARLY
+SUMMARY:Heritage spotlight: Asante Kingdom and Yaa Asantewaa
+DESCRIPTION:The Asante state built political and commercial institutions ar
+ ound Kumasi. Yaa Asantewaa led resistance to British colonial rule in 1900
+ .\n\nRegion: Ghana\nRecognition: Editorial educational spotlight (not a hi
+ storical anniversary or official holiday)\nCalendar date assigned for educ
+ ation\; no claim that the person was born or the event occurred on this da
+ te.\nFurther reading: https://en.wikipedia.org/wiki/Ashanti_Empire\nProjec
+ t: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Ashanti_Empire
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kingdoms-b4adb951f171cfb0@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270918
+RRULE:FREQ=YEARLY
+SUMMARY:Heritage spotlight: Kingdom of Loango
+DESCRIPTION:Loango developed along the Atlantic coast of Central Africa\, w
+ ith commercial and diplomatic networks that included the Atlantic slave tr
+ ade.\n\nRegion: Republic of Congo / Gabon / Angola\nRecognition: Editorial
+  educational spotlight (not a historical anniversary or official holiday)\
+ nCalendar date assigned for education\; no claim that the person was born 
+ or the event occurred on this date.\nFurther reading: https://en.wikipedia
+ .org/wiki/Kingdom_of_Loango\nProject: https://megabeacon.github.io/kwanzaa
+ -calendar/
+URL:https://en.wikipedia.org/wiki/Kingdom_of_Loango
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kingdoms-1734cb8b90b15172@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270925
+RRULE:FREQ=YEARLY
+SUMMARY:Heritage spotlight: Hausa city-states and Queen Amina
+DESCRIPTION:Hausa city-states supported trade\, scholarship and craft produ
+ ction. Amina is remembered in historical traditions as a ruler and militar
+ y leader of Zazzau\; precise dates are debated.\n\nRegion: Nigeria / Niger
+ \nRecognition: Editorial educational spotlight (not a historical anniversa
+ ry or official holiday)\nCalendar date assigned for education\; no claim t
+ hat the person was born or the event occurred on this date.\nFurther readi
+ ng: https://en.wikipedia.org/wiki/Amina\nProject: https://megabeacon.githu
+ b.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Amina
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kingdoms-3b3e490f17a2a146@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+RRULE:FREQ=YEARLY
+SUMMARY:Heritage spotlight: Dahomey and the Agojie
+DESCRIPTION:Dahomey developed centralized royal institutions and an all-fem
+ ale military corps. Its history also includes participation in the Atlanti
+ c slave trade.\n\nRegion: Benin\nRecognition: Editorial educational spotli
+ ght (not a historical anniversary or official holiday)\nCalendar date assi
+ gned for education\; no claim that the person was born or the event occurr
+ ed on this date.\nFurther reading: https://en.wikipedia.org/wiki/Kingdom_o
+ f_Dahomey\nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Kingdom_of_Dahomey
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kingdoms-2536b563f334a1b6@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20271017
+DTEND;VALUE=DATE:20271018
+RRULE:FREQ=YEARLY
+SUMMARY:Heritage spotlight: Kingdom of Mutapa
+DESCRIPTION:Mutapa was a major southern African state whose rulers controll
+ ed trade in gold and other goods across the Zambezi region.\n\nRegion: Zim
+ babwe / Mozambique\nRecognition: Editorial educational spotlight (not a hi
+ storical anniversary or official holiday)\nCalendar date assigned for educ
+ ation\; no claim that the person was born or the event occurred on this da
+ te.\nFurther reading: https://en.wikipedia.org/wiki/Kingdom_of_Mutapa\nPro
+ ject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Kingdom_of_Mutapa
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kingdoms-d8187631f88a46cf@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20271024
+DTEND;VALUE=DATE:20271025
+RRULE:FREQ=YEARLY
+SUMMARY:Heritage spotlight: Oyo Empire and Yoruba political traditions
+DESCRIPTION:Oyo was a major Yoruba state with a distinctive system of kings
+ hip\, councils and regional trade. Its legacy remains important in Yoruba 
+ history and diaspora cultures.\n\nRegion: Nigeria / Benin\nRecognition: Ed
+ itorial educational spotlight (not a historical anniversary or official ho
+ liday)\nCalendar date assigned for education\; no claim that the person wa
+ s born or the event occurred on this date.\nFurther reading: https://en.wi
+ kipedia.org/wiki/Oyo_Empire\nProject: https://megabeacon.github.io/kwanzaa
+ -calendar/
+URL:https://en.wikipedia.org/wiki/Oyo_Empire
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kingdoms-297b097a2271280e@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271111
+RRULE:FREQ=YEARLY
+SUMMARY:Heritage spotlight: Kingdom of Buganda
+DESCRIPTION:Buganda developed a centralized monarchy and institutions of go
+ vernance around Lake Victoria. Its cultural and political history continue
+ s in modern Uganda.\n\nRegion: Uganda\nRecognition: Editorial educational 
+ spotlight (not a historical anniversary or official holiday)\nCalendar dat
+ e assigned for education\; no claim that the person was born or the event 
+ occurred on this date.\nFurther reading: https://en.wikipedia.org/wiki/Bug
+ anda\nAdditional reference: https://whc.unesco.org/en/list/1022/\nProject:
+  https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://whc.unesco.org/en/list/1022/
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kingdoms-582ee19ad24e3a10@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
+RRULE:FREQ=YEARLY
+SUMMARY:Heritage spotlight: Kingdom of Burundi
+DESCRIPTION:Burundi's monarchy developed political institutions centered on
+  the mwami\, with regional chiefs and distinctive cultural traditions.\n\n
+ Region: Burundi\nRecognition: Editorial educational spotlight (not a histo
+ rical anniversary or official holiday)\nCalendar date assigned for educati
+ on\; no claim that the person was born or the event occurred on this date.
+ \nFurther reading: https://en.wikipedia.org/wiki/Kingdom_of_Burundi\nProje
+ ct: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Kingdom_of_Burundi
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kingdoms-ae7a7f9d0af747f0@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271125
+RRULE:FREQ=YEARLY
+SUMMARY:Heritage spotlight: Luba and Lunda kingdoms
+DESCRIPTION:Luba and Lunda political traditions shaped Central African trad
+ e\, art and governance. Oral histories and objects such as memory boards p
+ reserve knowledge of their institutions.\n\nRegion: DR Congo / Angola / Za
+ mbia\nRecognition: Editorial educational spotlight (not a historical anniv
+ ersary or official holiday)\nCalendar date assigned for education\; no cla
+ im that the person was born or the event occurred on this date.\nFurther r
+ eading: https://en.wikipedia.org/wiki/Luba_Empire\nProject: https://megabe
+ acon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Luba_Empire
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kingdoms-793261fc10000467@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20271210
+DTEND;VALUE=DATE:20271211
+RRULE:FREQ=YEARLY
+SUMMARY:Heritage spotlight: Zulu Kingdom and Shaka
+DESCRIPTION:Shaka transformed Zulu political and military organization in t
+ he early nineteenth century. His legacy is complex and should be studied a
+ longside the experiences of neighboring societies.\n\nRegion: South Africa
+ \nRecognition: Editorial educational spotlight (not a historical anniversa
+ ry or official holiday)\nCalendar date assigned for education\; no claim t
+ hat the person was born or the event occurred on this date.\nFurther readi
+ ng: https://en.wikipedia.org/wiki/Zulu_Kingdom\nProject: https://megabeaco
+ n.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Zulu_Kingdom
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kingdoms-6164dd9bb0c0fb1f@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
+RRULE:FREQ=YEARLY
+SUMMARY:Heritage spotlight: Kingdom of Bamum and Sultan Njoya
+DESCRIPTION:Bamum developed a royal court and artistic traditions. Sultan I
+ brahim Njoya devised a writing system used to record history and administr
+ ation.\n\nRegion: Cameroon\nRecognition: Editorial educational spotlight (
+ not a historical anniversary or official holiday)\nCalendar date assigned 
+ for education\; no claim that the person was born or the event occurred on
+  this date.\nFurther reading: https://en.wikipedia.org/wiki/Kingdom_of_Bam
+ um\nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Kingdom_of_Bamum
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kingdoms-27afdc7692c2d968@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+RRULE:FREQ=YEARLY
+SUMMARY:Heritage spotlight: Lalibela and the Zagwe dynasty
+DESCRIPTION:The rock-hewn churches of Lalibela are associated with medieval
+  Ethiopian Christian civilization and remain active places of worship and 
+ pilgrimage.\n\nRegion: Ethiopia\nRecognition: Editorial educational spotli
+ ght (not a historical anniversary or official holiday)\nCalendar date assi
+ gned for education\; no claim that the person was born or the event occurr
+ ed on this date.\nFurther reading: https://en.wikipedia.org/wiki/Lalibela\
+ nAdditional reference: https://whc.unesco.org/en/list/18/\nProject: https:
+ //megabeacon.github.io/kwanzaa-calendar/
+URL:https://whc.unesco.org/en/list/18/
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

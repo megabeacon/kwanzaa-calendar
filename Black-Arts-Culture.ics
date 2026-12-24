@@ -1,0 +1,1093 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Megabeacon//Global African Heritage Calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Black Arts\, Music & Literature
+X-WR-CALDESC:Music\, literature\, cinema\, visual art\, performance and cul
+ tural traditions from Africa and the diaspora. Educational dates are ident
+ ified\; proposed commemorations are not legal holidays.
+BEGIN:VEVENT
+UID:arts-caf8a0b2f5a1d1c5@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+RRULE:FREQ=YEARLY
+SUMMARY:Ousmane Sembène birthday
+DESCRIPTION:Born in 1923\, Sembène became a major figure in African cinema
+  and literature\, exploring colonialism\, gender and social change.\n\nReg
+ ion: Senegal\nRecognition: Proposed educational birthday commemoration (no
+ t an official holiday)\nBirthday-based educational commemoration\; not a d
+ eclaration of a legal holiday.\nFurther reading: https://en.wikipedia.org/
+ wiki/Ousmane_Semb%C3%A8ne\nProject: https://megabeacon.github.io/kwanzaa-c
+ alendar/
+URL:https://en.wikipedia.org/wiki/Ousmane_Semb%C3%A8ne
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arts-32a3afac671cbb25@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+RRULE:FREQ=YEARLY
+SUMMARY:Khaled African music spotlight
+DESCRIPTION:Explore the international reach of Algerian raï\, a musical tr
+ adition popularized globally by performers such as Khaled. This is an assi
+ gned educational date.\n\nRegion: Algeria / Global\nRecognition: Editorial
+  educational spotlight (not a historical anniversary or official holiday)\
+ nCalendar date assigned for education\; no claim that the person was born 
+ or the event occurred on this date.\nFurther reading: https://en.wikipedia
+ .org/wiki/Khaled_(musician)\nProject: https://megabeacon.github.io/kwanzaa
+ -calendar/
+URL:https://en.wikipedia.org/wiki/Khaled_(musician)
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arts-53121e89eb7770fe@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+RRULE:FREQ=YEARLY
+SUMMARY:Zora Neale Hurston traditional birthday
+DESCRIPTION:Hurston was a novelist\, folklorist and anthropologist whose wo
+ rk documented Black Southern and Caribbean traditions. January 7\, 1891 is
+  the commonly accepted birth date\; historical records differ.\n\nRegion: 
+ United States\nRecognition: Proposed educational birthday commemoration (n
+ ot an official holiday)\nBirthday-based educational commemoration\; not a 
+ declaration of a legal holiday.\nFurther reading: https://en.wikipedia.org
+ /wiki/Zora_Neale_Hurston\nProject: https://megabeacon.github.io/kwanzaa-ca
+ lendar/
+URL:https://en.wikipedia.org/wiki/Zora_Neale_Hurston
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arts-6285a79e5173c33b@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+RRULE:FREQ=YEARLY
+SUMMARY:Oliver Mtukudzi cultural remembrance spotlight
+DESCRIPTION:Mtukudzi was a major Zimbabwean musician whose songs addressed 
+ social life\, health and community. This is an assigned educational date.\
+ n\nRegion: Zimbabwe\nRecognition: Editorial educational spotlight (not a h
+ istorical anniversary or official holiday)\nCalendar date assigned for edu
+ cation\; no claim that the person was born or the event occurred on this d
+ ate.\nFurther reading: https://en.wikipedia.org/wiki/Oliver_Mtukudzi\nProj
+ ect: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Oliver_Mtukudzi
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arts-79811584635cd55b@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+RRULE:FREQ=YEARLY
+SUMMARY:Langston Hughes birthday
+DESCRIPTION:Born in 1901 or 1902 according to differing records\, Hughes wa
+ s a major Harlem Renaissance poet and writer who drew on jazz and everyday
+  Black life.\n\nRegion: United States\nRecognition: Proposed educational b
+ irthday commemoration (not an official holiday)\nBirthday-based educationa
+ l commemoration\; not a declaration of a legal holiday.\nFurther reading: 
+ https://en.wikipedia.org/wiki/Langston_Hughes\nProject: https://megabeacon
+ .github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Langston_Hughes
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arts-e87cf89acc104dcd@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+RRULE:FREQ=YEARLY
+SUMMARY:Bob Marley birthday
+DESCRIPTION:Born in 1945\, Marley brought reggae and Rastafari themes to a 
+ worldwide audience.\n\nRegion: Jamaica\nRecognition: Proposed educational 
+ birthday commemoration (not an official holiday)\nBirthday-based education
+ al commemoration\; not a declaration of a legal holiday.\nFurther reading:
+  https://en.wikipedia.org/wiki/Bob_Marley\nProject: https://megabeacon.git
+ hub.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Bob_Marley
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arts-06a6a81774036b0a@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+RRULE:FREQ=YEARLY
+SUMMARY:Leontyne Price birthday
+DESCRIPTION:Born in 1927\, Price became an internationally celebrated opera
+ tic soprano and helped break racial barriers in classical music.\n\nRegion
+ : United States\nRecognition: Proposed educational birthday commemoration 
+ (not an official holiday)\nBirthday-based educational commemoration\; not 
+ a declaration of a legal holiday.\nFurther reading: https://en.wikipedia.o
+ rg/wiki/Leontyne_Price\nProject: https://megabeacon.github.io/kwanzaa-cale
+ ndar/
+URL:https://en.wikipedia.org/wiki/Leontyne_Price
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arts-379fb3fb6447aa08@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+RRULE:FREQ=YEARLY
+SUMMARY:Nina Simone birthday
+DESCRIPTION:Born in 1933\, Simone combined classical\, jazz\, blues and fol
+ k influences and used music to address racial injustice.\n\nRegion: United
+  States\nRecognition: Proposed educational birthday commemoration (not an 
+ official holiday)\nBirthday-based educational commemoration\; not a declar
+ ation of a legal holiday.\nFurther reading: https://en.wikipedia.org/wiki/
+ Nina_Simone\nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Nina_Simone
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arts-c87aa0e2db1dc278@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+RRULE:FREQ=YEARLY
+SUMMARY:Miriam Makeba birthday
+DESCRIPTION:Born in 1932\, Mama Africa popularized South African music inte
+ rnationally and spoke against apartheid during years of exile.\n\nRegion: 
+ South Africa\nRecognition: Proposed educational birthday commemoration (no
+ t an official holiday)\nBirthday-based educational commemoration\; not a d
+ eclaration of a legal holiday.\nFurther reading: https://en.wikipedia.org/
+ wiki/Miriam_Makeba\nAdditional reference: https://www.archives.gov/researc
+ h/african-americans/individuals/miriam-makeba\nProject: https://megabeacon
+ .github.io/kwanzaa-calendar/
+URL:https://www.archives.gov/research/african-americans/individuals/miriam-
+ makeba
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arts-ec9c2f2fb09483cd@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+RRULE:FREQ=YEARLY
+SUMMARY:Carolina Maria de Jesus birthday
+DESCRIPTION:Born in 1914\, de Jesus gained international recognition for he
+ r diaries documenting poverty and daily life in São Paulo.\n\nRegion: Bra
+ zil\nRecognition: Proposed educational birthday commemoration (not an offi
+ cial holiday)\nBirthday-based educational commemoration\; not a declaratio
+ n of a legal holiday.\nFurther reading: https://en.wikipedia.org/wiki/Caro
+ lina_Maria_de_Jesus\nProject: https://megabeacon.github.io/kwanzaa-calenda
+ r/
+URL:https://en.wikipedia.org/wiki/Carolina_Maria_de_Jesus
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arts-df56043034cdcac5@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+RRULE:FREQ=YEARLY
+SUMMARY:Quincy Jones birthday
+DESCRIPTION:Born in 1933\, Jones shaped jazz\, popular music\, film scoring
+  and record production over a long international career.\n\nRegion: United
+  States\nRecognition: Proposed educational birthday commemoration (not an 
+ official holiday)\nBirthday-based educational commemoration\; not a declar
+ ation of a legal holiday.\nFurther reading: https://en.wikipedia.org/wiki/
+ Quincy_Jones\nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Quincy_Jones
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arts-0a1d194809596ef0@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+RRULE:FREQ=YEARLY
+SUMMARY:Nat King Cole birthday
+DESCRIPTION:Born in 1919\, Cole became a major jazz pianist\, singer and te
+ levision pioneer.\n\nRegion: United States\nRecognition: Proposed educatio
+ nal birthday commemoration (not an official holiday)\nBirthday-based educa
+ tional commemoration\; not a declaration of a legal holiday.\nFurther read
+ ing: https://en.wikipedia.org/wiki/Nat_King_Cole\nProject: https://megabea
+ con.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Nat_King_Cole
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arts-eb90c41f998dd700@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+RRULE:FREQ=YEARLY
+SUMMARY:Billie Holiday birthday
+DESCRIPTION:Born in 1915\, Holiday transformed jazz singing through her phr
+ asing and interpretation\, including the protest song Strange Fruit.\n\nRe
+ gion: United States\nRecognition: Proposed educational birthday commemorat
+ ion (not an official holiday)\nBirthday-based educational commemoration\; 
+ not a declaration of a legal holiday.\nFurther reading: https://en.wikiped
+ ia.org/wiki/Billie_Holiday\nProject: https://megabeacon.github.io/kwanzaa-
+ calendar/
+URL:https://en.wikipedia.org/wiki/Billie_Holiday
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arts-90cf457baf38b43b@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+RRULE:FREQ=YEARLY
+SUMMARY:Paul Robeson birthday
+DESCRIPTION:Born in 1898\, Robeson was a singer\, actor\, scholar and activ
+ ist whose work connected Black cultural expression with international huma
+ n rights.\n\nRegion: United States\nRecognition: Proposed educational birt
+ hday commemoration (not an official holiday)\nBirthday-based educational c
+ ommemoration\; not a declaration of a legal holiday.\nFurther reading: htt
+ ps://en.wikipedia.org/wiki/Paul_Robeson\nProject: https://megabeacon.githu
+ b.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Paul_Robeson
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arts-18dd9b7a899c1523@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+RRULE:FREQ=YEARLY
+SUMMARY:Hugh Masekela birthday
+DESCRIPTION:Born in 1939\, Masekela brought South African jazz to internati
+ onal audiences and used music to oppose apartheid.\n\nRegion: South Africa
+ \nRecognition: Proposed educational birthday commemoration (not an officia
+ l holiday)\nBirthday-based educational commemoration\; not a declaration o
+ f a legal holiday.\nFurther reading: https://en.wikipedia.org/wiki/Hugh_Ma
+ sekela\nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Hugh_Masekela
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arts-8986f9e706a848b9@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+RRULE:FREQ=YEARLY
+SUMMARY:African literature spotlight: Ngũgĩ wa Thiong'o
+DESCRIPTION:Ngũgĩ explored colonialism\, language and power through novel
+ s\, essays and theater\, advocating for African-language literature. This 
+ is an assigned educational date.\n\nRegion: Kenya\nRecognition: Editorial 
+ educational spotlight (not a historical anniversary or official holiday)\n
+ Calendar date assigned for education\; no claim that the person was born o
+ r the event occurred on this date.\nFurther reading: https://en.wikipedia.
+ org/wiki/Ng%C5%A9g%C4%A9_wa_Thiong'o\nProject: https://megabeacon.github.i
+ o/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Ng%C5%A9g%C4%A9_wa_Thiong'o
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arts-afc9909f07b9cd6e@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+RRULE:FREQ=YEARLY
+SUMMARY:Ella Fitzgerald birthday
+DESCRIPTION:Born in 1917\, Fitzgerald became a leading jazz vocalist celebr
+ ated for improvisation and her recordings of the American songbook.\n\nReg
+ ion: United States\nRecognition: Proposed educational birthday commemorati
+ on (not an official holiday)\nBirthday-based educational commemoration\; n
+ ot a declaration of a legal holiday.\nFurther reading: https://en.wikipedi
+ a.org/wiki/Ella_Fitzgerald\nProject: https://megabeacon.github.io/kwanzaa-
+ calendar/
+URL:https://en.wikipedia.org/wiki/Ella_Fitzgerald
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arts-d35649d58c1ec5f0@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+RRULE:FREQ=YEARLY
+SUMMARY:Duke Ellington birthday
+DESCRIPTION:Born in 1899\, Ellington developed an influential body of orche
+ stral jazz composition and led a renowned ensemble.\n\nRegion: United Stat
+ es\nRecognition: Proposed educational birthday commemoration (not an offic
+ ial holiday)\nBirthday-based educational commemoration\; not a declaration
+  of a legal holiday.\nFurther reading: https://en.wikipedia.org/wiki/Duke_
+ Ellington\nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Duke_Ellington
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arts-47e4002ed5115b1d@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+RRULE:FREQ=YEARLY
+SUMMARY:International Jazz Day
+DESCRIPTION:UNESCO recognizes jazz as a means of cultural dialogue and arti
+ stic exchange\, rooted in African American musical traditions.\n\nRegion: 
+ Global\nRecognition: Established cultural\, religious or international obs
+ ervance\nFurther reading: https://en.wikipedia.org/wiki/International_Jazz
+ _Day\nAdditional reference: https://www.unesco.org/en/days/jazz\nProject: 
+ https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://www.unesco.org/en/days/jazz
+CATEGORIES:Established cultural\, religious or international observance
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arts-5c10324e418cdd37@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+RRULE:FREQ=YEARLY
+SUMMARY:James Brown birthday
+DESCRIPTION:Born in 1933\, Brown helped shape soul and funk\, influencing h
+ ip-hop and popular music worldwide.\n\nRegion: United States\nRecognition:
+  Proposed educational birthday commemoration (not an official holiday)\nBi
+ rthday-based educational commemoration\; not a declaration of a legal holi
+ day.\nFurther reading: https://en.wikipedia.org/wiki/James_Brown\nProject:
+  https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/James_Brown
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arts-8a6e125221524f38@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+RRULE:FREQ=YEARLY
+SUMMARY:Bob Marley remembrance
+DESCRIPTION:Marley died on this date in 1981. His musical legacy helped bri
+ ng reggae to a global audience.\n\nRegion: Jamaica\nRecognition: Historica
+ l anniversary / remembrance\nFurther reading: https://en.wikipedia.org/wik
+ i/Bob_Marley\nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Bob_Marley
+CATEGORIES:Historical anniversary / remembrance
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arts-0aec14f08e81d49d@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+RRULE:FREQ=YEARLY
+SUMMARY:Black British arts spotlight
+DESCRIPTION:Explore the work of British-Guyanese artist and curator Sonia B
+ oyce\, whose practice examines identity\, collaboration and representation
+ . This is an assigned educational date.\n\nRegion: United Kingdom / Caribb
+ ean\nRecognition: Editorial educational spotlight (not a historical annive
+ rsary or official holiday)\nCalendar date assigned for education\; no clai
+ m that the person was born or the event occurred on this date.\nFurther re
+ ading: https://en.wikipedia.org/wiki/Sonia_Boyce\nProject: https://megabea
+ con.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Sonia_Boyce
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arts-a67f3f67da5ba487@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270527
+RRULE:FREQ=YEARLY
+SUMMARY:Miles Davis birthday
+DESCRIPTION:Born in 1926\, Davis helped transform jazz through bebop\, cool
+  jazz\, modal jazz and electric fusion.\n\nRegion: United States\nRecognit
+ ion: Proposed educational birthday commemoration (not an official holiday)
+ \nBirthday-based educational commemoration\; not a declaration of a legal 
+ holiday.\nFurther reading: https://en.wikipedia.org/wiki/Miles_Davis\nProj
+ ect: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Miles_Davis
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arts-328d699fbedd1834@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270604
+RRULE:FREQ=YEARLY
+SUMMARY:Josephine Baker birthday
+DESCRIPTION:Born in 1906\, Baker achieved international success as a perfor
+ mer\, assisted the French Resistance and supported civil rights.\n\nRegion
+ : United States / France\nRecognition: Proposed educational birthday comme
+ moration (not an official holiday)\nBirthday-based educational commemorati
+ on\; not a declaration of a legal holiday.\nFurther reading: https://en.wi
+ kipedia.org/wiki/Josephine_Baker\nProject: https://megabeacon.github.io/kw
+ anzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Josephine_Baker
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arts-900a23cfd87a5273@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+RRULE:FREQ=YEARLY
+SUMMARY:Nicomedes Santa Cruz and Afro-Peruvian Culture Day
+DESCRIPTION:Santa Cruz\, born in 1925\, promoted Afro-Peruvian poetry\, mus
+ ic and oral traditions. Peru recognizes this date for Afro-Peruvian cultur
+ e.\n\nRegion: Peru\nRecognition: Established cultural\, religious or inter
+ national observance\nFurther reading: https://en.wikipedia.org/wiki/Nicome
+ des_Santa_Cruz\nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Nicomedes_Santa_Cruz
+CATEGORIES:Established cultural\, religious or international observance
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arts-d097fd75f82b0c16@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270608
+RRULE:FREQ=YEARLY
+SUMMARY:Gwendolyn Brooks birthday
+DESCRIPTION:Born in 1917\, Brooks became the first African American Pulitze
+ r Prize winner\, recognized for poetry portraying everyday Black life.\n\n
+ Region: United States\nRecognition: Proposed educational birthday commemor
+ ation (not an official holiday)\nBirthday-based educational commemoration\
+ ; not a declaration of a legal holiday.\nFurther reading: https://en.wikip
+ edia.org/wiki/Gwendolyn_Brooks\nProject: https://megabeacon.github.io/kwan
+ zaa-calendar/
+URL:https://en.wikipedia.org/wiki/Gwendolyn_Brooks
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arts-1de1adcf72403da3@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+RRULE:FREQ=YEARLY
+SUMMARY:Tupac Shakur birthday
+DESCRIPTION:Born in 1971\, Shakur became an influential rapper and actor wh
+ ose work addressed inequality\, identity and personal struggle.\n\nRegion:
+  United States\nRecognition: Proposed educational birthday commemoration (
+ not an official holiday)\nBirthday-based educational commemoration\; not a
+  declaration of a legal holiday.\nFurther reading: https://en.wikipedia.or
+ g/wiki/Tupac_Shakur\nProject: https://megabeacon.github.io/kwanzaa-calenda
+ r/
+URL:https://en.wikipedia.org/wiki/Tupac_Shakur
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arts-fb7486c39f0613b1@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+RRULE:FREQ=YEARLY
+SUMMARY:Machado de Assis birthday
+DESCRIPTION:Born in 1839\, Machado was a major Brazilian novelist and found
+ ing president of the Brazilian Academy of Letters.\n\nRegion: Brazil\nReco
+ gnition: Proposed educational birthday commemoration (not an official holi
+ day)\nBirthday-based educational commemoration\; not a declaration of a le
+ gal holiday.\nFurther reading: https://en.wikipedia.org/wiki/Machado_de_As
+ sis\nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Machado_de_Assis
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arts-a08954a1cadd32c4@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+RRULE:FREQ=YEARLY
+SUMMARY:Aimé Césaire birthday
+DESCRIPTION:Born in 1913\, Césaire was a poet and playwright and a founder
+  of the Négritude movement.\n\nRegion: Martinique\nRecognition: Proposed 
+ educational birthday commemoration (not an official holiday)\nBirthday-bas
+ ed educational commemoration\; not a declaration of a legal holiday.\nFurt
+ her reading: https://en.wikipedia.org/wiki/Aim%C3%A9_C%C3%A9saire\nProject
+ : https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Aim%C3%A9_C%C3%A9saire
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arts-444501b18c5c4606@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+RRULE:FREQ=YEARLY
+SUMMARY:Gilberto Gil birthday
+DESCRIPTION:Born in 1942\, Gil helped shape Tropicália and Brazilian popul
+ ar music\, combining regional and international musical influences.\n\nReg
+ ion: Brazil\nRecognition: Proposed educational birthday commemoration (not
+  an official holiday)\nBirthday-based educational commemoration\; not a de
+ claration of a legal holiday.\nFurther reading: https://en.wikipedia.org/w
+ iki/Gilberto_Gil\nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Gilberto_Gil
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arts-fefe295fbb64679c@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270714
+RRULE:FREQ=YEARLY
+SUMMARY:Wole Soyinka birthday
+DESCRIPTION:Born in 1934\, Soyinka became the first African Nobel literatur
+ e laureate in 1986\, recognized for drama\, poetry and prose.\n\nRegion: N
+ igeria\nRecognition: Proposed educational birthday commemoration (not an o
+ fficial holiday)\nBirthday-based educational commemoration\; not a declara
+ tion of a legal holiday.\nFurther reading: https://en.wikipedia.org/wiki/W
+ ole_Soyinka\nAdditional reference: https://www.nobelprize.org/prizes/liter
+ ature/1986/soyinka/facts/\nProject: https://megabeacon.github.io/kwanzaa-c
+ alendar/
+URL:https://www.nobelprize.org/prizes/literature/1986/soyinka/facts/
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arts-ace9214c3cb0cd45@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270720
+RRULE:FREQ=YEARLY
+SUMMARY:Ayi Kwei Armah literary spotlight
+DESCRIPTION:Armah's novels examine colonial legacies\, social change and Af
+ rican historical identity. This is an assigned educational date.\n\nRegion
+ : Ghana\nRecognition: Editorial educational spotlight (not a historical an
+ niversary or official holiday)\nCalendar date assigned for education\; no 
+ claim that the person was born or the event occurred on this date.\nFurthe
+ r reading: https://en.wikipedia.org/wiki/Ayi_Kwei_Armah\nProject: https://
+ megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Ayi_Kwei_Armah
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arts-a66ee58970504c98@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+RRULE:FREQ=YEARLY
+SUMMARY:Frantz Fanon birthday
+DESCRIPTION:Born in 1925\, Fanon was a psychiatrist and writer whose work e
+ xamined colonialism\, racial identity and liberation.\n\nRegion: Martiniqu
+ e / Algeria\nRecognition: Proposed educational birthday commemoration (not
+  an official holiday)\nBirthday-based educational commemoration\; not a de
+ claration of a legal holiday.\nFurther reading: https://en.wikipedia.org/w
+ iki/Frantz_Fanon\nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Frantz_Fanon
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arts-5779de436300e6f7@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
+RRULE:FREQ=YEARLY
+SUMMARY:Afro-Latin American and Afro-Caribbean Women's Day
+DESCRIPTION:Recognizes the contributions and rights of Afro-descendant wome
+ n across Latin America and the Caribbean\, with roots in organizing in the
+  Dominican Republic in 1992.\n\nRegion: Latin America / Caribbean\nRecogni
+ tion: Established cultural\, religious or international observance\nFurthe
+ r reading: https://en.wikipedia.org/wiki/International_Afro-Latin_American
+ \,_Afro-Caribbean_and_Diaspora_Women's_Day\nProject: https://megabeacon.gi
+ thub.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/International_Afro-Latin_American,_Afro-C
+ aribbean_and_Diaspora_Women's_Day
+CATEGORIES:Established cultural\, religious or international observance
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arts-f0d8f9afba57cddc@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+RRULE:FREQ=YEARLY
+SUMMARY:James Baldwin birthday
+DESCRIPTION:Born in 1924\, Baldwin explored race\, sexuality\, identity and
+  American society through essays\, novels and public debate.\n\nRegion: Un
+ ited States / France\nRecognition: Proposed educational birthday commemora
+ tion (not an official holiday)\nBirthday-based educational commemoration\;
+  not a declaration of a legal holiday.\nFurther reading: https://en.wikipe
+ dia.org/wiki/James_Baldwin\nProject: https://megabeacon.github.io/kwanzaa-
+ calendar/
+URL:https://en.wikipedia.org/wiki/James_Baldwin
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arts-97da0468d9eef0ce@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270804
+RRULE:FREQ=YEARLY
+SUMMARY:Capoeira cultural heritage spotlight
+DESCRIPTION:Capoeira combines movement\, music and communal practice. UNESC
+ O inscribed the capoeira circle on its intangible heritage list in 2014. T
+ his date is an educational spotlight.\n\nRegion: Brazil\nRecognition: Edit
+ orial educational spotlight (not a historical anniversary or official holi
+ day)\nCalendar date assigned for education\; no claim that the person was 
+ born or the event occurred on this date.\nFurther reading: https://en.wiki
+ pedia.org/wiki/Capoeira\nAdditional reference: https://ich.unesco.org/en/R
+ L/capoeira-circle-00892\nProject: https://megabeacon.github.io/kwanzaa-cal
+ endar/
+URL:https://ich.unesco.org/en/RL/capoeira-circle-00892
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arts-578b66d8288be17b@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270805
+RRULE:FREQ=YEARLY
+SUMMARY:Louis Armstrong birthday
+DESCRIPTION:Born in 1901 according to baptismal records\, Armstrong transfo
+ rmed jazz trumpet playing and singing. He had long celebrated July 4 as hi
+ s birthday.\n\nRegion: United States\nRecognition: Proposed educational bi
+ rthday commemoration (not an official holiday)\nBirthday-based educational
+  commemoration\; not a declaration of a legal holiday.\nFurther reading: h
+ ttps://en.wikipedia.org/wiki/Louis_Armstrong\nProject: https://megabeacon.
+ github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Louis_Armstrong
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arts-ddb60473d9a31b3c@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270809
+DTEND;VALUE=DATE:20270810
+RRULE:FREQ=YEARLY
+SUMMARY:Whitney Houston birthday
+DESCRIPTION:Born in 1963\, Houston became an internationally influential vo
+ calist whose recordings bridged gospel\, R&B and pop.\n\nRegion: United St
+ ates\nRecognition: Proposed educational birthday commemoration (not an off
+ icial holiday)\nBirthday-based educational commemoration\; not a declarati
+ on of a legal holiday.\nFurther reading: https://en.wikipedia.org/wiki/Whi
+ tney_Houston\nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Whitney_Houston
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arts-68b97de5b85c6f10@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+RRULE:FREQ=YEARLY
+SUMMARY:African textile arts spotlight
+DESCRIPTION:Explore kente weaving and its significance in Asante and Ewe cu
+ ltural traditions\, including the meanings associated with cloth patterns 
+ and use. This is an assigned educational date.\n\nRegion: Ghana / West Afr
+ ica\nRecognition: Editorial educational spotlight (not a historical annive
+ rsary or official holiday)\nCalendar date assigned for education\; no clai
+ m that the person was born or the event occurred on this date.\nFurther re
+ ading: https://en.wikipedia.org/wiki/Kente_cloth\nProject: https://megabea
+ con.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Kente_cloth
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arts-a66943a7468bf65c@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+RRULE:FREQ=YEARLY
+SUMMARY:Althea Gibson birthday
+DESCRIPTION:Born in 1927\, Gibson broke racial barriers in international te
+ nnis and later professional golf. Included here as a cultural and sporting
+  pioneer.\n\nRegion: United States\nRecognition: Proposed educational birt
+ hday commemoration (not an official holiday)\nBirthday-based educational c
+ ommemoration\; not a declaration of a legal holiday.\nFurther reading: htt
+ ps://en.wikipedia.org/wiki/Althea_Gibson\nProject: https://megabeacon.gith
+ ub.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Althea_Gibson
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arts-acaa4baa84f50569@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+RRULE:FREQ=YEARLY
+SUMMARY:Richard Wright birthday
+DESCRIPTION:Born in 1908\, Wright wrote fiction and autobiography examining
+  racial injustice and the conditions shaping Black American life.\n\nRegio
+ n: United States / France\nRecognition: Proposed educational birthday comm
+ emoration (not an official holiday)\nBirthday-based educational commemorat
+ ion\; not a declaration of a legal holiday.\nFurther reading: https://en.w
+ ikipedia.org/wiki/Richard_Wright_(author)\nProject: https://megabeacon.git
+ hub.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Richard_Wright_(author)
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arts-a40e29d0f8934cae@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270908
+RRULE:FREQ=YEARLY
+SUMMARY:African photography spotlight
+DESCRIPTION:Photographer Malick Sidibé documented urban life\, youth cultu
+ re and social change in Bamako. This is an assigned educational date.\n\nR
+ egion: Mali\nRecognition: Editorial educational spotlight (not a historica
+ l anniversary or official holiday)\nCalendar date assigned for education\;
+  no claim that the person was born or the event occurred on this date.\nFu
+ rther reading: https://en.wikipedia.org/wiki/Malick_Sidib%C3%A9\nProject: 
+ https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Malick_Sidib%C3%A9
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arts-6cb746878c798184@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270914
+RRULE:FREQ=YEARLY
+SUMMARY:African contemporary music spotlight: Angélique Kidjo
+DESCRIPTION:Kidjo's recordings and performances connect West African musica
+ l traditions with genres from across the world. This is an assigned educat
+ ional date.\n\nRegion: Benin / Global\nRecognition: Editorial educational 
+ spotlight (not a historical anniversary or official holiday)\nCalendar dat
+ e assigned for education\; no claim that the person was born or the event 
+ occurred on this date.\nFurther reading: https://en.wikipedia.org/wiki/Ang
+ %C3%A9lique_Kidjo\nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Ang%C3%A9lique_Kidjo
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arts-916b651c5a98bd13@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270924
+RRULE:FREQ=YEARLY
+SUMMARY:John Coltrane birthday
+DESCRIPTION:Born in 1926\, Coltrane transformed jazz through improvisation\
+ , harmonic experimentation and spiritually oriented compositions.\n\nRegio
+ n: United States\nRecognition: Proposed educational birthday commemoration
+  (not an official holiday)\nBirthday-based educational commemoration\; not
+  a declaration of a legal holiday.\nFurther reading: https://en.wikipedia.
+ org/wiki/John_Coltrane\nProject: https://megabeacon.github.io/kwanzaa-cale
+ ndar/
+URL:https://en.wikipedia.org/wiki/John_Coltrane
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arts-de3988f44047054e@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271008
+RRULE:FREQ=YEARLY
+SUMMARY:Amiri Baraka birthday
+DESCRIPTION:Born in 1934\, Baraka was a poet\, playwright and critic associ
+ ated with the Black Arts Movement\; his political and literary legacy is d
+ ebated.\n\nRegion: United States\nRecognition: Proposed educational birthd
+ ay commemoration (not an official holiday)\nBirthday-based educational com
+ memoration\; not a declaration of a legal holiday.\nFurther reading: https
+ ://en.wikipedia.org/wiki/Amiri_Baraka\nProject: https://megabeacon.github.
+ io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Amiri_Baraka
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arts-7e7afa70a467420c@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+RRULE:FREQ=YEARLY
+SUMMARY:Arturo Alfonso Schomburg cultural archives spotlight
+DESCRIPTION:Schomburg collected books\, manuscripts and artworks documentin
+ g African and diaspora history. His collection helped form the Schomburg C
+ enter. This is an assigned educational date.\n\nRegion: Puerto Rico / Unit
+ ed States\nRecognition: Editorial educational spotlight (not a historical 
+ anniversary or official holiday)\nCalendar date assigned for education\; n
+ o claim that the person was born or the event occurred on this date.\nFurt
+ her reading: https://en.wikipedia.org/wiki/Arturo_Alfonso_Schomburg\nProje
+ ct: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Arturo_Alfonso_Schomburg
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arts-d94dce4d35af3cc9@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+RRULE:FREQ=YEARLY
+SUMMARY:Fela Kuti birthday
+DESCRIPTION:Born in 1938\, Kuti pioneered Afrobeat\, combining West African
+  music with jazz and funk and using music to criticize political repressio
+ n.\n\nRegion: Nigeria\nRecognition: Proposed educational birthday commemor
+ ation (not an official holiday)\nBirthday-based educational commemoration\
+ ; not a declaration of a legal holiday.\nFurther reading: https://en.wikip
+ edia.org/wiki/Fela_Kuti\nProject: https://megabeacon.github.io/kwanzaa-cal
+ endar/
+URL:https://en.wikipedia.org/wiki/Fela_Kuti
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arts-227a3b92c2a9bbdd@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20271021
+DTEND;VALUE=DATE:20271022
+RRULE:FREQ=YEARLY
+SUMMARY:Celia Cruz birthday
+DESCRIPTION:Born in 1925\, Cruz became a globally celebrated Afro-Cuban sin
+ ger and a major figure in salsa music.\n\nRegion: Cuba / United States\nRe
+ cognition: Proposed educational birthday commemoration (not an official ho
+ liday)\nBirthday-based educational commemoration\; not a declaration of a 
+ legal holiday.\nFurther reading: https://en.wikipedia.org/wiki/Celia_Cruz\
+ nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Celia_Cruz
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arts-ab2061e7378515ce@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271023
+RRULE:FREQ=YEARLY
+SUMMARY:Julie Dash birthday
+DESCRIPTION:Born in 1952\, Dash directed Daughters of the Dust\, a landmark
+  film exploring Gullah Geechee history and Black women's experiences.\n\nR
+ egion: United States\nRecognition: Proposed educational birthday commemora
+ tion (not an official holiday)\nBirthday-based educational commemoration\;
+  not a declaration of a legal holiday.\nFurther reading: https://en.wikipe
+ dia.org/wiki/Julie_Dash\nProject: https://megabeacon.github.io/kwanzaa-cal
+ endar/
+URL:https://en.wikipedia.org/wiki/Julie_Dash
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arts-f3d4c12a7c4f5e55@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271027
+RRULE:FREQ=YEARLY
+SUMMARY:Mahalia Jackson birthday
+DESCRIPTION:Born in 1911\, Jackson helped bring gospel music to internation
+ al audiences and supported the civil rights movement.\n\nRegion: United St
+ ates\nRecognition: Proposed educational birthday commemoration (not an off
+ icial holiday)\nBirthday-based educational commemoration\; not a declarati
+ on of a legal holiday.\nFurther reading: https://en.wikipedia.org/wiki/Mah
+ alia_Jackson\nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Mahalia_Jackson
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arts-83ea98a79605dc4c@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271027
+RRULE:FREQ=YEARLY
+SUMMARY:Milton Nascimento birthday
+DESCRIPTION:Born in 1942\, Nascimento helped shape Brazilian popular music 
+ through his distinctive voice\, songwriting and collaborations.\n\nRegion:
+  Brazil\nRecognition: Proposed educational birthday commemoration (not an 
+ official holiday)\nBirthday-based educational commemoration\; not a declar
+ ation of a legal holiday.\nFurther reading: https://en.wikipedia.org/wiki/
+ Milton_Nascimento\nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Milton_Nascimento
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arts-1e8f1085c647d8bd@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+RRULE:FREQ=YEARLY
+SUMMARY:Mestre Bimba capoeira spotlight
+DESCRIPTION:Bimba developed Capoeira Regional and helped secure public reco
+ gnition of capoeira as a cultural practice. This assigned date is not a cl
+ aimed birthday.\n\nRegion: Brazil\nRecognition: Editorial educational spot
+ light (not a historical anniversary or official holiday)\nCalendar date as
+ signed for education\; no claim that the person was born or the event occu
+ rred on this date.\nFurther reading: https://en.wikipedia.org/wiki/Mestre_
+ Bimba\nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Mestre_Bimba
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arts-4b0a5c8437e0350a@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271111
+RRULE:FREQ=YEARLY
+SUMMARY:African literature spotlight: Mariama Bâ
+DESCRIPTION:Bâ's novel So Long a Letter examines women's lives\, marriage 
+ and social change in Senegal. This is an assigned educational date.\n\nReg
+ ion: Senegal\nRecognition: Editorial educational spotlight (not a historic
+ al anniversary or official holiday)\nCalendar date assigned for education\
+ ; no claim that the person was born or the event occurred on this date.\nF
+ urther reading: https://en.wikipedia.org/wiki/Mariama_B%C3%A2\nProject: ht
+ tps://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Mariama_B%C3%A2
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arts-040f1ac569d53b39@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271117
+RRULE:FREQ=YEARLY
+SUMMARY:Chinua Achebe birthday
+DESCRIPTION:Born in 1930\, Achebe reshaped global understanding of African 
+ literature through Things Fall Apart and other works.\n\nRegion: Nigeria\n
+ Recognition: Proposed educational birthday commemoration (not an official 
+ holiday)\nBirthday-based educational commemoration\; not a declaration of 
+ a legal holiday.\nFurther reading: https://en.wikipedia.org/wiki/Chinua_Ac
+ hebe\nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/Chinua_Achebe
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arts-78da3310c5249c8c@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20271129
+DTEND;VALUE=DATE:20271130
+RRULE:FREQ=YEARLY
+SUMMARY:Conceição Evaristo birthday
+DESCRIPTION:Born in 1946\, Evaristo is a major Afro-Brazilian writer whose 
+ work explores memory\, Black women's lives and social inequality.\n\nRegio
+ n: Brazil\nRecognition: Proposed educational birthday commemoration (not a
+ n official holiday)\nBirthday-based educational commemoration\; not a decl
+ aration of a legal holiday.\nFurther reading: https://en.wikipedia.org/wik
+ i/Concei%C3%A7%C3%A3o_Evaristo\nProject: https://megabeacon.github.io/kwan
+ zaa-calendar/
+URL:https://en.wikipedia.org/wiki/Concei%C3%A7%C3%A3o_Evaristo
+CATEGORIES:Proposed educational birthday commemoration (not an official hol
+ iday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arts-37550a4af3fe4f5e@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271203
+RRULE:FREQ=YEARLY
+SUMMARY:National Samba Day
+DESCRIPTION:A Brazilian cultural observance honoring samba\, a musical and 
+ dance tradition deeply shaped by Afro-Brazilian communities.\n\nRegion: Br
+ azil\nRecognition: Established cultural\, religious or international obser
+ vance\nFurther reading: https://en.wikipedia.org/wiki/National_Samba_Day\n
+ Project: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/National_Samba_Day
+CATEGORIES:Established cultural\, religious or international observance
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arts-66025a748961a939@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271207
+RRULE:FREQ=YEARLY
+SUMMARY:African visual arts spotlight: El Anatsui
+DESCRIPTION:Anatsui creates large-scale sculptural works from materials inc
+ luding discarded metal bottle caps\, exploring trade\, consumption and tra
+ nsformation. This is an assigned educational date.\n\nRegion: Ghana / Nige
+ ria\nRecognition: Editorial educational spotlight (not a historical annive
+ rsary or official holiday)\nCalendar date assigned for education\; no clai
+ m that the person was born or the event occurred on this date.\nFurther re
+ ading: https://en.wikipedia.org/wiki/El_Anatsui\nProject: https://megabeac
+ on.github.io/kwanzaa-calendar/
+URL:https://en.wikipedia.org/wiki/El_Anatsui
+CATEGORIES:Editorial educational spotlight (not a historical anniversary or
+  official holiday)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arts-d6008a2ba4ae770f@megabeacon.github.io
+DTSTAMP:20261224T204700Z
+DTSTART;VALUE=DATE:20271210
+DTEND;VALUE=DATE:20271211
+RRULE:FREQ=YEARLY
+SUMMARY:Derek Walcott Nobel literature anniversary
+DESCRIPTION:Walcott received the 1992 Nobel Prize in Literature\, recognizi
+ ng poetry and drama shaped by Caribbean history\, language and identity.\n
+ \nRegion: Saint Lucia\nRecognition: Historical anniversary / remembrance\n
+ Further reading: https://en.wikipedia.org/wiki/Derek_Walcott\nAdditional r
+ eference: https://www.nobelprize.org/prizes/literature/1992/walcott/facts/
+ \nProject: https://megabeacon.github.io/kwanzaa-calendar/
+URL:https://www.nobelprize.org/prizes/literature/1992/walcott/facts/
+CATEGORIES:Historical anniversary / remembrance
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

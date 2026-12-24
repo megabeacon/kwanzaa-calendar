@@ -1,4 +1,3 @@
-
 ![Global African Heritage Calendars](heritage-social-preview.jpg)
 
 # Global African Heritage Calendars
@@ -7,113 +6,41 @@
 
 A free, open-source collection of annually recurring calendars celebrating African and diaspora history, culture, spirituality, freedom, innovation and economic achievements.
 
-## 🌍 Official Website
+**7 calendars · 331 recurring entries**
+
+## Official website
 
 https://megabeacon.github.io/kwanzaa-calendar/
 
-## 📅 Available Calendars
+## Available calendars
 
-### Kwanzaa — Nguzo Saba
+Copy the subscription URL into your calendar app. A download is an import snapshot; a subscription stays connected to the feed.
 
-Seven Days. Seven Principles. Every Year.
-
-December 26 – January 1
-
-- Umoja — Unity
-- Kujichagulia — Self-Determination
-- Ujima — Collective Work and Responsibility
-- Ujamaa — Cooperative Economics
-- Nia — Purpose
-- Kuumba — Creativity
-- Imani — Faith
-
-**Subscription URL:**
-
-https://megabeacon.github.io/kwanzaa-calendar/Kwanzaa.ics
-
-[Download Kwanzaa Calendar](Kwanzaa.ics)
-
-### African American Heritage — Vol. 1
-
-63 annually recurring commemorations honoring historical figures, freedom movements, cultural traditions, spiritual leaders, scientific innovation and economic achievements.
-
-Includes Frederick Douglass, Noble Drew Ali, Marcus Garvey, Harriet Tubman, Malcolm X, Juneteenth and many more.
-
-**Subscription URL:**
-
-https://megabeacon.github.io/kwanzaa-calendar/African-American-Heritage.ics
-
-[Download African American Heritage Calendar](African-American-Heritage.ics)
-
-## 📱 How to Subscribe
-
-### Apple Calendar
-1. Open Calendar.
-2. Select Calendars.
-3. Select Add Calendar.
-4. Select Add Subscription Calendar.
-5. Paste your preferred subscription URL.
-
-### Google Calendar
-1. Open Google Calendar in a web browser.
-2. Locate Other calendars.
-3. Select Add by URL.
-4. Paste your preferred subscription URL.
-
-### Microsoft Outlook
-1. Open Outlook Calendar.
-2. Select Add calendar.
-3. Select Subscribe from web.
-4. Paste your preferred subscription URL.
-
-Subscribe once. Events repeat automatically every year.
-
-## 🌍 Expansion Roadmap
-
-- [x] Kwanzaa — Nguzo Saba
-- [x] African American Heritage — Vol. 1
-- [ ] African Kingdoms & Civilizations
-- [ ] Caribbean & Maroon Heritage
-- [ ] Ethiopian & Rastafari Heritage
-- [ ] Afro-Brazilian Heritage
-- [ ] Haitian Revolutionary Heritage
-- [ ] African Independence & Liberation
-- [ ] Black Science, Technology & Innovation
-- [ ] Black Economics & Entrepreneurship
-- [ ] Afro-Latin American Heritage
-- [ ] Black Arts, Music & Literature
-
-## 📚 Historical Integrity
-
-Our calendars aim to include historical descriptions, educational references and links for further reading.
-
-Official holidays, cultural observances, historical anniversaries and proposed commemorations are distinguished wherever possible.
-
-Historical corrections, additional references and community contributions are welcome.
-
-## 🤝 Contribute
-
-Help preserve and share our collective heritage.
-
-- Suggest historical figures and events.
-- Submit credible historical references.
-- Report historical or calendar inaccuracies.
-- Star and share this repository.
-
-## 📜 License
-
-Released under CC0 1.0 Universal.
-
-Free to use, share and redistribute.
-
-No subscription fees. No advertisements. No registration.
-
----
-
-**Our history is not confined to February.**
-
-**Our heritage is not confined to America.**
-
-🖤❤️💚
-
-**Free • Worldwide • Open Source • Annually Recurring**
+| Calendar | Entries | Subscription URL |
+|---|---:|---|
+| Kwanzaa — Nguzo Saba | 7 | [Kwanzaa.ics](https://megabeacon.github.io/kwanzaa-calendar/Kwanzaa.ics) |
+| African American Heritage — Vol. 1 | 63 | [African-American-Heritage.ics](https://megabeacon.github.io/kwanzaa-calendar/African-American-Heritage.ics) |
+| African Kingdoms & Civilizations | 36 | [African-Kingdoms.ics](https://megabeacon.github.io/kwanzaa-calendar/African-Kingdoms.ics) |
+| African Independence & Liberation | 94 | [African-Liberation.ics](https://megabeacon.github.io/kwanzaa-calendar/African-Liberation.ics) |
+| Black Science & Innovation | 40 | [Black-Innovation.ics](https://megabeacon.github.io/kwanzaa-calendar/Black-Innovation.ics) |
+| Black Economics & Entrepreneurship | 33 | [Black-Economics.ics](https://megabeacon.github.io/kwanzaa-calendar/Black-Economics.ics) |
+| Black Arts, Music & Literature | 58 | [Black-Arts-Culture.ics](https://megabeacon.github.io/kwanzaa-calendar/Black-Arts-Culture.ics) |
+## How to subscribe
+- **Apple Calendar:** Calendar → Calendars → Add Calendar → Add Subscription Calendar → paste the URL.
+- **Google Calendar:** On a computer, Other calendars → + → From URL → paste the URL.
+- **Outlook on the web:** Calendar → Add calendar → Subscribe from web → paste the URL.
+## Historical integrity
+Each new event contains historical context, recognition status and further reading. Editorial educational spotlights are assigned dates, not historical anniversaries or legal holidays. Reported or traditional birthdays may require further review. The collection is not exhaustive; some themes overlap.
+The [event research catalog](heritage-events.csv) records dates, source links, reference-review status and stable event identifiers for the five new feeds.
+## Planned collections
+- Caribbean & Maroon Heritage
+- Ethiopian & Rastafari Heritage
+- Afro-Brazilian Heritage
+- Haitian Revolutionary Heritage
+- Afro-Latin American Heritage
+## Contribute
+Suggest corrections, new events or sources through [GitHub issues](https://github.com/megabeacon/kwanzaa-calendar/issues).
+## License
+Original project material is released under CC0 1.0 Universal. External references retain their respective rights.
+**Our history is not confined to February. Our heritage is not confined to America.**
+Free · Worldwide · Open source · Annually recurring
