@@ -1,0 +1,84 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kwanzaa Calendar//Nguzo Saba//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kwanzaa - Nguzo Saba
+BEGIN:VEVENT
+UID:kwanzaa-umoja-annual@nguzo-saba.calendar
+DTSTAMP:20261224T024000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+RRULE:FREQ=YEARLY
+SUMMARY:Umoja - Unity
+DESCRIPTION:Strive for unity in the family\, community\, nation and race.\n
+ Habari gani? Umoja!
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kwanzaa-kujichagulia-annual@nguzo-saba.calendar
+DTSTAMP:20261224T024000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+RRULE:FREQ=YEARLY
+SUMMARY:Kujichagulia - Self-Determination
+DESCRIPTION:Define ourselves\, name ourselves\, create for ourselves and sp
+ eak for ourselves.\nHabari gani? Kujichagulia!
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kwanzaa-ujima-annual@nguzo-saba.calendar
+DTSTAMP:20261224T024000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+RRULE:FREQ=YEARLY
+SUMMARY:Ujima - Collective Work and Responsibility
+DESCRIPTION:Build and maintain our community together and solve problems to
+ gether.\nHabari gani? Ujima!
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kwanzaa-ujamaa-annual@nguzo-saba.calendar
+DTSTAMP:20261224T024000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+RRULE:FREQ=YEARLY
+SUMMARY:Ujamaa - Cooperative Economics
+DESCRIPTION:Build and maintain our own businesses and profit from them toge
+ ther.\nHabari gani? Ujamaa!
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kwanzaa-nia-annual@nguzo-saba.calendar
+DTSTAMP:20261224T024000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+RRULE:FREQ=YEARLY
+SUMMARY:Nia - Purpose
+DESCRIPTION:Make our collective vocation the building and developing of our
+  community.\nHabari gani? Nia!
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kwanzaa-kuumba-annual@nguzo-saba.calendar
+DTSTAMP:20261224T024000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+RRULE:FREQ=YEARLY
+SUMMARY:Kuumba - Creativity
+DESCRIPTION:Leave our community more beautiful and beneficial than we inher
+ ited it.\nHabari gani? Kuumba!
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kwanzaa-imani-annual@nguzo-saba.calendar
+DTSTAMP:20261224T024000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+RRULE:FREQ=YEARLY
+SUMMARY:Imani - Faith
+DESCRIPTION:Believe in our people and the righteousness and victory of our 
+ struggle.\nHabari gani? Imani!
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
