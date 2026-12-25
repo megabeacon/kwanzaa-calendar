@@ -75,6 +75,12 @@ Help us document our shared heritage. Historical corrections, credible reference
 - [Browse existing issues](https://github.com/megabeacon/kwanzaa-calendar/issues)
 - [Explore the event research catalog](heritage-events.csv)
 
+## Support our shared heritage
+
+Help preserve African and diaspora heritage and keep cultural knowledge free for generations. Voluntary contributions support research, education and continued project development. All calendars remain free. Contributions are not represented as tax-deductible.
+
+[Donate with PayPal](https://www.paypal.com/donate/?hosted_button_id=2W4P56MC8JLQ2)
+
 ## License
 Original project material is released under CC0 1.0 Universal. External references retain their respective rights.
 **Our history is not confined to February. Our heritage is not confined to America. Our identity is not confined to modern borders.**
