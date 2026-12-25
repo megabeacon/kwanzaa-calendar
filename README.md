@@ -25,16 +25,22 @@ Copy the subscription URL into your calendar app. A download is an import snapsh
 | Black Science & Innovation | 40 | [Black-Innovation.ics](https://megabeacon.github.io/kwanzaa-calendar/Black-Innovation.ics) |
 | Black Economics & Entrepreneurship | 33 | [Black-Economics.ics](https://megabeacon.github.io/kwanzaa-calendar/Black-Economics.ics) |
 | Black Arts, Music & Literature | 58 | [Black-Arts-Culture.ics](https://megabeacon.github.io/kwanzaa-calendar/Black-Arts-Culture.ics) |
+
 ## How to subscribe
+
 - **Apple Calendar:** Calendar → Calendars → Add Calendar → Add Subscription Calendar → paste the URL.
 - **Google Calendar:** On a computer, Other calendars → + → From URL → paste the URL.
-- **Outlook on the web:** Calendar → Add calendar → Subscribe from web → paste the URL.
+- **Outlook on the web:** On the web, Calendar → Add calendar → Subscribe from web → paste the URL.
+
 ## Historical integrity
+
 Each new event contains historical context, recognition status and further reading. Editorial educational spotlights are assigned dates, not historical anniversaries or legal holidays. Reported or traditional birthdays may require further review. The collection is not exhaustive; some themes overlap.
+
 The [event research catalog](heritage-events.csv) records dates, source links, reference-review status and stable event identifiers for the five new feeds.
+
 ## A Living Global Heritage Collection
 
-Our history spans continents, civilizations, generations and cultures. This open-ended project recognizes African peoples, ethnic communities, languages, traditions and their global descendants, transcending modern national borders.
+Our history spans continents, civilizations, generations and cultures. This open-ended project recognizes African peoples, ethnic communities, languages, traditions and their global descendants. It connects histories across regions while respecting the distinct histories, homelands, sovereignty and identities of today's nations and peoples. No community is intentionally excluded; communities not named in our examples are equally within the scope of the project.
 
 ### Across Africa and the global diaspora
 
@@ -65,7 +71,7 @@ Igbo, Esan, Idoma, Igala, Ibibio, Bamana, Soninke, Mende, Kabyé, Fante, Asante,
 
 The countries, peoples and historical figures named here are illustrative research examples, not an exhaustive list or a claim of existing calendar coverage. Communities not named are equally within the scope of the project.
 
-There is no fixed number of countries, peoples, calendars or historical entries. We aim to expand existing calendars and develop new collections as research progresses.
+There is no fixed number of countries, peoples, calendars or historical entries. We aim to expand existing calendars and create new collections as research develops.
 
 ## Community contributions
 
@@ -82,6 +88,13 @@ Help preserve African and diaspora heritage and keep cultural knowledge free for
 [Donate with PayPal](https://www.paypal.com/donate/?hosted_button_id=2W4P56MC8JLQ2)
 
 ## License
+
 Original project material is released under CC0 1.0 Universal. External references retain their respective rights.
-**Our history is not confined to February. Our heritage is not confined to America. Our identity is not confined to modern borders.**
+
+**Many Peoples. Many Homelands. One Shared Heritage.**
+
+Our history deserves recognition every month. Our heritage spans continents and generations. Every people, homeland, culture and identity deserves to be remembered.
+
+*Rooted in history. United in remembrance.*
+
 Free · Worldwide · Open source · Annually recurring
